@@ -1,5 +1,7 @@
 # AI Query Intent Templates
 
+**Version:** 1.0.0 ([changelog](CHANGELOG.md), [releases](https://github.com/zuura15/ai-query-intent-templates/releases))
+
 A flat list of **848 generic question templates** that people use with search engines and AI assistants. Each template uses the placeholders **X**, **Y** and, only where it is really needed, **Z**. Each one is labelled with an **intent** from a fixed set of 30, and says what kind of thing each placeholder stands for (its **slot**), with one filled-in **example**.
 
 ```
