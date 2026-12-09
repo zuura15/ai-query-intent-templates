@@ -1,0 +1,848 @@
+{"id": 1, "template": "What is X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What is blockchain?"}
+{"id": 2, "template": "What are X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What are NFTs?"}
+{"id": 3, "template": "What's X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What's inflation?"}
+{"id": 4, "template": "Explain X", "intent": "Definition", "slots": {"X": "concept"}, "example": "Explain quantum computing"}
+{"id": 5, "template": "Can you explain X to me like I'm Y?", "intent": "Definition", "slots": {"X": "concept", "Y": "audience"}, "example": "Can you explain photosynthesis to me like I'm 10?"}
+{"id": 6, "template": "Explain X like I'm 5", "intent": "Definition", "slots": {"X": "concept"}, "example": "Explain inflation like I'm 5"}
+{"id": 7, "template": "What does X mean?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What does déjà vu mean?"}
+{"id": 8, "template": "What does X stand for?", "intent": "Definition", "slots": {"X": "word"}, "example": "What does NASA stand for?"}
+{"id": 9, "template": "What is X in Y?", "intent": "Definition", "slots": {"X": "word", "Y": "context"}, "example": "What is a server in computing?"}
+{"id": 10, "template": "What does X mean in Y?", "intent": "Definition", "slots": {"X": "word", "Y": "context"}, "example": "What does \"cap\" mean in slang?"}
+{"id": 11, "template": "What is the difference between X and Y called?", "intent": "Definition", "slots": {"X": "concept", "Y": "concept"}, "example": "What is the difference between weather and climate called?"}
+{"id": 12, "template": "What is the term for X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What is the term for fear of heights?"}
+{"id": 13, "template": "What is X called in Y?", "intent": "Definition", "slots": {"X": "concept", "Y": "language"}, "example": "What is \"thank you\" called in Japanese?"}
+{"id": 14, "template": "What is another name for X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What is another name for eggplant?"}
+{"id": 15, "template": "Is there a word for X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "Is there a word for the smell after rain?"}
+{"id": 16, "template": "Define X", "intent": "Definition", "slots": {"X": "concept"}, "example": "Define entropy"}
+{"id": 17, "template": "ELI5 X", "intent": "Definition", "slots": {"X": "concept"}, "example": "ELI5 quantum entanglement"}
+{"id": 18, "template": "What is X, exactly?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What is GDPR, exactly?"}
+{"id": 19, "template": "What counts as X?", "intent": "Definition", "slots": {"X": "concept"}, "example": "What counts as a recession?"}
+{"id": 20, "template": "Tell me about X", "intent": "Definition", "slots": {"X": "topic"}, "example": "Tell me about the Roman Empire"}
+{"id": 21, "template": "Give me an overview of X", "intent": "Definition", "slots": {"X": "topic"}, "example": "Give me an overview of machine learning"}
+{"id": 22, "template": "What is the deal with X?", "intent": "Definition", "slots": {"X": "topic"}, "example": "What is the deal with daylight saving time?"}
+{"id": 23, "template": "How does X work?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "How does a microwave work?"}
+{"id": 24, "template": "How does X work in Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "context"}, "example": "How does gravity work in space?"}
+{"id": 25, "template": "How does X actually work?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "How does Wi-Fi actually work?"}
+{"id": 26, "template": "How does X happen?", "intent": "Explanation & mechanism", "slots": {"X": "event"}, "example": "How does rain happen?"}
+{"id": 27, "template": "How did X happen?", "intent": "Explanation & mechanism", "slots": {"X": "event"}, "example": "How did the Cold War happen?"}
+{"id": 28, "template": "How did X become Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "attribute"}, "example": "How did Pluto become a dwarf planet?"}
+{"id": 29, "template": "How did X start?", "intent": "Explanation & mechanism", "slots": {"X": "event"}, "example": "How did the internet start?"}
+{"id": 30, "template": "How is X made?", "intent": "Explanation & mechanism", "slots": {"X": "product"}, "example": "How is cheese made?"}
+{"id": 31, "template": "What is X made of?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "What is glass made of?"}
+{"id": 32, "template": "How does X affect Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "entity"}, "example": "How does caffeine affect sleep?"}
+{"id": 33, "template": "How does X relate to Y?", "intent": "Explanation & mechanism", "slots": {"X": "concept", "Y": "concept"}, "example": "How does supply relate to demand?"}
+{"id": 34, "template": "How does X lead to Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "outcome"}, "example": "How does smoking lead to lung cancer?"}
+{"id": 35, "template": "How does X help with Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "goal"}, "example": "How does exercise help with stress?"}
+{"id": 36, "template": "What role does X play in Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "process"}, "example": "What role does the liver play in digestion?"}
+{"id": 37, "template": "How is X used?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "How is baking soda used?"}
+{"id": 38, "template": "What is X used for?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "What is a VPN used for?"}
+{"id": 39, "template": "What does X look like?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "What does a black hole look like?"}
+{"id": 40, "template": "How does X feel?", "intent": "Explanation & mechanism", "slots": {"X": "event"}, "example": "How does skydiving feel?"}
+{"id": 41, "template": "What is it like to X?", "intent": "Explanation & mechanism", "slots": {"X": "action"}, "example": "What is it like to live in Japan?"}
+{"id": 42, "template": "What is it like to be X?", "intent": "Explanation & mechanism", "slots": {"X": "person"}, "example": "What is it like to be a pilot?"}
+{"id": 43, "template": "How does X change over time?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "How does the climate change over time?"}
+{"id": 44, "template": "How has X changed since Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "time"}, "example": "How has social media changed since 2010?"}
+{"id": 45, "template": "How do people use X?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "How do people use Notion?"}
+{"id": 46, "template": "What goes into X?", "intent": "Explanation & mechanism", "slots": {"X": "entity"}, "example": "What goes into making a vaccine?"}
+{"id": 47, "template": "What is the science behind X?", "intent": "Explanation & mechanism", "slots": {"X": "concept"}, "example": "What is the science behind dreams?"}
+{"id": 48, "template": "How does X know Y?", "intent": "Explanation & mechanism", "slots": {"X": "entity", "Y": "entity"}, "example": "How does my phone know my location?"}
+{"id": 49, "template": "Why is X?", "intent": "Causal reasoning", "slots": {"X": "entity"}, "example": "Why is the sky blue?"}
+{"id": 50, "template": "Why is X Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "attribute"}, "example": "Why is the ocean salty?"}
+{"id": 51, "template": "Why does X happen?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "Why does thunder happen?"}
+{"id": 52, "template": "Why did X happen?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "Why did the dinosaurs go extinct?"}
+{"id": 53, "template": "Why do X do Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "action"}, "example": "Why do cats knead blankets?"}
+{"id": 54, "template": "Why did X do Y?", "intent": "Causal reasoning", "slots": {"X": "person", "Y": "action"}, "example": "Why did Elon Musk buy Twitter?"}
+{"id": 55, "template": "Why would X do Y?", "intent": "Causal reasoning", "slots": {"X": "person", "Y": "action"}, "example": "Why would a company buy back its own stock?"}
+{"id": 56, "template": "Why would someone X?", "intent": "Causal reasoning", "slots": {"X": "action"}, "example": "Why would someone want to live off the grid?"}
+{"id": 57, "template": "Why do people X?", "intent": "Causal reasoning", "slots": {"X": "action"}, "example": "Why do people yawn?"}
+{"id": 58, "template": "Why can't X Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "action"}, "example": "Why can't humans breathe underwater?"}
+{"id": 59, "template": "Why can X Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "action"}, "example": "Why can birds fly?"}
+{"id": 60, "template": "Why don't people X?", "intent": "Causal reasoning", "slots": {"X": "action"}, "example": "Why don't people use Linux?"}
+{"id": 61, "template": "Why isn't X Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "attribute"}, "example": "Why isn't Pluto a planet?"}
+{"id": 62, "template": "Why am I X?", "intent": "Causal reasoning", "slots": {"X": "attribute"}, "example": "Why am I always tired?"}
+{"id": 63, "template": "Why does X make Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "outcome"}, "example": "Why does sugar make kids hyper?"}
+{"id": 64, "template": "Why does X cause Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "outcome"}, "example": "Why does the moon cause tides?"}
+{"id": 65, "template": "What causes X?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "What causes earthquakes?"}
+{"id": 66, "template": "What caused X?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "What caused the 2008 financial crisis?"}
+{"id": 67, "template": "What are the causes of X?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "What are the causes of climate change?"}
+{"id": 68, "template": "What led to X?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "What led to World War I?"}
+{"id": 69, "template": "What triggers X?", "intent": "Causal reasoning", "slots": {"X": "event"}, "example": "What triggers migraines?"}
+{"id": 70, "template": "What makes X Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "attribute"}, "example": "What makes a good leader?"}
+{"id": 71, "template": "Is X caused by Y?", "intent": "Causal reasoning", "slots": {"X": "event", "Y": "entity"}, "example": "Is baldness caused by stress?"}
+{"id": 72, "template": "Does X cause Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "outcome"}, "example": "Does coffee cause anxiety?"}
+{"id": 73, "template": "Why is X so Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "attribute"}, "example": "Why is rent so high?"}
+{"id": 74, "template": "Why do people like X?", "intent": "Causal reasoning", "slots": {"X": "entity"}, "example": "Why do people like pineapple on pizza?"}
+{"id": 75, "template": "Why do people hate X?", "intent": "Causal reasoning", "slots": {"X": "entity"}, "example": "Why do people hate Mondays?"}
+{"id": 76, "template": "Why is X important?", "intent": "Causal reasoning", "slots": {"X": "topic"}, "example": "Why is sleep important?"}
+{"id": 77, "template": "Why does X need Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "entity"}, "example": "Why does a plant need sunlight?"}
+{"id": 78, "template": "Why was X invented?", "intent": "Causal reasoning", "slots": {"X": "entity"}, "example": "Why was the Eiffel Tower invented?"}
+{"id": 79, "template": "Why is X called Y?", "intent": "Causal reasoning", "slots": {"X": "entity", "Y": "word"}, "example": "Why is Thanksgiving called Thanksgiving?"}
+{"id": 80, "template": "Why not X?", "intent": "Causal reasoning", "slots": {"X": "option"}, "example": "Why not electric cars?"}
+{"id": 81, "template": "Why do I X when I Y?", "intent": "Causal reasoning", "slots": {"X": "action", "Y": "action"}, "example": "Why do I sneeze when I look at the sun?"}
+{"id": 82, "template": "What happens if X?", "intent": "Consequence & prediction", "slots": {"X": "condition"}, "example": "What happens if you stop paying your credit card?"}
+{"id": 83, "template": "What happens when X?", "intent": "Consequence & prediction", "slots": {"X": "condition"}, "example": "What happens when you drink too much coffee?"}
+{"id": 84, "template": "What happens after X?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "What happens after you submit a job application?"}
+{"id": 85, "template": "What happens to X when Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "condition"}, "example": "What happens to your body when you stop eating sugar?"}
+{"id": 86, "template": "What will happen to X?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "What will happen to Twitter?"}
+{"id": 87, "template": "What will happen next?", "intent": "Consequence & prediction", "slots": {}, "example": "What will happen next?"}
+{"id": 88, "template": "What happened to X?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "What happened to Blockbuster?"}
+{"id": 89, "template": "What happened in X?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "What happened in the French Revolution?"}
+{"id": 90, "template": "What happened between X and Y?", "intent": "Consequence & prediction", "slots": {"X": "person", "Y": "person"}, "example": "What happened between Drake and Kendrick Lamar?"}
+{"id": 91, "template": "What are the effects of X?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "What are the effects of caffeine?"}
+{"id": 92, "template": "What are the side effects of X?", "intent": "Consequence & prediction", "slots": {"X": "product"}, "example": "What are the side effects of ibuprofen?"}
+{"id": 93, "template": "What are the risks of X?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "What are the risks of vaping?"}
+{"id": 94, "template": "What are the benefits of X?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "What are the benefits of meditation?"}
+{"id": 95, "template": "What are the pros and cons of X?", "intent": "Consequence & prediction", "slots": {"X": "option"}, "example": "What are the pros and cons of remote work?"}
+{"id": 96, "template": "What is the impact of X on Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "entity"}, "example": "What is the impact of social media on teenagers?"}
+{"id": 97, "template": "Will X happen?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "Will a recession happen?"}
+{"id": 98, "template": "Will X happen again?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "Will COVID happen again?"}
+{"id": 99, "template": "Will X Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "action"}, "example": "Will Tesla launch a cheaper car?"}
+{"id": 100, "template": "Will X ever Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "action"}, "example": "Will humans ever live on Mars?"}
+{"id": 101, "template": "Will X affect Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "entity"}, "example": "Will AI affect my job?"}
+{"id": 102, "template": "Can X cause Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "outcome"}, "example": "Can stress cause hair loss?"}
+{"id": 103, "template": "How likely is X?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "How likely is a power outage this winter?"}
+{"id": 104, "template": "What are the chances of X?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "What are the chances of rain tomorrow?"}
+{"id": 105, "template": "What are the possible outcomes of X?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "What are the possible outcomes of the election?"}
+{"id": 106, "template": "What is the worst that could happen if X?", "intent": "Consequence & prediction", "slots": {"X": "condition"}, "example": "What is the worst that could happen if I skip my flight?"}
+{"id": 107, "template": "What should I expect from X?", "intent": "Consequence & prediction", "slots": {"X": "event"}, "example": "What should I expect from a colonoscopy?"}
+{"id": 108, "template": "What are the signs of X?", "intent": "Consequence & prediction", "slots": {"X": "problem"}, "example": "What are the signs of dehydration?"}
+{"id": 109, "template": "What are the symptoms of X?", "intent": "Consequence & prediction", "slots": {"X": "problem"}, "example": "What are the symptoms of the flu?"}
+{"id": 110, "template": "What will X look like in Y years?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "quantity"}, "example": "What will AI look like in 10 years?"}
+{"id": 111, "template": "What is the future of X?", "intent": "Consequence & prediction", "slots": {"X": "topic"}, "example": "What is the future of electric vehicles?"}
+{"id": 112, "template": "Will X replace Y?", "intent": "Consequence & prediction", "slots": {"X": "entity", "Y": "entity"}, "example": "Will AI replace programmers?"}
+{"id": 113, "template": "What is the forecast for X?", "intent": "Consequence & prediction", "slots": {"X": "topic"}, "example": "What is the forecast for the housing market?"}
+{"id": 114, "template": "Will X go up or down?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "Will Bitcoin go up or down?"}
+{"id": 115, "template": "What are the long-term effects of X?", "intent": "Consequence & prediction", "slots": {"X": "entity"}, "example": "What are the long-term effects of smoking?"}
+{"id": 116, "template": "Does X go away?", "intent": "Consequence & prediction", "slots": {"X": "problem"}, "example": "Do hiccups go away?"}
+{"id": 117, "template": "What's the weather in X?", "intent": "Consequence & prediction", "slots": {"X": "place"}, "example": "What's the weather in Seattle?"}
+{"id": 118, "template": "Will it rain in X?", "intent": "Consequence & prediction", "slots": {"X": "place"}, "example": "Will it rain in London?"}
+{"id": 119, "template": "X weather tomorrow", "intent": "Consequence & prediction", "slots": {"X": "place"}, "example": "Tokyo weather tomorrow"}
+{"id": 120, "template": "What are the symptoms of X in Y?", "intent": "Consequence & prediction", "slots": {"X": "problem", "Y": "person"}, "example": "What are the symptoms of ADHD in adults?"}
+{"id": 121, "template": "What if X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "condition"}, "example": "What if the sun disappeared?"}
+{"id": 122, "template": "What if X is Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "attribute"}, "example": "What if the Earth is flat?"}
+{"id": 123, "template": "What if X never happened?", "intent": "Hypothetical & counterfactual", "slots": {"X": "event"}, "example": "What if World War II never happened?"}
+{"id": 124, "template": "What would happen if X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "condition"}, "example": "What would happen if you drank salt water?"}
+{"id": 125, "template": "What would happen if X Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "action"}, "example": "What would happen if the moon exploded?"}
+{"id": 126, "template": "What would happen if there was no X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity"}, "example": "What would happen if there was no internet?"}
+{"id": 127, "template": "What would X look like if Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "condition"}, "example": "What would phones look like if they were transparent?"}
+{"id": 128, "template": "How would X work if Y changed?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "entity"}, "example": "How would the economy work if money changed?"}
+{"id": 129, "template": "How would X change if Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "condition"}, "example": "How would cities change if cars were banned?"}
+{"id": 130, "template": "If X is Y, why not Z?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "attribute", "Z": "option"}, "example": "If the Earth is round, why not dig a tunnel through it?"}
+{"id": 131, "template": "If X is Y, then why is Z?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "attribute", "Z": "outcome"}, "example": "If exercise burns calories, then why is it hard to lose weight?"}
+{"id": 132, "template": "If X, why Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "condition", "Y": "outcome"}, "example": "If it's cold in space, why are summers hot?"}
+{"id": 133, "template": "If I X, would Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "action", "Y": "outcome"}, "example": "If I quit my job, would I get unemployment?"}
+{"id": 134, "template": "If I X, what happens to Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "action", "Y": "entity"}, "example": "If I sell my house, what happens to my mortgage?"}
+{"id": 135, "template": "Imagine a world where X", "intent": "Hypothetical & counterfactual", "slots": {"X": "condition"}, "example": "Imagine a world where nobody has to work"}
+{"id": 136, "template": "Would X be Y if Z?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "attribute", "Z": "condition"}, "example": "Would the moon be visible if the sky was always bright?"}
+{"id": 137, "template": "What would have happened if X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "condition"}, "example": "What would have happened if the dinosaurs survived?"}
+{"id": 138, "template": "What could have caused X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "event"}, "example": "What could have caused the outage?"}
+{"id": 139, "template": "What if I'm wrong about X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "topic"}, "example": "What if I'm wrong about my career choice?"}
+{"id": 140, "template": "What if the opposite of X is true?", "intent": "Hypothetical & counterfactual", "slots": {"X": "claim"}, "example": "What if the opposite of \"breakfast is important\" is true?"}
+{"id": 141, "template": "What would you do if you were X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "person"}, "example": "What would you do if you were the president?"}
+{"id": 142, "template": "What would X do?", "intent": "Hypothetical & counterfactual", "slots": {"X": "person"}, "example": "What would Sherlock Holmes do?"}
+{"id": 143, "template": "Is it possible that X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "claim"}, "example": "Is it possible that cats see ghosts?"}
+{"id": 144, "template": "Is it possible for X to Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "action"}, "example": "Is it possible for humans to photosynthesize?"}
+{"id": 145, "template": "What are some alternative explanations for X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "event"}, "example": "What are some alternative explanations for crop circles?"}
+{"id": 146, "template": "What am I missing about X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "topic"}, "example": "What am I missing about investing?"}
+{"id": 147, "template": "What assumptions am I making about X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "topic"}, "example": "What assumptions am I making about my customers?"}
+{"id": 148, "template": "Challenge my thinking on X", "intent": "Hypothetical & counterfactual", "slots": {"X": "topic"}, "example": "Challenge my thinking on remote work"}
+{"id": 149, "template": "Play devil's advocate on X", "intent": "Hypothetical & counterfactual", "slots": {"X": "topic"}, "example": "Play devil's advocate on universal basic income"}
+{"id": 150, "template": "What would it take for X to Y?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity", "Y": "action"}, "example": "What would it take for humans to colonize Mars?"}
+{"id": 151, "template": "How would the world be different without X?", "intent": "Hypothetical & counterfactual", "slots": {"X": "entity"}, "example": "How would the world be different without plastic?"}
+{"id": 152, "template": "Who is X?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "Who is the CEO of Apple?"}
+{"id": 153, "template": "Who was X?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "Who was Nikola Tesla?"}
+{"id": 154, "template": "Who is X to Y?", "intent": "Fact & attribute lookup", "slots": {"X": "person", "Y": "person"}, "example": "Who is Zendaya to Tom Holland?"}
+{"id": 155, "template": "Who is X married to?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "Who is Taylor Swift married to?"}
+{"id": 156, "template": "Who owns X?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "Who owns TikTok?"}
+{"id": 157, "template": "Who invented X?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "Who invented the telephone?"}
+{"id": 158, "template": "Who wrote X?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "Who wrote 1984?"}
+{"id": 159, "template": "Who plays X?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "Who plays Wednesday Addams?"}
+{"id": 160, "template": "Who won X?", "intent": "Fact & attribute lookup", "slots": {"X": "event"}, "example": "Who won the last World Cup?"}
+{"id": 161, "template": "Who is the X of Y?", "intent": "Fact & attribute lookup", "slots": {"X": "role", "Y": "entity"}, "example": "Who is the president of France?"}
+{"id": 162, "template": "Who is responsible for X?", "intent": "Fact & attribute lookup", "slots": {"X": "event"}, "example": "Who is responsible for climate change?"}
+{"id": 163, "template": "Which X is Y?", "intent": "Fact & attribute lookup", "slots": {"X": "category", "Y": "attribute"}, "example": "Which planet is the hottest?"}
+{"id": 164, "template": "Which X has Y?", "intent": "Fact & attribute lookup", "slots": {"X": "category", "Y": "attribute"}, "example": "Which country has the most people?"}
+{"id": 165, "template": "What kind of X is Y?", "intent": "Fact & attribute lookup", "slots": {"X": "category", "Y": "entity"}, "example": "What kind of dog is a husky?"}
+{"id": 166, "template": "What category does X fall under?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "What category does a tomato fall under?"}
+{"id": 167, "template": "What are the characteristics of X?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "What are the characteristics of a narcissist?"}
+{"id": 168, "template": "What are the parts of X?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "What are the parts of a flower?"}
+{"id": 169, "template": "What is the capital of X?", "intent": "Fact & attribute lookup", "slots": {"X": "place"}, "example": "What is the capital of Australia?"}
+{"id": 170, "template": "What country is X in?", "intent": "Fact & attribute lookup", "slots": {"X": "place"}, "example": "What country is Paris in?"}
+{"id": 171, "template": "What is X's real name?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "What is Drake's real name?"}
+{"id": 172, "template": "What is X's net worth?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "What is Jeff Bezos's net worth?"}
+{"id": 173, "template": "How is X doing?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "How is the stock market doing?"}
+{"id": 174, "template": "Is X still alive?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "Is Betty White still alive?"}
+{"id": 175, "template": "Is X still together with Y?", "intent": "Fact & attribute lookup", "slots": {"X": "person", "Y": "person"}, "example": "Is Brad Pitt still together with Ines de Ramon?"}
+{"id": 176, "template": "What is X's status?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "What is my Amazon order's status?"}
+{"id": 177, "template": "What is the latest on X?", "intent": "Fact & attribute lookup", "slots": {"X": "topic"}, "example": "What is the latest on the Gaza ceasefire?"}
+{"id": 178, "template": "X news", "intent": "Fact & attribute lookup", "slots": {"X": "topic"}, "example": "AI news"}
+{"id": 179, "template": "X facts", "intent": "Fact & attribute lookup", "slots": {"X": "topic"}, "example": "Cat facts"}
+{"id": 180, "template": "Tell me something interesting about X", "intent": "Fact & attribute lookup", "slots": {"X": "topic"}, "example": "Tell me something interesting about octopuses"}
+{"id": 181, "template": "What is X known for?", "intent": "Fact & attribute lookup", "slots": {"X": "person"}, "example": "What is Mozart known for?"}
+{"id": 182, "template": "What does X do?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "What does a paralegal do?"}
+{"id": 183, "template": "What is the history of X?", "intent": "Fact & attribute lookup", "slots": {"X": "topic"}, "example": "What is the history of Halloween?"}
+{"id": 184, "template": "What is the origin of X?", "intent": "Fact & attribute lookup", "slots": {"X": "entity"}, "example": "What is the origin of chess?"}
+{"id": 185, "template": "What is X based on?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "What is The Matrix based on?"}
+{"id": 186, "template": "What is X about?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "What is Inception about?"}
+{"id": 187, "template": "What is X rated?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "What is Oppenheimer rated?"}
+{"id": 188, "template": "What genre is X?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "What genre is Breaking Bad?"}
+{"id": 189, "template": "What is the plot of X?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "What is the plot of Hamlet?"}
+{"id": 190, "template": "What is the ending of X?", "intent": "Fact & attribute lookup", "slots": {"X": "creative_work"}, "example": "What is the ending of Lost?"}
+{"id": 191, "template": "What is the population of X?", "intent": "Fact & attribute lookup", "slots": {"X": "place"}, "example": "What is the population of Canada?"}
+{"id": 192, "template": "How many X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How many bones are in the human body?"}
+{"id": 193, "template": "How many X are in Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity", "Y": "entity"}, "example": "How many cups are in a gallon?"}
+{"id": 194, "template": "How many X does it take to Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity", "Y": "action"}, "example": "How many coats of paint does it take to cover a dark wall?"}
+{"id": 195, "template": "How many X do I need for Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity", "Y": "task"}, "example": "How many eggs do I need for a cake?"}
+{"id": 196, "template": "How much is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "product"}, "example": "How much is an iPhone 16?"}
+{"id": 197, "template": "How much does X cost?", "intent": "Quantity, measurement & calculation", "slots": {"X": "product"}, "example": "How much does a Tesla Model 3 cost?"}
+{"id": 198, "template": "How much should I pay for X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "product"}, "example": "How much should I pay for a used car?"}
+{"id": 199, "template": "How much X do I need?", "intent": "Quantity, measurement & calculation", "slots": {"X": "substance"}, "example": "How much water do I need?"}
+{"id": 200, "template": "How much X is in Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "substance", "Y": "entity"}, "example": "How much sugar is in a can of Coke?"}
+{"id": 201, "template": "How much is X in Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "quantity", "Y": "unit"}, "example": "How much is 100 dollars in euros?"}
+{"id": 202, "template": "How much does X weigh?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How much does an elephant weigh?"}
+{"id": 203, "template": "How old is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How old is the Earth?"}
+{"id": 204, "template": "How tall is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How tall is Mount Everest?"}
+{"id": 205, "template": "How big is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How big is the moon?"}
+{"id": 206, "template": "How far is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "place"}, "example": "How far is the moon?"}
+{"id": 207, "template": "How far is X from Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "place", "Y": "place"}, "example": "How far is New York from Boston?"}
+{"id": 208, "template": "How long is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How long is the Great Wall of China?"}
+{"id": 209, "template": "How fast is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How fast is a cheetah?"}
+{"id": 210, "template": "How heavy is X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "How heavy is a bowling ball?"}
+{"id": 211, "template": "How often should I X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "action"}, "example": "How often should I water my plants?"}
+{"id": 212, "template": "How often does X happen?", "intent": "Quantity, measurement & calculation", "slots": {"X": "event"}, "example": "How often does a leap year happen?"}
+{"id": 213, "template": "What is the size of X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "What is the size of a king mattress?"}
+{"id": 214, "template": "What is the average X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute"}, "example": "What is the average salary?"}
+{"id": 215, "template": "What is the average X of Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute", "Y": "entity"}, "example": "What is the average height of a man in the US?"}
+{"id": 216, "template": "What is the normal X for Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute", "Y": "person"}, "example": "What is the normal blood pressure for an adult?"}
+{"id": 217, "template": "What is the recommended X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute"}, "example": "What is the recommended daily water intake?"}
+{"id": 218, "template": "What is the maximum X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute"}, "example": "What is the maximum 401k contribution?"}
+{"id": 219, "template": "What is the minimum X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute"}, "example": "What is the minimum wage in California?"}
+{"id": 220, "template": "What is X worth?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "What is a 1965 Mustang worth?"}
+{"id": 221, "template": "What is the salary of X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "role"}, "example": "What is the salary of a software engineer?"}
+{"id": 222, "template": "What is X plus Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "quantity", "Y": "quantity"}, "example": "What is 15 plus 27?"}
+{"id": 223, "template": "What is X percent of Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "quantity", "Y": "quantity"}, "example": "What is 20 percent of 80?"}
+{"id": 224, "template": "What is X divided by Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "quantity", "Y": "quantity"}, "example": "What is 144 divided by 12?"}
+{"id": 225, "template": "Calculate X", "intent": "Quantity, measurement & calculation", "slots": {"X": "expression"}, "example": "Calculate 15% tip on $64"}
+{"id": 226, "template": "Convert X to Y", "intent": "Quantity, measurement & calculation", "slots": {"X": "unit", "Y": "unit"}, "example": "Convert 5 miles to kilometers"}
+{"id": 227, "template": "X to Y", "intent": "Quantity, measurement & calculation", "slots": {"X": "unit", "Y": "unit"}, "example": "Celsius to Fahrenheit"}
+{"id": 228, "template": "X calculator", "intent": "Quantity, measurement & calculation", "slots": {"X": "topic"}, "example": "BMI calculator"}
+{"id": 229, "template": "What is the exchange rate for X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "currency"}, "example": "What is the exchange rate for euros?"}
+{"id": 230, "template": "How much is X worth in Y?", "intent": "Quantity, measurement & calculation", "slots": {"X": "quantity", "Y": "currency"}, "example": "How much is 500 USD worth in yen?"}
+{"id": 231, "template": "What is the ROI of X?", "intent": "Quantity, measurement & calculation", "slots": {"X": "entity"}, "example": "What is the ROI of solar panels?"}
+{"id": 232, "template": "What is the difference in X between Y and Z?", "intent": "Quantity, measurement & calculation", "slots": {"X": "attribute", "Y": "entity", "Z": "entity"}, "example": "What is the difference in price between an iPhone and a Galaxy?"}
+{"id": 233, "template": "Solve X", "intent": "Quantity, measurement & calculation", "slots": {"X": "problem"}, "example": "Solve 3x + 5 = 20"}
+{"id": 234, "template": "Solve this equation: X", "intent": "Quantity, measurement & calculation", "slots": {"X": "expression"}, "example": "Solve this equation: 2x^2 - 8 = 0"}
+{"id": 235, "template": "Answer this X", "intent": "Quantity, measurement & calculation", "slots": {"X": "problem"}, "example": "Answer this riddle"}
+{"id": 236, "template": "When is X?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "When is the Super Bowl?"}
+{"id": 237, "template": "When was X?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "When was the iPhone released?"}
+{"id": 238, "template": "When did X happen?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "When did the French Revolution happen?"}
+{"id": 239, "template": "When will X happen?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "When will the next solar eclipse happen?"}
+{"id": 240, "template": "When will X be released?", "intent": "Time & schedule", "slots": {"X": "product"}, "example": "When will GTA 6 be released?"}
+{"id": 241, "template": "When is X coming out?", "intent": "Time & schedule", "slots": {"X": "product"}, "example": "When is the new iPhone coming out?"}
+{"id": 242, "template": "When does X start?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "When does school start?"}
+{"id": 243, "template": "When does X end?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "When does daylight saving time end?"}
+{"id": 244, "template": "When does X open?", "intent": "Time & schedule", "slots": {"X": "place"}, "example": "When does Costco open?"}
+{"id": 245, "template": "What time does X open?", "intent": "Time & schedule", "slots": {"X": "place"}, "example": "What time does Walmart open?"}
+{"id": 246, "template": "What time is X?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "What time is sunset?"}
+{"id": 247, "template": "What time is X in Y?", "intent": "Time & schedule", "slots": {"X": "event", "Y": "place"}, "example": "What time is the game in Pacific time?"}
+{"id": 248, "template": "What day is X?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "What day is Thanksgiving?"}
+{"id": 249, "template": "What year did X happen?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "What year did the Titanic sink?"}
+{"id": 250, "template": "What date is X?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "What date is Easter?"}
+{"id": 251, "template": "How long does it take to X?", "intent": "Time & schedule", "slots": {"X": "action"}, "example": "How long does it take to fly from New York to London?"}
+{"id": 252, "template": "How long will X take?", "intent": "Time & schedule", "slots": {"X": "task"}, "example": "How long will the drive take?"}
+{"id": 253, "template": "How long ago did X happen?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "How long ago did the dinosaurs go extinct?"}
+{"id": 254, "template": "How long has X been Y?", "intent": "Time & schedule", "slots": {"X": "entity", "Y": "attribute"}, "example": "How long has Spotify been around?"}
+{"id": 255, "template": "How long until X?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "How long until Christmas?"}
+{"id": 256, "template": "How long do I have to X?", "intent": "Time & schedule", "slots": {"X": "action"}, "example": "How long do I have to file my taxes?"}
+{"id": 257, "template": "How long should I X?", "intent": "Time & schedule", "slots": {"X": "action"}, "example": "How long should I boil an egg?"}
+{"id": 258, "template": "How many days between X and Y?", "intent": "Time & schedule", "slots": {"X": "time", "Y": "time"}, "example": "How many days between Christmas and New Year?"}
+{"id": 259, "template": "Is X open on Y?", "intent": "Time & schedule", "slots": {"X": "place", "Y": "time"}, "example": "Is Target open on Thanksgiving?"}
+{"id": 260, "template": "Is X still happening?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "Is the sale still happening?"}
+{"id": 261, "template": "Is X out yet?", "intent": "Time & schedule", "slots": {"X": "product"}, "example": "Is GTA 6 out yet?"}
+{"id": 262, "template": "Is X over?", "intent": "Time & schedule", "slots": {"X": "event"}, "example": "Is the strike over?"}
+{"id": 263, "template": "What are the hours for X?", "intent": "Time & schedule", "slots": {"X": "place"}, "example": "What are the hours for the DMV?"}
+{"id": 264, "template": "X release date", "intent": "Time & schedule", "slots": {"X": "product"}, "example": "Avatar 3 release date"}
+{"id": 265, "template": "X schedule", "intent": "Time & schedule", "slots": {"X": "entity"}, "example": "NFL schedule"}
+{"id": 266, "template": "When should I X?", "intent": "Time & schedule", "slots": {"X": "action"}, "example": "When should I plant tomatoes?"}
+{"id": 267, "template": "What is the best time to X?", "intent": "Time & schedule", "slots": {"X": "action"}, "example": "What is the best time to visit Japan?"}
+{"id": 268, "template": "When is the deadline for X?", "intent": "Time & schedule", "slots": {"X": "task"}, "example": "When is the deadline for FAFSA?"}
+{"id": 269, "template": "How often is X updated?", "intent": "Time & schedule", "slots": {"X": "entity"}, "example": "How often is the iOS updated?"}
+{"id": 270, "template": "Where is X?", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Where is the Eiffel Tower?"}
+{"id": 271, "template": "Where can I find X?", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Where can I find a notary?"}
+{"id": 272, "template": "Where can I buy X?", "intent": "Location & navigation", "slots": {"X": "product"}, "example": "Where can I buy printer ink?"}
+{"id": 273, "template": "Where can I see X?", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Where can I see the northern lights?"}
+{"id": 274, "template": "Where is X from?", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Where is coffee from?"}
+{"id": 275, "template": "Where should I X?", "intent": "Location & navigation", "slots": {"X": "action"}, "example": "Where should I eat in Rome?"}
+{"id": 276, "template": "Where in X is Y?", "intent": "Location & navigation", "slots": {"X": "place", "Y": "entity"}, "example": "Where in California is Yosemite?"}
+{"id": 277, "template": "X near me", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Pizza near me"}
+{"id": 278, "template": "X near Y", "intent": "Location & navigation", "slots": {"X": "entity", "Y": "place"}, "example": "Coffee shops near Union Square"}
+{"id": 279, "template": "Where is the nearest X?", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Where is the nearest gas station?"}
+{"id": 280, "template": "How do I get to X?", "intent": "Location & navigation", "slots": {"X": "place"}, "example": "How do I get to the airport from downtown?"}
+{"id": 281, "template": "How do I get from X to Y?", "intent": "Location & navigation", "slots": {"X": "place", "Y": "place"}, "example": "How do I get from JFK to Manhattan?"}
+{"id": 282, "template": "Directions from X to Y", "intent": "Location & navigation", "slots": {"X": "place", "Y": "place"}, "example": "Directions from LAX to Disneyland"}
+{"id": 283, "template": "What is the best way to get from X to Y?", "intent": "Location & navigation", "slots": {"X": "place", "Y": "place"}, "example": "What is the best way to get from Boston to New York?"}
+{"id": 284, "template": "Is X far from Y?", "intent": "Location & navigation", "slots": {"X": "place", "Y": "place"}, "example": "Is Oakland far from San Francisco?"}
+{"id": 285, "template": "What is around X?", "intent": "Location & navigation", "slots": {"X": "place"}, "example": "What is around Times Square?"}
+{"id": 286, "template": "What is there to do in X?", "intent": "Location & navigation", "slots": {"X": "place"}, "example": "What is there to do in Austin?"}
+{"id": 287, "template": "Things to do in X", "intent": "Location & navigation", "slots": {"X": "place"}, "example": "Things to do in Chicago"}
+{"id": 288, "template": "Best places to X in Y", "intent": "Location & navigation", "slots": {"X": "action", "Y": "place"}, "example": "Best places to eat in Lisbon"}
+{"id": 289, "template": "X address", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "Costco address"}
+{"id": 290, "template": "Where can I watch X?", "intent": "Location & navigation", "slots": {"X": "creative_work"}, "example": "Where can I watch Oppenheimer?"}
+{"id": 291, "template": "Where is X playing?", "intent": "Location & navigation", "slots": {"X": "event"}, "example": "Where is the Super Bowl playing?"}
+{"id": 292, "template": "What neighborhood is X in?", "intent": "Location & navigation", "slots": {"X": "entity"}, "example": "What neighborhood is the Google office in?"}
+{"id": 293, "template": "How do I X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "How do I reset my router?"}
+{"id": 294, "template": "How to X", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "How to tie a tie"}
+{"id": 295, "template": "How do I X in Y?", "intent": "Procedural how-to", "slots": {"X": "action", "Y": "tool"}, "example": "How do I take a screenshot on a Mac?"}
+{"id": 296, "template": "How do I X with Y?", "intent": "Procedural how-to", "slots": {"X": "action", "Y": "tool"}, "example": "How do I open a PDF with Word?"}
+{"id": 297, "template": "How do I X without Y?", "intent": "Procedural how-to", "slots": {"X": "action", "Y": "tool"}, "example": "How do I make coffee without a coffee maker?"}
+{"id": 298, "template": "How do I X the right way?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "How do I cook rice the right way?"}
+{"id": 299, "template": "What is the easiest way to X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "What is the easiest way to learn guitar?"}
+{"id": 300, "template": "What is the safest way to X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "What is the safest way to store crypto?"}
+{"id": 301, "template": "What's the correct way to X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "What's the correct way to wash a cast iron pan?"}
+{"id": 302, "template": "Step by step guide to X", "intent": "Procedural how-to", "slots": {"X": "task"}, "example": "Step by step guide to changing a tire"}
+{"id": 303, "template": "Walk me through how to X", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "Walk me through how to file my taxes"}
+{"id": 304, "template": "Teach me how to X", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "Teach me how to knit"}
+{"id": 305, "template": "Help me X", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "Help me write a cover letter"}
+{"id": 306, "template": "How do I get started with X?", "intent": "Procedural how-to", "slots": {"X": "topic"}, "example": "How do I get started with investing?"}
+{"id": 307, "template": "How do I set up X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I set up a new iPhone?"}
+{"id": 308, "template": "How do I use X?", "intent": "Procedural how-to", "slots": {"X": "tool"}, "example": "How do I use Excel?"}
+{"id": 309, "template": "How do I make X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I make a budget?"}
+{"id": 310, "template": "How do I learn X?", "intent": "Procedural how-to", "slots": {"X": "skill"}, "example": "How do I learn Spanish?"}
+{"id": 311, "template": "How do I improve X?", "intent": "Procedural how-to", "slots": {"X": "skill"}, "example": "How do I improve my memory?"}
+{"id": 312, "template": "How do I stop X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "How do I stop procrastinating?"}
+{"id": 313, "template": "How do I remove X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I remove a stain from carpet?"}
+{"id": 314, "template": "How do I change X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I change my Gmail password?"}
+{"id": 315, "template": "How do I connect X to Y?", "intent": "Procedural how-to", "slots": {"X": "entity", "Y": "entity"}, "example": "How do I connect AirPods to a Windows laptop?"}
+{"id": 316, "template": "How do I apply for X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I apply for a passport?"}
+{"id": 317, "template": "How do I cancel X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I cancel my Netflix subscription?"}
+{"id": 318, "template": "How do I tell X about Y?", "intent": "Procedural how-to", "slots": {"X": "person", "Y": "topic"}, "example": "How do I tell my boss about a mistake?"}
+{"id": 319, "template": "How do I ask X for Y?", "intent": "Procedural how-to", "slots": {"X": "person", "Y": "entity"}, "example": "How do I ask my landlord for repairs?"}
+{"id": 320, "template": "How do I deal with X?", "intent": "Procedural how-to", "slots": {"X": "problem"}, "example": "How do I deal with anxiety?"}
+{"id": 321, "template": "How do I prepare for X?", "intent": "Procedural how-to", "slots": {"X": "event"}, "example": "How do I prepare for a job interview?"}
+{"id": 322, "template": "How do I know if X is Y?", "intent": "Procedural how-to", "slots": {"X": "entity", "Y": "attribute"}, "example": "How do I know if a banana is ripe?"}
+{"id": 323, "template": "How do I know when X?", "intent": "Procedural how-to", "slots": {"X": "condition"}, "example": "How do I know when to replace my tires?"}
+{"id": 324, "template": "How do I test X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I test a battery?"}
+{"id": 325, "template": "How do I measure X?", "intent": "Procedural how-to", "slots": {"X": "attribute"}, "example": "How do I measure blood pressure?"}
+{"id": 326, "template": "How do I choose X?", "intent": "Procedural how-to", "slots": {"X": "entity"}, "example": "How do I choose a laptop?"}
+{"id": 327, "template": "X tutorial", "intent": "Procedural how-to", "slots": {"X": "topic"}, "example": "Photoshop tutorial"}
+{"id": 328, "template": "Beginner's guide to X", "intent": "Procedural how-to", "slots": {"X": "topic"}, "example": "Beginner's guide to investing"}
+{"id": 329, "template": "What are some ways to X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "What are some ways to save money?"}
+{"id": 330, "template": "What is the best way to X?", "intent": "Procedural how-to", "slots": {"X": "action"}, "example": "What is the best way to learn to code?"}
+{"id": 331, "template": "What do I need to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "What do I need to get a driver's license?"}
+{"id": 332, "template": "What do I need to know before X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "What do I need to know before buying a house?"}
+{"id": 333, "template": "What are the prerequisites for X?", "intent": "Requirements & prerequisites", "slots": {"X": "task"}, "example": "What are the prerequisites for calculus?"}
+{"id": 334, "template": "What documents do I need to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "What documents do I need to renew my passport?"}
+{"id": 335, "template": "What skills do I need to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "What skills do I need to become a data analyst?"}
+{"id": 336, "template": "What tools do I need to X?", "intent": "Requirements & prerequisites", "slots": {"X": "task"}, "example": "What tools do I need to change a tire?"}
+{"id": 337, "template": "What should I bring to X?", "intent": "Requirements & prerequisites", "slots": {"X": "event"}, "example": "What should I bring to a job interview?"}
+{"id": 338, "template": "What should I consider before X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "What should I consider before adopting a dog?"}
+{"id": 339, "template": "What should I look for in X?", "intent": "Requirements & prerequisites", "slots": {"X": "entity"}, "example": "What should I look for in a used car?"}
+{"id": 340, "template": "What should I avoid when X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "What should I avoid when buying a used phone?"}
+{"id": 341, "template": "Do I need X to Y?", "intent": "Requirements & prerequisites", "slots": {"X": "entity", "Y": "action"}, "example": "Do I need a visa to visit Japan?"}
+{"id": 342, "template": "Do I need permission to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "Do I need permission to use a copyrighted song?"}
+{"id": 343, "template": "Am I eligible for X?", "intent": "Requirements & prerequisites", "slots": {"X": "entity"}, "example": "Am I eligible for unemployment?"}
+{"id": 344, "template": "Who can X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "Who can vote in the US?"}
+{"id": 345, "template": "Can I X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "Can I bring snacks into a movie theater?"}
+{"id": 346, "template": "Can I X with Y?", "intent": "Requirements & prerequisites", "slots": {"X": "action", "Y": "entity"}, "example": "Can I travel with a vape?"}
+{"id": 347, "template": "Can I X without Y?", "intent": "Requirements & prerequisites", "slots": {"X": "action", "Y": "entity"}, "example": "Can I use my phone without a SIM card?"}
+{"id": 348, "template": "Can you X if Y?", "intent": "Requirements & prerequisites", "slots": {"X": "action", "Y": "condition"}, "example": "Can you get a refund if you lost the receipt?"}
+{"id": 349, "template": "Am I allowed to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "Am I allowed to park here?"}
+{"id": 350, "template": "Is it legal to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "Is it legal to record a phone call?"}
+{"id": 351, "template": "Is X legal in Y?", "intent": "Requirements & prerequisites", "slots": {"X": "action", "Y": "place"}, "example": "Is weed legal in Texas?"}
+{"id": 352, "template": "Is X mandatory?", "intent": "Requirements & prerequisites", "slots": {"X": "entity"}, "example": "Is health insurance mandatory?"}
+{"id": 353, "template": "Is X required for Y?", "intent": "Requirements & prerequisites", "slots": {"X": "entity", "Y": "task"}, "example": "Is a cover letter required for this job?"}
+{"id": 354, "template": "Do I have to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "Do I have to file taxes?"}
+{"id": 355, "template": "How old do you have to be to X?", "intent": "Requirements & prerequisites", "slots": {"X": "action"}, "example": "How old do you have to be to rent a car?"}
+{"id": 356, "template": "What are the rules for X?", "intent": "Requirements & prerequisites", "slots": {"X": "game"}, "example": "What are the rules for poker?"}
+{"id": 357, "template": "What are the restrictions on X?", "intent": "Requirements & prerequisites", "slots": {"X": "topic"}, "example": "What are the restrictions on carry-on liquids?"}
+{"id": 358, "template": "Why isn't X working?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "Why isn't my Wi-Fi working?"}
+{"id": 359, "template": "Why does X keep Y?", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "symptom"}, "example": "Why does my laptop keep freezing?"}
+{"id": 360, "template": "Why is my X Y?", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "symptom"}, "example": "Why is my phone battery draining so fast?"}
+{"id": 361, "template": "Why is my X not Y?", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "symptom"}, "example": "Why is my printer not printing?"}
+{"id": 362, "template": "Why is my X so Y?", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "symptom"}, "example": "Why is my computer so slow?"}
+{"id": 363, "template": "Why can't I X?", "intent": "Troubleshooting", "slots": {"X": "action"}, "example": "Why can't I log into my account?"}
+{"id": 364, "template": "Why am I getting X?", "intent": "Troubleshooting", "slots": {"X": "error"}, "example": "Why am I getting a 404 error?"}
+{"id": 365, "template": "Why am I getting an error when I X?", "intent": "Troubleshooting", "slots": {"X": "action"}, "example": "Why am I getting an error when I try to upload a file?"}
+{"id": 366, "template": "Why is X slow?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "Why is my internet slow?"}
+{"id": 367, "template": "Why is X showing Y?", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "symptom"}, "example": "Why is my TV showing no signal?"}
+{"id": 368, "template": "Why is X not loading?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "Why is Netflix not loading?"}
+{"id": 369, "template": "Why did X stop working?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "Why did my phone stop working?"}
+{"id": 370, "template": "X not working", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "Bluetooth not working"}
+{"id": 371, "template": "X not working on Y", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "platform"}, "example": "Bluetooth not working on Windows 11"}
+{"id": 372, "template": "X keeps crashing", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "Chrome keeps crashing"}
+{"id": 373, "template": "X is broken", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "My washing machine is broken"}
+{"id": 374, "template": "Fix X", "intent": "Troubleshooting", "slots": {"X": "problem"}, "example": "Fix my resume"}
+{"id": 375, "template": "How do I fix X?", "intent": "Troubleshooting", "slots": {"X": "problem"}, "example": "How do I fix a leaky faucet?"}
+{"id": 376, "template": "How do I fix X on Y?", "intent": "Troubleshooting", "slots": {"X": "problem", "Y": "platform"}, "example": "How do I fix Bluetooth on Windows?"}
+{"id": 377, "template": "How do I get X to work?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "How do I get my printer to work?"}
+{"id": 378, "template": "How do I stop X from Y?", "intent": "Troubleshooting", "slots": {"X": "entity", "Y": "symptom"}, "example": "How do I stop my dog from barking?"}
+{"id": 379, "template": "How do I prevent X?", "intent": "Troubleshooting", "slots": {"X": "problem"}, "example": "How do I prevent mold in the bathroom?"}
+{"id": 380, "template": "How do I recover X?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "How do I recover a deleted file?"}
+{"id": 381, "template": "What does this error mean: X?", "intent": "Troubleshooting", "slots": {"X": "error"}, "example": "What does this error mean: 500 Internal Server Error?"}
+{"id": 382, "template": "What's wrong with X?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "What's wrong with my car?"}
+{"id": 383, "template": "What am I doing wrong with X?", "intent": "Troubleshooting", "slots": {"X": "task"}, "example": "What am I doing wrong with my diet?"}
+{"id": 384, "template": "What could be causing X?", "intent": "Troubleshooting", "slots": {"X": "symptom"}, "example": "What could be causing my headaches?"}
+{"id": 385, "template": "Is there a way to fix X?", "intent": "Troubleshooting", "slots": {"X": "problem"}, "example": "Is there a way to fix a cracked phone screen?"}
+{"id": 386, "template": "My X is not working, what should I do?", "intent": "Troubleshooting", "slots": {"X": "entity"}, "example": "My laptop is not working, what should I do?"}
+{"id": 387, "template": "X vs Y", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "iPhone vs Android"}
+{"id": 388, "template": "Compare X and Y", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Compare Python and Java"}
+{"id": 389, "template": "Compare X, Y and Z", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity", "Z": "entity"}, "example": "Compare iOS, Android and Windows"}
+{"id": 390, "template": "What's the difference between X and Y?", "intent": "Comparison", "slots": {"X": "concept", "Y": "concept"}, "example": "What's the difference between affect and effect?"}
+{"id": 391, "template": "Difference between X and Y", "intent": "Comparison", "slots": {"X": "concept", "Y": "concept"}, "example": "Difference between HTTP and HTTPS"}
+{"id": 392, "template": "How does X compare to Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "How does a hybrid car compare to an electric car?"}
+{"id": 393, "template": "What's the difference between X, Y and Z?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity", "Z": "entity"}, "example": "What's the difference between latte, cappuccino and macchiato?"}
+{"id": 394, "template": "Are X and Y the same?", "intent": "Comparison", "slots": {"X": "concept", "Y": "concept"}, "example": "Are baking soda and baking powder the same?"}
+{"id": 395, "template": "Is X different from Y?", "intent": "Comparison", "slots": {"X": "concept", "Y": "concept"}, "example": "Is a virus different from bacteria?"}
+{"id": 396, "template": "How are X and Y similar?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "How are alligators and crocodiles similar?"}
+{"id": 397, "template": "What do X and Y have in common?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "What do cats and dogs have in common?"}
+{"id": 398, "template": "Is X better than Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Is oat milk better than almond milk?"}
+{"id": 399, "template": "Is X cheaper than Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Is Android cheaper than iPhone?"}
+{"id": 400, "template": "Is X faster than Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Is fiber faster than cable internet?"}
+{"id": 401, "template": "Is X more Y than Z?", "intent": "Comparison", "slots": {"X": "entity", "Y": "criterion", "Z": "entity"}, "example": "Is Tokyo more expensive than Paris?"}
+{"id": 402, "template": "Is X as good as Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Is Kindle as good as a physical book?"}
+{"id": 403, "template": "Which is better, X or Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Which is better, tea or coffee?"}
+{"id": 404, "template": "Which is better for X, Y or Z?", "intent": "Comparison", "slots": {"X": "purpose", "Y": "option", "Z": "option"}, "example": "Which is better for gaming, PC or console?"}
+{"id": 405, "template": "Which came first, X or Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Which came first, the chicken or the egg?"}
+{"id": 406, "template": "X vs Y for Z", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity", "Z": "purpose"}, "example": "Mac vs PC for video editing"}
+{"id": 407, "template": "X vs Y pros and cons", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "Renting vs buying pros and cons"}
+{"id": 408, "template": "What does X have that Y doesn't?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "What does an iPad have that an iPhone doesn't?"}
+{"id": 409, "template": "How much better is X than Y?", "intent": "Comparison", "slots": {"X": "entity", "Y": "entity"}, "example": "How much better is the iPhone 16 than the iPhone 15?"}
+{"id": 410, "template": "Is there a difference between X and Y?", "intent": "Comparison", "slots": {"X": "concept", "Y": "concept"}, "example": "Is there a difference between jam and jelly?"}
+{"id": 411, "template": "What's better than X?", "intent": "Comparison", "slots": {"X": "entity"}, "example": "What's better than Netflix?"}
+{"id": 412, "template": "Should I X or Y?", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "Should I rent or buy a house?"}
+{"id": 413, "template": "Should I buy X or Y?", "intent": "Choice between options", "slots": {"X": "product", "Y": "product"}, "example": "Should I buy an iPhone or a Samsung?"}
+{"id": 414, "template": "Is it X or Y?", "intent": "Choice between options", "slots": {"X": "entity", "Y": "entity"}, "example": "Is it a tomato or a fruit?"}
+{"id": 415, "template": "Which should I choose, X or Y?", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "Which should I choose, a Roth IRA or a traditional IRA?"}
+{"id": 416, "template": "Which one is right for me, X or Y?", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "Which one is right for me, a MacBook Air or a MacBook Pro?"}
+{"id": 417, "template": "Which X should I choose?", "intent": "Choice between options", "slots": {"X": "category"}, "example": "Which laptop should I choose?"}
+{"id": 418, "template": "Which X is best for Y?", "intent": "Choice between options", "slots": {"X": "category", "Y": "purpose"}, "example": "Which credit card is best for travel?"}
+{"id": 419, "template": "Which X is right for me?", "intent": "Choice between options", "slots": {"X": "category"}, "example": "Which phone plan is right for me?"}
+{"id": 420, "template": "Which X would you recommend?", "intent": "Choice between options", "slots": {"X": "category"}, "example": "Which car would you recommend?"}
+{"id": 421, "template": "Would you rather X or Y?", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "Would you rather live without music or without movies?"}
+{"id": 422, "template": "Help me choose between X and Y", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "Help me choose between a MacBook and a Windows laptop"}
+{"id": 423, "template": "I'm torn between X and Y", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "I'm torn between moving to Austin and staying in Denver"}
+{"id": 424, "template": "Pick one: X or Y", "intent": "Choice between options", "slots": {"X": "option", "Y": "option"}, "example": "Pick one: iOS or Android"}
+{"id": 425, "template": "Rank X, Y and Z", "intent": "Choice between options", "slots": {"X": "option", "Y": "option", "Z": "option"}, "example": "Rank coffee, tea and soda"}
+{"id": 426, "template": "X, Y or Z?", "intent": "Choice between options", "slots": {"X": "option", "Y": "option", "Z": "option"}, "example": "Pizza, burgers or tacos?"}
+{"id": 427, "template": "Best X", "intent": "Recommendation", "slots": {"X": "product"}, "example": "Best laptops"}
+{"id": 428, "template": "Best X for Y", "intent": "Recommendation", "slots": {"X": "product", "Y": "purpose"}, "example": "Best laptop for video editing"}
+{"id": 429, "template": "Best X in Y", "intent": "Recommendation", "slots": {"X": "entity", "Y": "place"}, "example": "Best restaurants in Chicago"}
+{"id": 430, "template": "Best X under Y", "intent": "Recommendation", "slots": {"X": "product", "Y": "quantity"}, "example": "Best laptop under $500"}
+{"id": 431, "template": "Best X for beginners", "intent": "Recommendation", "slots": {"X": "topic"}, "example": "Best chess openings for beginners"}
+{"id": 432, "template": "What is the best X?", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "What is the best phone?"}
+{"id": 433, "template": "What is the best X for Y?", "intent": "Recommendation", "slots": {"X": "entity", "Y": "purpose"}, "example": "What is the best credit card for travel?"}
+{"id": 434, "template": "What are the best ways to X?", "intent": "Recommendation", "slots": {"X": "action"}, "example": "What are the best ways to learn Spanish?"}
+{"id": 435, "template": "Recommend X", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "Recommend a good book"}
+{"id": 436, "template": "Recommend a X for Y", "intent": "Recommendation", "slots": {"X": "entity", "Y": "purpose"}, "example": "Recommend a laptop for students"}
+{"id": 437, "template": "Any recommendations for X?", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "Any recommendations for dinner tonight?"}
+{"id": 438, "template": "What X do you recommend?", "intent": "Recommendation", "slots": {"X": "category"}, "example": "What VPN do you recommend?"}
+{"id": 439, "template": "What X should I buy?", "intent": "Recommendation", "slots": {"X": "product"}, "example": "What laptop should I buy?"}
+{"id": 440, "template": "What X should I use for Y?", "intent": "Recommendation", "slots": {"X": "product", "Y": "purpose"}, "example": "What app should I use for budgeting?"}
+{"id": 441, "template": "What X should I watch?", "intent": "Recommendation", "slots": {"X": "category"}, "example": "What movie should I watch?"}
+{"id": 442, "template": "What X should I read?", "intent": "Recommendation", "slots": {"X": "category"}, "example": "What book should I read?"}
+{"id": 443, "template": "What are some good X?", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "What are some good podcasts?"}
+{"id": 444, "template": "What are some good X for Y?", "intent": "Recommendation", "slots": {"X": "entity", "Y": "purpose"}, "example": "What are some good apps for learning Spanish?"}
+{"id": 445, "template": "What are some good alternatives to X?", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "What are some good alternatives to Photoshop?"}
+{"id": 446, "template": "What is a good X for Y?", "intent": "Recommendation", "slots": {"X": "entity", "Y": "person"}, "example": "What is a good gift for a coworker?"}
+{"id": 447, "template": "What is a good substitute for X?", "intent": "Recommendation", "slots": {"X": "ingredient"}, "example": "What is a good substitute for eggs?"}
+{"id": 448, "template": "What can I use instead of X?", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "What can I use instead of butter?"}
+{"id": 449, "template": "Top 10 X", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "Top 10 movies of all time"}
+{"id": 450, "template": "Top X for Y", "intent": "Recommendation", "slots": {"X": "entity", "Y": "purpose"}, "example": "Top laptops for programming"}
+{"id": 451, "template": "Alternatives to X", "intent": "Recommendation", "slots": {"X": "entity"}, "example": "Alternatives to Slack"}
+{"id": 452, "template": "Cheapest X", "intent": "Recommendation", "slots": {"X": "product"}, "example": "Cheapest flights to Hawaii"}
+{"id": 453, "template": "What's a good X to start with?", "intent": "Recommendation", "slots": {"X": "topic"}, "example": "What's a good programming language to start with?"}
+{"id": 454, "template": "Where should I go for X?", "intent": "Recommendation", "slots": {"X": "purpose"}, "example": "Where should I go for vacation?"}
+{"id": 455, "template": "What should I wear to X?", "intent": "Recommendation", "slots": {"X": "event"}, "example": "What should I wear to a wedding?"}
+{"id": 456, "template": "What should I watch tonight?", "intent": "Recommendation", "slots": {}, "example": "What should I watch tonight?"}
+{"id": 457, "template": "What should I read next?", "intent": "Recommendation", "slots": {}, "example": "What should I read next?"}
+{"id": 458, "template": "What gift should I get for X?", "intent": "Recommendation", "slots": {"X": "person"}, "example": "What gift should I get for my mom?"}
+{"id": 459, "template": "Should I X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Should I buy a house now?"}
+{"id": 460, "template": "Is X a good idea?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is quitting my job a good idea?"}
+{"id": 461, "template": "Is X worth it?", "intent": "Opinion, advice & decision", "slots": {"X": "entity"}, "example": "Is a gym membership worth it?"}
+{"id": 462, "template": "Is X worth it for Y?", "intent": "Opinion, advice & decision", "slots": {"X": "entity", "Y": "person"}, "example": "Is college worth it for artists?"}
+{"id": 463, "template": "Is it worth X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it worth learning Latin?"}
+{"id": 464, "template": "Is X good for Y?", "intent": "Opinion, advice & decision", "slots": {"X": "entity", "Y": "purpose"}, "example": "Is coffee good for weight loss?"}
+{"id": 465, "template": "Is X bad for Y?", "intent": "Opinion, advice & decision", "slots": {"X": "entity", "Y": "entity"}, "example": "Is sugar bad for your teeth?"}
+{"id": 466, "template": "Is X healthy?", "intent": "Opinion, advice & decision", "slots": {"X": "entity"}, "example": "Is dark chocolate healthy?"}
+{"id": 467, "template": "Is X safe?", "intent": "Opinion, advice & decision", "slots": {"X": "entity"}, "example": "Is aspartame safe?"}
+{"id": 468, "template": "Is X safe for Y?", "intent": "Opinion, advice & decision", "slots": {"X": "entity", "Y": "person"}, "example": "Is honey safe for babies?"}
+{"id": 469, "template": "Is it normal to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it normal to talk to yourself?"}
+{"id": 470, "template": "Is it okay to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it okay to reheat rice?"}
+{"id": 471, "template": "Is it bad to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it bad to crack your knuckles?"}
+{"id": 472, "template": "Is it weird to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it weird to eat dinner at 5 pm?"}
+{"id": 473, "template": "Is it rude to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it rude to wear sunglasses indoors?"}
+{"id": 474, "template": "What do you think about X?", "intent": "Opinion, advice & decision", "slots": {"X": "topic"}, "example": "What do you think about remote work?"}
+{"id": 475, "template": "What do you think about X vs Y?", "intent": "Opinion, advice & decision", "slots": {"X": "option", "Y": "option"}, "example": "What do you think about iOS vs Android?"}
+{"id": 476, "template": "Do you think X?", "intent": "Opinion, advice & decision", "slots": {"X": "claim"}, "example": "Do you think pineapple belongs on pizza?"}
+{"id": 477, "template": "Do you think I should X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Do you think I should change careers?"}
+{"id": 478, "template": "What would you do in my situation?", "intent": "Opinion, advice & decision", "slots": {}, "example": "What would you do in my situation?"}
+{"id": 479, "template": "What would you do if X?", "intent": "Opinion, advice & decision", "slots": {"X": "condition"}, "example": "What would you do if you lost your job?"}
+{"id": 480, "template": "What should I do about X?", "intent": "Opinion, advice & decision", "slots": {"X": "problem"}, "example": "What should I do about a noisy neighbor?"}
+{"id": 481, "template": "What should I do if X?", "intent": "Opinion, advice & decision", "slots": {"X": "condition"}, "example": "What should I do if my flight is cancelled?"}
+{"id": 482, "template": "What can I do about X?", "intent": "Opinion, advice & decision", "slots": {"X": "problem"}, "example": "What can I do about back pain?"}
+{"id": 483, "template": "How should I handle X?", "intent": "Opinion, advice & decision", "slots": {"X": "problem"}, "example": "How should I handle a difficult coworker?"}
+{"id": 484, "template": "How should I respond to X?", "intent": "Opinion, advice & decision", "slots": {"X": "situation"}, "example": "How should I respond to a rude email?"}
+{"id": 485, "template": "Advice on X", "intent": "Opinion, advice & decision", "slots": {"X": "topic"}, "example": "Advice on buying a first car"}
+{"id": 486, "template": "Is X right or wrong?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is lying to protect someone right or wrong?"}
+{"id": 487, "template": "Is it ethical to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it ethical to eat meat?"}
+{"id": 488, "template": "Is X overrated?", "intent": "Opinion, advice & decision", "slots": {"X": "entity"}, "example": "Is The Office overrated?"}
+{"id": 489, "template": "What are the downsides of X?", "intent": "Opinion, advice & decision", "slots": {"X": "entity"}, "example": "What are the downsides of working from home?"}
+{"id": 490, "template": "Am I overthinking X?", "intent": "Opinion, advice & decision", "slots": {"X": "topic"}, "example": "Am I overthinking this text message?"}
+{"id": 491, "template": "Am I wrong for X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Am I wrong for not inviting my cousin to my wedding?"}
+{"id": 492, "template": "Am I the asshole for X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Am I the asshole for not sharing my food?"}
+{"id": 493, "template": "Is it too late to X?", "intent": "Opinion, advice & decision", "slots": {"X": "action"}, "example": "Is it too late to learn piano at 40?"}
+{"id": 494, "template": "Do I need to worry about X?", "intent": "Opinion, advice & decision", "slots": {"X": "problem"}, "example": "Do I need to worry about Wi-Fi radiation?"}
+{"id": 495, "template": "I'm feeling X", "intent": "Opinion, advice & decision", "slots": {"X": "emotion"}, "example": "I'm feeling anxious"}
+{"id": 496, "template": "I've been feeling X, what should I do?", "intent": "Opinion, advice & decision", "slots": {"X": "emotion"}, "example": "I've been feeling burnt out, what should I do?"}
+{"id": 497, "template": "Is X true?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Is \"the Great Wall of China is visible from space\" true?"}
+{"id": 498, "template": "Is it true that X?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Is it true that we only use 10% of our brain?"}
+{"id": 499, "template": "Is X real?", "intent": "Verification & fact-checking", "slots": {"X": "entity"}, "example": "Is Bigfoot real?"}
+{"id": 500, "template": "Is X a scam?", "intent": "Verification & fact-checking", "slots": {"X": "entity"}, "example": "Is this website a scam?"}
+{"id": 501, "template": "Is X still true?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Is it still true that Pluto is a dwarf planet?"}
+{"id": 502, "template": "Is X still relevant?", "intent": "Verification & fact-checking", "slots": {"X": "entity"}, "example": "Is MySpace still relevant?"}
+{"id": 503, "template": "Is X still open?", "intent": "Verification & fact-checking", "slots": {"X": "place"}, "example": "Is Blockbuster still open?"}
+{"id": 504, "template": "Is X accurate?", "intent": "Verification & fact-checking", "slots": {"X": "entity"}, "example": "Is this news article accurate?"}
+{"id": 505, "template": "Is X correct?", "intent": "Verification & fact-checking", "slots": {"X": "entity"}, "example": "Is this math answer correct?"}
+{"id": 506, "template": "Is this correct?", "intent": "Verification & fact-checking", "slots": {}, "example": "Is this correct?"}
+{"id": 507, "template": "Check this X", "intent": "Verification & fact-checking", "slots": {"X": "text"}, "example": "Check this essay"}
+{"id": 508, "template": "Can you check if X?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Can you check if this email is legit?"}
+{"id": 509, "template": "Can you check my X?", "intent": "Verification & fact-checking", "slots": {"X": "text"}, "example": "Can you check my homework?"}
+{"id": 510, "template": "Fact check X", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Fact check this claim about vaccines"}
+{"id": 511, "template": "Is X fact or fiction?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Is the Bermuda Triangle mystery fact or fiction?"}
+{"id": 512, "template": "Has X been proven?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Has string theory been proven?"}
+{"id": 513, "template": "Is there evidence that X?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Is there evidence that coffee is good for you?"}
+{"id": 514, "template": "Does X really Y?", "intent": "Verification & fact-checking", "slots": {"X": "entity", "Y": "action"}, "example": "Do goldfish really have a 3-second memory?"}
+{"id": 515, "template": "Does X actually work?", "intent": "Verification & fact-checking", "slots": {"X": "product"}, "example": "Does this diet pill actually work?"}
+{"id": 516, "template": "True or false: X", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "True or false: bats are blind"}
+{"id": 517, "template": "Is X backed by science?", "intent": "Verification & fact-checking", "slots": {"X": "claim"}, "example": "Is homeopathy backed by science?"}
+{"id": 518, "template": "What does the research say about X?", "intent": "Verification & fact-checking", "slots": {"X": "topic"}, "example": "What does the research say about intermittent fasting?"}
+{"id": 519, "template": "What do experts say about X?", "intent": "Verification & fact-checking", "slots": {"X": "topic"}, "example": "What do experts say about screen time for kids?"}
+{"id": 520, "template": "Did X really happen?", "intent": "Verification & fact-checking", "slots": {"X": "event"}, "example": "Did the moon landing really happen?"}
+{"id": 521, "template": "Did X really say Y?", "intent": "Verification & fact-checking", "slots": {"X": "person", "Y": "claim"}, "example": "Did Einstein really say that?"}
+{"id": 522, "template": "Is X coming back?", "intent": "Verification & fact-checking", "slots": {"X": "entity"}, "example": "Is vinyl coming back?"}
+{"id": 523, "template": "List X", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "List prime numbers"}
+{"id": 524, "template": "List all X", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "List all US presidents"}
+{"id": 525, "template": "List X in Y", "intent": "Listing & enumeration", "slots": {"X": "entity", "Y": "place"}, "example": "List national parks in California"}
+{"id": 526, "template": "List Y that X", "intent": "Listing & enumeration", "slots": {"Y": "entity", "X": "condition"}, "example": "List vegetables that are high in protein"}
+{"id": 527, "template": "Give me a list of X", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "Give me a list of healthy snacks"}
+{"id": 528, "template": "What are some X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are some good hobbies?"}
+{"id": 529, "template": "What are some X that Y?", "intent": "Listing & enumeration", "slots": {"X": "entity", "Y": "condition"}, "example": "What are some jobs that pay well?"}
+{"id": 530, "template": "What are all the X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are all the planets?"}
+{"id": 531, "template": "What are some common X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are some common interview questions?"}
+{"id": 532, "template": "What are some types of X?", "intent": "Listing & enumeration", "slots": {"X": "category"}, "example": "What are some types of clouds?"}
+{"id": 533, "template": "What are the different types of X?", "intent": "Listing & enumeration", "slots": {"X": "category"}, "example": "What are the different types of diabetes?"}
+{"id": 534, "template": "What are the main X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are the main causes of inflation?"}
+{"id": 535, "template": "What are the biggest X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are the biggest companies in the world?"}
+{"id": 536, "template": "What are the most popular X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are the most popular programming languages?"}
+{"id": 537, "template": "What are the most important X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are the most important vitamins?"}
+{"id": 538, "template": "Things to X", "intent": "Listing & enumeration", "slots": {"X": "action"}, "example": "Things to do in Seattle this weekend"}
+{"id": 539, "template": "Things to know about X", "intent": "Listing & enumeration", "slots": {"X": "topic"}, "example": "Things to know about buying a house"}
+{"id": 540, "template": "Things to avoid when X", "intent": "Listing & enumeration", "slots": {"X": "action"}, "example": "Things to avoid when traveling to Japan"}
+{"id": 541, "template": "What X are there?", "intent": "Listing & enumeration", "slots": {"X": "category"}, "example": "What dog breeds are there?"}
+{"id": 542, "template": "How many types of X are there?", "intent": "Listing & enumeration", "slots": {"X": "category"}, "example": "How many types of pasta are there?"}
+{"id": 543, "template": "What are the stages of X?", "intent": "Listing & enumeration", "slots": {"X": "process"}, "example": "What are the stages of grief?"}
+{"id": 544, "template": "What are the steps of X?", "intent": "Listing & enumeration", "slots": {"X": "process"}, "example": "What are the steps of the scientific method?"}
+{"id": 545, "template": "What are the signs of a good X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are the signs of a good manager?"}
+{"id": 546, "template": "What are the benefits of X for Y?", "intent": "Listing & enumeration", "slots": {"X": "entity", "Y": "person"}, "example": "What are the benefits of yoga for seniors?"}
+{"id": 547, "template": "What are the uses of X?", "intent": "Listing & enumeration", "slots": {"X": "entity"}, "example": "What are the uses of baking soda?"}
+{"id": 548, "template": "What are the ingredients in X?", "intent": "Listing & enumeration", "slots": {"X": "product"}, "example": "What are the ingredients in Coca-Cola?"}
+{"id": 549, "template": "Examples of X in Y", "intent": "Examples & similar items", "slots": {"X": "concept", "Y": "context"}, "example": "Examples of irony in literature"}
+{"id": 550, "template": "Give me an example of X", "intent": "Examples & similar items", "slots": {"X": "concept"}, "example": "Give me an example of a metaphor"}
+{"id": 551, "template": "Give me an example of X in Y", "intent": "Examples & similar items", "slots": {"X": "concept", "Y": "context"}, "example": "Give me an example of alliteration in poetry"}
+{"id": 552, "template": "What is an example of X?", "intent": "Examples & similar items", "slots": {"X": "concept"}, "example": "What is an example of an oxymoron?"}
+{"id": 553, "template": "What are some examples of X?", "intent": "Examples & similar items", "slots": {"X": "concept"}, "example": "What are some examples of renewable energy?"}
+{"id": 554, "template": "What are some examples of X in Y?", "intent": "Examples & similar items", "slots": {"X": "concept", "Y": "context"}, "example": "What are some examples of symbolism in The Great Gatsby?"}
+{"id": 555, "template": "What is an example of X in real life?", "intent": "Examples & similar items", "slots": {"X": "concept"}, "example": "What is an example of inflation in real life?"}
+{"id": 556, "template": "Something like X", "intent": "Examples & similar items", "slots": {"X": "entity"}, "example": "Something like Spotify"}
+{"id": 557, "template": "What is similar to X?", "intent": "Examples & similar items", "slots": {"X": "entity"}, "example": "What is similar to turmeric?"}
+{"id": 558, "template": "What are some X like Y?", "intent": "Examples & similar items", "slots": {"X": "category", "Y": "entity"}, "example": "What are some movies like Inception?"}
+{"id": 559, "template": "Are there any X like Y?", "intent": "Examples & similar items", "slots": {"X": "category", "Y": "entity"}, "example": "Are there any shows like Breaking Bad?"}
+{"id": 560, "template": "Use X in a sentence", "intent": "Examples & similar items", "slots": {"X": "word"}, "example": "Use \"ubiquitous\" in a sentence"}
+{"id": 561, "template": "Explain X with an example", "intent": "Examples & similar items", "slots": {"X": "concept"}, "example": "Explain photosynthesis with an example"}
+{"id": 562, "template": "Where can I X?", "intent": "Finding resources", "slots": {"X": "action"}, "example": "Where can I recycle batteries?"}
+{"id": 563, "template": "Where can I learn X?", "intent": "Finding resources", "slots": {"X": "skill"}, "example": "Where can I learn Python for free?"}
+{"id": 564, "template": "Where can I download X?", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Where can I download VLC?"}
+{"id": 565, "template": "Where can I find a X near me?", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Where can I find a pharmacy near me?"}
+{"id": 566, "template": "Where can I get help with X?", "intent": "Finding resources", "slots": {"X": "problem"}, "example": "Where can I get help with my taxes?"}
+{"id": 567, "template": "X download", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Photoshop download"}
+{"id": 568, "template": "X near me open now", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Pharmacy near me open now"}
+{"id": 569, "template": "X for sale", "intent": "Finding resources", "slots": {"X": "product"}, "example": "Used bikes for sale"}
+{"id": 570, "template": "Is X free?", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Is Spotify free?"}
+{"id": 571, "template": "Is X available on Y?", "intent": "Finding resources", "slots": {"X": "creative_work", "Y": "platform"}, "example": "Is Friends available on Netflix?"}
+{"id": 572, "template": "What app is best for X?", "intent": "Finding resources", "slots": {"X": "task"}, "example": "What app is best for learning languages?"}
+{"id": 573, "template": "What website can I use to X?", "intent": "Finding resources", "slots": {"X": "action"}, "example": "What website can I use to convert PDF to Word?"}
+{"id": 574, "template": "What tools can I use for X?", "intent": "Finding resources", "slots": {"X": "task"}, "example": "What tools can I use for project management?"}
+{"id": 575, "template": "What are the best resources to learn X?", "intent": "Finding resources", "slots": {"X": "skill"}, "example": "What are the best resources to learn Python?"}
+{"id": 576, "template": "Find me X", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Find me a cheap flight to Miami"}
+{"id": 577, "template": "Find me a X that Y", "intent": "Finding resources", "slots": {"X": "entity", "Y": "condition"}, "example": "Find me a laptop that is good for gaming"}
+{"id": 578, "template": "Look up X", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Look up the weather in Paris"}
+{"id": 579, "template": "Show me X", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Show me golden retrievers"}
+{"id": 580, "template": "Show me pictures of X", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Show me pictures of the northern lights"}
+{"id": 581, "template": "X pictures", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Sunset pictures"}
+{"id": 582, "template": "X login", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Gmail login"}
+{"id": 583, "template": "X website", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "IRS website"}
+{"id": 584, "template": "X official site", "intent": "Finding resources", "slots": {"X": "entity"}, "example": "Tesla official site"}
+{"id": 585, "template": "What's on at X?", "intent": "Finding resources", "slots": {"X": "place"}, "example": "What's on at the local cinema?"}
+{"id": 586, "template": "X showtimes", "intent": "Finding resources", "slots": {"X": "place"}, "example": "AMC showtimes"}
+{"id": 587, "template": "Summarize X", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "Summarize this article"}
+{"id": 588, "template": "Summarize X in Y words", "intent": "Summarization & key points", "slots": {"X": "text", "Y": "quantity"}, "example": "Summarize this article in 100 words"}
+{"id": 589, "template": "Summarize X for a Y audience", "intent": "Summarization & key points", "slots": {"X": "text", "Y": "audience"}, "example": "Summarize this report for a non-technical audience"}
+{"id": 590, "template": "X plot summary", "intent": "Summarization & key points", "slots": {"X": "creative_work"}, "example": "Inception plot summary"}
+{"id": 591, "template": "TL;DR of X", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "TL;DR of this thread"}
+{"id": 592, "template": "Give me the gist of X", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "Give me the gist of this email"}
+{"id": 593, "template": "What are the key points of X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What are the key points of this contract?"}
+{"id": 594, "template": "What are the main takeaways from X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What are the main takeaways from this meeting?"}
+{"id": 595, "template": "What is the main argument of X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What is the main argument of this essay?"}
+{"id": 596, "template": "What is the main message of X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What is the main message of this book?"}
+{"id": 597, "template": "What is the point of X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What is the point of this paragraph?"}
+{"id": 598, "template": "Sum up X in one sentence", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "Sum up this article in one sentence"}
+{"id": 599, "template": "Explain X in Y words", "intent": "Summarization & key points", "slots": {"X": "topic", "Y": "quantity"}, "example": "Explain blockchain in 50 words"}
+{"id": 600, "template": "Shorten this X", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "Shorten this email"}
+{"id": 601, "template": "Make this X more concise", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "Make this paragraph more concise"}
+{"id": 602, "template": "Recap X", "intent": "Summarization & key points", "slots": {"X": "event"}, "example": "Recap the last episode of Succession"}
+{"id": 603, "template": "What are the key findings of X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What are the key findings of this study?"}
+{"id": 604, "template": "What are the conclusions of X?", "intent": "Summarization & key points", "slots": {"X": "text"}, "example": "What are the conclusions of this paper?"}
+{"id": 605, "template": "What are the most important things to know about X?", "intent": "Summarization & key points", "slots": {"X": "topic"}, "example": "What are the most important things to know about buying a house?"}
+{"id": 606, "template": "What do I need to know about X?", "intent": "Summarization & key points", "slots": {"X": "topic"}, "example": "What do I need to know about filing taxes?"}
+{"id": 607, "template": "Proofread X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Proofread this cover letter"}
+{"id": 608, "template": "Check this X for errors", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Check this email for errors"}
+{"id": 609, "template": "Rewrite X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Rewrite this paragraph"}
+{"id": 610, "template": "Rewrite X to sound Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "tone"}, "example": "Rewrite this email to sound friendlier"}
+{"id": 611, "template": "Rewrite X for a Y audience", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "audience"}, "example": "Rewrite this article for a teenage audience"}
+{"id": 612, "template": "Rewrite X in the style of Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "style"}, "example": "Rewrite this paragraph in the style of Shakespeare"}
+{"id": 613, "template": "Rewrite X to be more Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "attribute"}, "example": "Rewrite this bio to be more professional"}
+{"id": 614, "template": "Rephrase X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Rephrase this sentence"}
+{"id": 615, "template": "What's another way to say X?", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "What's another way to say \"thank you for your time\"?"}
+{"id": 616, "template": "Make X sound more Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "tone"}, "example": "Make this email sound more confident"}
+{"id": 617, "template": "Make X sound less Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "tone"}, "example": "Make this message sound less harsh"}
+{"id": 618, "template": "Make this X better", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Make this essay better"}
+{"id": 619, "template": "Improve X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Improve this paragraph"}
+{"id": 620, "template": "Edit X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Edit my resume"}
+{"id": 621, "template": "Correct this X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Correct this sentence"}
+{"id": 622, "template": "Fix the grammar in X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Fix the grammar in this paragraph"}
+{"id": 623, "template": "Paraphrase X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Paraphrase this quote"}
+{"id": 624, "template": "Simplify X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Simplify this legal text"}
+{"id": 625, "template": "Expand on X", "intent": "Rewriting & editing", "slots": {"X": "topic"}, "example": "Expand on your last point"}
+{"id": 626, "template": "Add more detail to X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Add more detail to this description"}
+{"id": 627, "template": "Change the tone of X to Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "tone"}, "example": "Change the tone of this email to formal"}
+{"id": 628, "template": "Turn X into Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "format"}, "example": "Turn these notes into bullet points"}
+{"id": 629, "template": "Format X as Y", "intent": "Rewriting & editing", "slots": {"X": "text", "Y": "format"}, "example": "Format this list as a table"}
+{"id": 630, "template": "Humanize this X", "intent": "Rewriting & editing", "slots": {"X": "text"}, "example": "Humanize this AI-written blog post"}
+{"id": 631, "template": "Replace X with Y in Z", "intent": "Rewriting & editing", "slots": {"X": "word", "Y": "word", "Z": "text"}, "example": "Replace \"customer\" with \"client\" in this document"}
+{"id": 632, "template": "Write a X about Y", "intent": "Creative writing & generation", "slots": {"X": "content_type", "Y": "topic"}, "example": "Write a poem about the ocean"}
+{"id": 633, "template": "Write a X about Y in the style of Z", "intent": "Creative writing & generation", "slots": {"X": "content_type", "Y": "topic", "Z": "style"}, "example": "Write a song about summer in the style of The Beatles"}
+{"id": 634, "template": "Write a X for Y", "intent": "Creative writing & generation", "slots": {"X": "content_type", "Y": "audience"}, "example": "Write a story for my daughter"}
+{"id": 635, "template": "Write a story about X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Write a story about a dragon"}
+{"id": 636, "template": "Write a poem about X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Write a poem about autumn"}
+{"id": 637, "template": "Write a letter to X", "intent": "Creative writing & generation", "slots": {"X": "person"}, "example": "Write a letter to my future self"}
+{"id": 638, "template": "Write an email to X about Y", "intent": "Creative writing & generation", "slots": {"X": "person", "Y": "topic"}, "example": "Write an email to my landlord about a leak"}
+{"id": 639, "template": "Write a speech for X", "intent": "Creative writing & generation", "slots": {"X": "event"}, "example": "Write a speech for my best friend's wedding"}
+{"id": 640, "template": "Write a headline for X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Write a headline for a blog about coffee"}
+{"id": 641, "template": "Write a product description for X", "intent": "Creative writing & generation", "slots": {"X": "product"}, "example": "Write a product description for a water bottle"}
+{"id": 642, "template": "Write a review of X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Write a review of this restaurant"}
+{"id": 643, "template": "Write an essay about X in Y words", "intent": "Creative writing & generation", "slots": {"X": "topic", "Y": "quantity"}, "example": "Write an essay about climate change in 500 words"}
+{"id": 644, "template": "Write a script for X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Write a script for a YouTube video"}
+{"id": 645, "template": "Write a scene where X", "intent": "Creative writing & generation", "slots": {"X": "event"}, "example": "Write a scene where two friends reunite"}
+{"id": 646, "template": "Write a cover letter for X", "intent": "Creative writing & generation", "slots": {"X": "role"}, "example": "Write a cover letter for a marketing job"}
+{"id": 647, "template": "Write a resume for X", "intent": "Creative writing & generation", "slots": {"X": "role"}, "example": "Write a resume for a software engineer"}
+{"id": 648, "template": "Write an apology to X", "intent": "Creative writing & generation", "slots": {"X": "person"}, "example": "Write an apology to my sister"}
+{"id": 649, "template": "Create X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Create a logo for my bakery"}
+{"id": 650, "template": "Generate X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Generate a random password"}
+{"id": 651, "template": "Generate an image of X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Generate an image of a cat astronaut"}
+{"id": 652, "template": "Design X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Design a birthday card"}
+{"id": 653, "template": "Design a X for Y", "intent": "Creative writing & generation", "slots": {"X": "entity", "Y": "purpose"}, "example": "Design a flyer for a charity event"}
+{"id": 654, "template": "Come up with a name for X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Come up with a name for my dog"}
+{"id": 655, "template": "Slogan ideas for X", "intent": "Creative writing & generation", "slots": {"X": "entity"}, "example": "Slogan ideas for a coffee shop"}
+{"id": 656, "template": "Give me a prompt for X to generate Y", "intent": "Creative writing & generation", "slots": {"X": "tool", "Y": "entity"}, "example": "Give me a prompt for Midjourney to generate a fantasy castle"}
+{"id": 657, "template": "Act as X", "intent": "Creative writing & generation", "slots": {"X": "role"}, "example": "Act as a career coach"}
+{"id": 658, "template": "Roleplay as X", "intent": "Creative writing & generation", "slots": {"X": "person"}, "example": "Roleplay as Sherlock Holmes"}
+{"id": 659, "template": "Continue this X", "intent": "Creative writing & generation", "slots": {"X": "text"}, "example": "Continue this story"}
+{"id": 660, "template": "Continue the story: X", "intent": "Creative writing & generation", "slots": {"X": "text"}, "example": "Continue the story: Once upon a time, a dragon..."}
+{"id": 661, "template": "Tell me a joke about X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Tell me a joke about programmers"}
+{"id": 662, "template": "Tell me a story about X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Tell me a story about a brave mouse"}
+{"id": 663, "template": "Give me a riddle about X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Give me a riddle about the ocean"}
+{"id": 664, "template": "Quotes about X", "intent": "Creative writing & generation", "slots": {"X": "topic"}, "example": "Quotes about success"}
+{"id": 665, "template": "Pickup lines for X", "intent": "Creative writing & generation", "slots": {"X": "situation"}, "example": "Pickup lines for a coffee shop"}
+{"id": 666, "template": "Roast X", "intent": "Creative writing & generation", "slots": {"X": "person"}, "example": "Roast my friend Dave"}
+{"id": 667, "template": "Brainstorm X", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "Brainstorm blog post topics"}
+{"id": 668, "template": "Help me brainstorm X", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "Help me brainstorm names for my startup"}
+{"id": 669, "template": "Give me ideas for X", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "Give me ideas for a birthday party"}
+{"id": 670, "template": "Ideas for X", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "Gift ideas for a coffee lover"}
+{"id": 671, "template": "What are some ideas for X?", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "What are some ideas for a science fair project?"}
+{"id": 672, "template": "Come up with ideas for X", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "Come up with ideas for a YouTube channel"}
+{"id": 673, "template": "Can you think of a X that Y?", "intent": "Brainstorming & ideation", "slots": {"X": "entity", "Y": "condition"}, "example": "Can you think of a fruit that starts with Q?"}
+{"id": 674, "template": "What else can I X?", "intent": "Brainstorming & ideation", "slots": {"X": "action"}, "example": "What else can I cook with chicken?"}
+{"id": 675, "template": "What other approaches could work for X?", "intent": "Brainstorming & ideation", "slots": {"X": "problem"}, "example": "What other approaches could work for reducing traffic?"}
+{"id": 676, "template": "What other ways are there to X?", "intent": "Brainstorming & ideation", "slots": {"X": "action"}, "example": "What other ways are there to save money?"}
+{"id": 677, "template": "What are some other options for X?", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "What are some other options for dinner?"}
+{"id": 678, "template": "What are some alternatives to X for Y?", "intent": "Brainstorming & ideation", "slots": {"X": "entity", "Y": "purpose"}, "example": "What are some alternatives to coffee for energy?"}
+{"id": 679, "template": "What are some creative ways to X?", "intent": "Brainstorming & ideation", "slots": {"X": "action"}, "example": "What are some creative ways to propose?"}
+{"id": 680, "template": "What could I do with X?", "intent": "Brainstorming & ideation", "slots": {"X": "entity"}, "example": "What could I do with leftover rice?"}
+{"id": 681, "template": "What can I make with X?", "intent": "Brainstorming & ideation", "slots": {"X": "material"}, "example": "What can I make with cardboard?"}
+{"id": 682, "template": "What would be a good X for Y?", "intent": "Brainstorming & ideation", "slots": {"X": "entity", "Y": "purpose"}, "example": "What would be a good theme for a Halloween party?"}
+{"id": 683, "template": "How can I make X more Y?", "intent": "Brainstorming & ideation", "slots": {"X": "entity", "Y": "attribute"}, "example": "How can I make my presentation more engaging?"}
+{"id": 684, "template": "How else could X be done?", "intent": "Brainstorming & ideation", "slots": {"X": "task"}, "example": "How else could organizing a party be done?"}
+{"id": 685, "template": "How might we X?", "intent": "Brainstorming & ideation", "slots": {"X": "goal"}, "example": "How might we reduce food waste?"}
+{"id": 686, "template": "What if we X?", "intent": "Brainstorming & ideation", "slots": {"X": "action"}, "example": "What if we switched to a four-day work week?"}
+{"id": 687, "template": "What are some possibilities for X?", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "What are some possibilities for a weekend trip?"}
+{"id": 688, "template": "Give me inspiration for X", "intent": "Brainstorming & ideation", "slots": {"X": "topic"}, "example": "Give me inspiration for a living room makeover"}
+{"id": 689, "template": "X inspiration for Y", "intent": "Brainstorming & ideation", "slots": {"X": "topic", "Y": "purpose"}, "example": "Outfit inspiration for a summer wedding"}
+{"id": 690, "template": "Date ideas for X", "intent": "Brainstorming & ideation", "slots": {"X": "occasion"}, "example": "Date ideas for Valentine's Day"}
+{"id": 691, "template": "Translate X to Y", "intent": "Translation & language", "slots": {"X": "text", "Y": "language"}, "example": "Translate \"good morning\" to Spanish"}
+{"id": 692, "template": "Translate X from Y to Z", "intent": "Translation & language", "slots": {"X": "text", "Y": "language", "Z": "language"}, "example": "Translate this sentence from French to German"}
+{"id": 693, "template": "How do you say X in Y?", "intent": "Translation & language", "slots": {"X": "text", "Y": "language"}, "example": "How do you say \"thank you\" in Japanese?"}
+{"id": 694, "template": "How do you pronounce X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "How do you pronounce quinoa?"}
+{"id": 695, "template": "How do you spell X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "How do you spell restaurant?"}
+{"id": 696, "template": "Is it X or Y spelling?", "intent": "Translation & language", "slots": {"X": "word", "Y": "word"}, "example": "Is it \"gray\" or \"grey\" spelling?"}
+{"id": 697, "template": "What is the plural of X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "What is the plural of cactus?"}
+{"id": 698, "template": "What is the past tense of X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "What is the past tense of swim?"}
+{"id": 699, "template": "What is the opposite of X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "What is the opposite of generous?"}
+{"id": 700, "template": "What is a synonym for X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "What is a synonym for happy?"}
+{"id": 701, "template": "Another word for X", "intent": "Translation & language", "slots": {"X": "word"}, "example": "Another word for big"}
+{"id": 702, "template": "What do you call a person who X?", "intent": "Translation & language", "slots": {"X": "action"}, "example": "What do you call a person who studies stars?"}
+{"id": 703, "template": "Is X grammatically correct?", "intent": "Translation & language", "slots": {"X": "text"}, "example": "Is \"me and him went\" grammatically correct?"}
+{"id": 704, "template": "Is it correct to say X?", "intent": "Translation & language", "slots": {"X": "text"}, "example": "Is it correct to say \"could of\"?"}
+{"id": 705, "template": "When do I use X vs Y?", "intent": "Translation & language", "slots": {"X": "word", "Y": "word"}, "example": "When do I use \"who\" vs \"whom\"?"}
+{"id": 706, "template": "What is the difference between X and Y in grammar?", "intent": "Translation & language", "slots": {"X": "word", "Y": "word"}, "example": "What is the difference between \"fewer\" and \"less\" in grammar?"}
+{"id": 707, "template": "What is the origin of the word X?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "What is the origin of the word \"OK\"?"}
+{"id": 708, "template": "What does X mean in slang?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "What does \"rizz\" mean in slang?"}
+{"id": 709, "template": "What language is X?", "intent": "Translation & language", "slots": {"X": "text"}, "example": "What language is \"bonjour\"?"}
+{"id": 710, "template": "Is X formal or informal?", "intent": "Translation & language", "slots": {"X": "word"}, "example": "Is \"gonna\" formal or informal?"}
+{"id": 711, "template": "What is the literal translation of X?", "intent": "Translation & language", "slots": {"X": "text"}, "example": "What is the literal translation of \"déjà vu\"?"}
+{"id": 712, "template": "Write code for X", "intent": "Coding & technical tasks", "slots": {"X": "task"}, "example": "Write code for a to-do list app"}
+{"id": 713, "template": "Write a X in Y", "intent": "Coding & technical tasks", "slots": {"X": "program_type", "Y": "language"}, "example": "Write a function in Python"}
+{"id": 714, "template": "Write a program that X", "intent": "Coding & technical tasks", "slots": {"X": "task"}, "example": "Write a program that sorts a list"}
+{"id": 715, "template": "Write a SQL query to X", "intent": "Coding & technical tasks", "slots": {"X": "task"}, "example": "Write a SQL query to find duplicate rows"}
+{"id": 716, "template": "Write a regex for X", "intent": "Coding & technical tasks", "slots": {"X": "pattern"}, "example": "Write a regex for email validation"}
+{"id": 717, "template": "Write a formula for X", "intent": "Coding & technical tasks", "slots": {"X": "task"}, "example": "Write a formula for compound interest"}
+{"id": 718, "template": "Write an Excel formula to X", "intent": "Coding & technical tasks", "slots": {"X": "task"}, "example": "Write an Excel formula to sum if a cell contains \"yes\""}
+{"id": 719, "template": "Implement X in Y", "intent": "Coding & technical tasks", "slots": {"X": "feature", "Y": "language"}, "example": "Implement a binary search in Java"}
+{"id": 720, "template": "How do I code X in Y?", "intent": "Coding & technical tasks", "slots": {"X": "feature", "Y": "language"}, "example": "How do I code a login page in React?"}
+{"id": 721, "template": "How do I use X in Y?", "intent": "Coding & technical tasks", "slots": {"X": "tool", "Y": "language"}, "example": "How do I use pandas in Python?"}
+{"id": 722, "template": "Explain this code: X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Explain this code: [a for a in range(10)]"}
+{"id": 723, "template": "What does this code do: X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "What does this code do: print(\"hi\")"}
+{"id": 724, "template": "What does this X do?", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "What does this regex do?"}
+{"id": 725, "template": "What does this error mean in X: Y?", "intent": "Coding & technical tasks", "slots": {"X": "language", "Y": "error"}, "example": "What does this error mean in Python: IndexError?"}
+{"id": 726, "template": "Debug X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Debug this function"}
+{"id": 727, "template": "Debug this code: X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Debug this code: for i in range(10) print(i)"}
+{"id": 728, "template": "Fix this code: X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Fix this code: if x = 5:"}
+{"id": 729, "template": "Why is my code throwing X?", "intent": "Coding & technical tasks", "slots": {"X": "error"}, "example": "Why is my code throwing a NullPointerException?"}
+{"id": 730, "template": "Refactor X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Refactor this function"}
+{"id": 731, "template": "Review this code: X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Review this code: def add(a, b): return a + b"}
+{"id": 732, "template": "Convert this X code to Y", "intent": "Coding & technical tasks", "slots": {"X": "language", "Y": "language"}, "example": "Convert this Python code to JavaScript"}
+{"id": 733, "template": "Write unit tests for X", "intent": "Coding & technical tasks", "slots": {"X": "code"}, "example": "Write unit tests for this function"}
+{"id": 734, "template": "Create a X schema for Y", "intent": "Coding & technical tasks", "slots": {"X": "format", "Y": "entity"}, "example": "Create a JSON schema for a user profile"}
+{"id": 735, "template": "Design a database for X", "intent": "Coding & technical tasks", "slots": {"X": "entity"}, "example": "Design a database for an online store"}
+{"id": 736, "template": "X command", "intent": "Coding & technical tasks", "slots": {"X": "tool"}, "example": "Git command"}
+{"id": 737, "template": "X syntax", "intent": "Coding & technical tasks", "slots": {"X": "language"}, "example": "Python syntax"}
+{"id": 738, "template": "Git command to X", "intent": "Coding & technical tasks", "slots": {"X": "action"}, "example": "Git command to undo last commit"}
+{"id": 739, "template": "How do I deploy X?", "intent": "Coding & technical tasks", "slots": {"X": "entity"}, "example": "How do I deploy a Node.js app?"}
+{"id": 740, "template": "What is the time complexity of X?", "intent": "Coding & technical tasks", "slots": {"X": "algorithm"}, "example": "What is the time complexity of quicksort?"}
+{"id": 741, "template": "Which library should I use for X?", "intent": "Coding & technical tasks", "slots": {"X": "task"}, "example": "Which library should I use for web scraping?"}
+{"id": 742, "template": "Analyze X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "text"}, "example": "Analyze this poem"}
+{"id": 743, "template": "Critique X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "text"}, "example": "Critique this essay"}
+{"id": 744, "template": "Give me feedback on X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "Give me feedback on my resume"}
+{"id": 745, "template": "Review X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "Review this business plan"}
+{"id": 746, "template": "Evaluate X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "Evaluate this marketing strategy"}
+{"id": 747, "template": "Rate X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "Rate my drawing"}
+{"id": 748, "template": "How good is X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "How good is this laptop?"}
+{"id": 749, "template": "What do you think of my X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "What do you think of my logo?"}
+{"id": 750, "template": "Is my X good?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "Is my business idea good?"}
+{"id": 751, "template": "What are the strengths and weaknesses of X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "What are the strengths and weaknesses of this plan?"}
+{"id": 752, "template": "What can I improve in X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "What can I improve in my resume?"}
+{"id": 753, "template": "How can I make my X better?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "How can I make my essay better?"}
+{"id": 754, "template": "What would you change about X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "What would you change about this design?"}
+{"id": 755, "template": "Interpret X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "text"}, "example": "Interpret this dream"}
+{"id": 756, "template": "What does X mean in this context?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "word"}, "example": "What does \"run\" mean in this context?"}
+{"id": 757, "template": "What is the theme of X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "creative_work"}, "example": "What is the theme of The Great Gatsby?"}
+{"id": 758, "template": "What is the meaning behind X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "text"}, "example": "What is the meaning behind this song?"}
+{"id": 759, "template": "What is the deeper meaning of X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "text"}, "example": "What is the deeper meaning of this poem?"}
+{"id": 760, "template": "What are the implications of X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "event"}, "example": "What are the implications of the new tax law?"}
+{"id": 761, "template": "What are the pros and cons of X for Y?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "option", "Y": "purpose"}, "example": "What are the pros and cons of solar panels for a small home?"}
+{"id": 762, "template": "What are the arguments for X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "topic"}, "example": "What are the arguments for nuclear power?"}
+{"id": 763, "template": "What are the arguments against X?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "topic"}, "example": "What are the arguments against remote work?"}
+{"id": 764, "template": "Debate X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "topic"}, "example": "Debate gun control"}
+{"id": 765, "template": "Who would win, X or Y?", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity", "Y": "entity"}, "example": "Who would win, a lion or a tiger?"}
+{"id": 766, "template": "Be honest about X", "intent": "Analysis, evaluation & feedback", "slots": {"X": "entity"}, "example": "Be honest about my business plan"}
+{"id": 767, "template": "Plan X", "intent": "Planning & organization", "slots": {"X": "event"}, "example": "Plan a birthday party"}
+{"id": 768, "template": "Plan a X for Y", "intent": "Planning & organization", "slots": {"X": "event", "Y": "person"}, "example": "Plan a trip for two to Italy"}
+{"id": 769, "template": "Make a plan for X", "intent": "Planning & organization", "slots": {"X": "goal"}, "example": "Make a plan for losing weight"}
+{"id": 770, "template": "Create a schedule for X", "intent": "Planning & organization", "slots": {"X": "task"}, "example": "Create a schedule for studying for finals"}
+{"id": 771, "template": "Create a meal plan for X", "intent": "Planning & organization", "slots": {"X": "person"}, "example": "Create a meal plan for a vegetarian"}
+{"id": 772, "template": "Create a budget for X", "intent": "Planning & organization", "slots": {"X": "purpose"}, "example": "Create a budget for a family of four"}
+{"id": 773, "template": "Create an itinerary for X", "intent": "Planning & organization", "slots": {"X": "place"}, "example": "Create an itinerary for Japan"}
+{"id": 774, "template": "X itinerary for Y", "intent": "Planning & organization", "slots": {"X": "quantity", "Y": "place"}, "example": "5-day itinerary for Paris"}
+{"id": 775, "template": "Plan a trip to X", "intent": "Planning & organization", "slots": {"X": "place"}, "example": "Plan a trip to Iceland"}
+{"id": 776, "template": "What should I do in X for Y days?", "intent": "Planning & organization", "slots": {"X": "place", "Y": "quantity"}, "example": "What should I do in Rome for 3 days?"}
+{"id": 777, "template": "Organize X", "intent": "Planning & organization", "slots": {"X": "entity"}, "example": "Organize my closet"}
+{"id": 778, "template": "Prioritize X", "intent": "Planning & organization", "slots": {"X": "entity"}, "example": "Prioritize my tasks"}
+{"id": 779, "template": "What should I do first, X or Y?", "intent": "Planning & organization", "slots": {"X": "task", "Y": "task"}, "example": "What should I do first, laundry or dishes?"}
+{"id": 780, "template": "Give me a to-do list for X", "intent": "Planning & organization", "slots": {"X": "task"}, "example": "Give me a to-do list for moving house"}
+{"id": 781, "template": "Outline X", "intent": "Planning & organization", "slots": {"X": "text"}, "example": "Outline an essay about climate change"}
+{"id": 782, "template": "Create a roadmap for X", "intent": "Planning & organization", "slots": {"X": "goal"}, "example": "Create a roadmap for learning data science"}
+{"id": 783, "template": "What is a good schedule for X?", "intent": "Planning & organization", "slots": {"X": "task"}, "example": "What is a good schedule for a newborn?"}
+{"id": 784, "template": "Break down X into steps", "intent": "Planning & organization", "slots": {"X": "task"}, "example": "Break down building a website into steps"}
+{"id": 785, "template": "Help me set goals for X", "intent": "Planning & organization", "slots": {"X": "goal"}, "example": "Help me set goals for the new year"}
+{"id": 786, "template": "Extract X from Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "text"}, "example": "Extract email addresses from this document"}
+{"id": 787, "template": "Find all X in Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "text"}, "example": "Find all dates in this contract"}
+{"id": 788, "template": "Identify X in Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "text"}, "example": "Identify the verbs in this sentence"}
+{"id": 789, "template": "List all the X in Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "text"}, "example": "List all the names in this article"}
+{"id": 790, "template": "Sort X", "intent": "Extraction & structuring", "slots": {"X": "entity"}, "example": "Sort this list of names"}
+{"id": 791, "template": "Sort X by Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "criterion"}, "example": "Sort these products by price"}
+{"id": 792, "template": "Group X by Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "criterion"}, "example": "Group these expenses by category"}
+{"id": 793, "template": "Categorize X", "intent": "Extraction & structuring", "slots": {"X": "entity"}, "example": "Categorize these expenses"}
+{"id": 794, "template": "Classify X as Y or Z", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "category", "Z": "category"}, "example": "Classify these emails as spam or not spam"}
+{"id": 795, "template": "Filter X by Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "criterion"}, "example": "Filter this list by date"}
+{"id": 796, "template": "Make a table of X", "intent": "Extraction & structuring", "slots": {"X": "entity"}, "example": "Make a table of the planets and their sizes"}
+{"id": 797, "template": "Create a table comparing X and Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "entity"}, "example": "Create a table comparing iPhone and Android specs"}
+{"id": 798, "template": "Convert X to CSV", "intent": "Extraction & structuring", "slots": {"X": "text"}, "example": "Convert this table to CSV"}
+{"id": 799, "template": "Convert X to Y format", "intent": "Extraction & structuring", "slots": {"X": "text", "Y": "format"}, "example": "Convert this document to PDF format"}
+{"id": 800, "template": "Structure this X", "intent": "Extraction & structuring", "slots": {"X": "text"}, "example": "Structure this list of notes"}
+{"id": 801, "template": "Clean up this data: X", "intent": "Extraction & structuring", "slots": {"X": "data"}, "example": "Clean up this data: names with extra spaces"}
+{"id": 802, "template": "Complete the table: X", "intent": "Extraction & structuring", "slots": {"X": "data"}, "example": "Complete the table: months and sales"}
+{"id": 803, "template": "Count the X in Y", "intent": "Extraction & structuring", "slots": {"X": "entity", "Y": "text"}, "example": "Count the words in this paragraph"}
+{"id": 804, "template": "How many times does X appear in Y?", "intent": "Extraction & structuring", "slots": {"X": "word", "Y": "text"}, "example": "How many times does \"the\" appear in this text?"}
+{"id": 805, "template": "Hi", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Hi"}
+{"id": 806, "template": "How are you?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "How are you?"}
+{"id": 807, "template": "Thanks", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Thanks"}
+{"id": 808, "template": "Can you help me with X?", "intent": "Conversation, clarification & meta", "slots": {"X": "task"}, "example": "Can you help me with my homework?"}
+{"id": 809, "template": "I need help with X", "intent": "Conversation, clarification & meta", "slots": {"X": "task"}, "example": "I need help with my resume"}
+{"id": 810, "template": "What can you do?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "What can you do?"}
+{"id": 811, "template": "Who are you?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Who are you?"}
+{"id": 812, "template": "Are you X?", "intent": "Conversation, clarification & meta", "slots": {"X": "entity"}, "example": "Are you ChatGPT?"}
+{"id": 813, "template": "Are you sentient?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Are you sentient?"}
+{"id": 814, "template": "What do you know about X?", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "What do you know about black holes?"}
+{"id": 815, "template": "Do you remember what I said about X?", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Do you remember what I said about my trip?"}
+{"id": 816, "template": "What did I say about X?", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "What did I say about my budget?"}
+{"id": 817, "template": "Can you repeat that?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Can you repeat that?"}
+{"id": 818, "template": "Can you explain X again?", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Can you explain photosynthesis again?"}
+{"id": 819, "template": "Can you explain that in simpler terms?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Can you explain that in simpler terms?"}
+{"id": 820, "template": "Can you elaborate?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Can you elaborate?"}
+{"id": 821, "template": "Tell me more", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Tell me more"}
+{"id": 822, "template": "Tell me more about X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Tell me more about black holes"}
+{"id": 823, "template": "Continue", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Continue"}
+{"id": 824, "template": "What else?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "What else?"}
+{"id": 825, "template": "What about X?", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "What about cats?"}
+{"id": 826, "template": "Can you do X?", "intent": "Conversation, clarification & meta", "slots": {"X": "action"}, "example": "Can you write a poem?"}
+{"id": 827, "template": "Can you make it more Y?", "intent": "Conversation, clarification & meta", "slots": {"Y": "attribute"}, "example": "Can you make it more formal?"}
+{"id": 828, "template": "Can you make it shorter?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Can you make it shorter?"}
+{"id": 829, "template": "Make it Y", "intent": "Conversation, clarification & meta", "slots": {"Y": "attribute"}, "example": "Make it funnier"}
+{"id": 830, "template": "Give me more detail on X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Give me more detail on the tax changes"}
+{"id": 831, "template": "What do you mean?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "What do you mean?"}
+{"id": 832, "template": "I don't understand X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "I don't understand quantum physics"}
+{"id": 833, "template": "Can you clarify X?", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Can you clarify your last answer?"}
+{"id": 834, "template": "Did you mean X?", "intent": "Conversation, clarification & meta", "slots": {"X": "option"}, "example": "Did you mean \"there\"?"}
+{"id": 835, "template": "Are you sure?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Are you sure?"}
+{"id": 836, "template": "Are you sure about X?", "intent": "Conversation, clarification & meta", "slots": {"X": "claim"}, "example": "Are you sure about that date?"}
+{"id": 837, "template": "Where did you get that from?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Where did you get that from?"}
+{"id": 838, "template": "What's your source for X?", "intent": "Conversation, clarification & meta", "slots": {"X": "claim"}, "example": "What's your source for that statistic?"}
+{"id": 839, "template": "Give me sources for X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Give me sources for climate change"}
+{"id": 840, "template": "What is your knowledge cutoff?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "What is your knowledge cutoff?"}
+{"id": 841, "template": "What is today's date?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "What is today's date?"}
+{"id": 842, "template": "Forget what I said about X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Forget what I said about the budget"}
+{"id": 843, "template": "Let's talk about X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Let's talk about movies"}
+{"id": 844, "template": "Quiz me on X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Quiz me on world capitals"}
+{"id": 845, "template": "Ask me questions about X", "intent": "Conversation, clarification & meta", "slots": {"X": "topic"}, "example": "Ask me questions about the French Revolution"}
+{"id": 846, "template": "Interview me for X", "intent": "Conversation, clarification & meta", "slots": {"X": "role"}, "example": "Interview me for a software engineer job"}
+{"id": 847, "template": "What questions should I ask X?", "intent": "Conversation, clarification & meta", "slots": {"X": "person"}, "example": "What questions should I ask the interviewer?"}
+{"id": 848, "template": "Do you have any questions for me?", "intent": "Conversation, clarification & meta", "slots": {}, "example": "Do you have any questions for me?"}

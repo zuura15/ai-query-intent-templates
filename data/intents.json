@@ -1,0 +1,152 @@
+[
+  {
+    "intent": "Definition",
+    "definition": "Asks what something is, what it means, or what term to use",
+    "count": 22
+  },
+  {
+    "intent": "Explanation & mechanism",
+    "definition": "Asks how something works or how something happened, to understand it",
+    "count": 26
+  },
+  {
+    "intent": "Causal reasoning",
+    "definition": "Asks why or what caused something, or why someone would do it",
+    "count": 33
+  },
+  {
+    "intent": "Consequence & prediction",
+    "definition": "Asks what happened, will happen, or would result from something",
+    "count": 39
+  },
+  {
+    "intent": "Hypothetical & counterfactual",
+    "definition": "Explores imagined, changed or contrary-to-fact scenarios, including challenges to assumptions",
+    "count": 31
+  },
+  {
+    "intent": "Fact & attribute lookup",
+    "definition": "Asks for a specific fact or property of a person, thing or event: who, which, features, status",
+    "count": 40
+  },
+  {
+    "intent": "Quantity, measurement & calculation",
+    "definition": "Asks for amounts, counts, sizes, prices, rates, or asks to compute something",
+    "count": 44
+  },
+  {
+    "intent": "Time & schedule",
+    "definition": "Asks when something is, was, happens, opens or ends, or how long it lasts",
+    "count": 34
+  },
+  {
+    "intent": "Location & navigation",
+    "definition": "Asks where something is, how to get there, or what is nearby",
+    "count": 23
+  },
+  {
+    "intent": "Procedural how-to",
+    "definition": "Asks for steps or instructions to accomplish a task",
+    "count": 38
+  },
+  {
+    "intent": "Requirements & prerequisites",
+    "definition": "Asks what is needed, required or allowed before doing something",
+    "count": 27
+  },
+  {
+    "intent": "Troubleshooting",
+    "definition": "Asks why something isn't working and how to fix it",
+    "count": 29
+  },
+  {
+    "intent": "Comparison",
+    "definition": "Asks how two or more things differ, resemble each other, or rank against each other",
+    "count": 25
+  },
+  {
+    "intent": "Choice between options",
+    "definition": "Asks which of a stated set of options to pick, or either-or questions",
+    "count": 15
+  },
+  {
+    "intent": "Recommendation",
+    "definition": "Asks for suggestions of things, products, places or actions",
+    "count": 32
+  },
+  {
+    "intent": "Opinion, advice & decision",
+    "definition": "Asks for a judgment, advice, or help deciding what to do, including personal situations",
+    "count": 38
+  },
+  {
+    "intent": "Verification & fact-checking",
+    "definition": "Asks whether a claim is true, real, safe or still current, or asks to check something",
+    "count": 26
+  },
+  {
+    "intent": "Listing & enumeration",
+    "definition": "Asks for a list or set of items",
+    "count": 26
+  },
+  {
+    "intent": "Examples & similar items",
+    "definition": "Asks for examples, instances, or things like something",
+    "count": 13
+  },
+  {
+    "intent": "Finding resources",
+    "definition": "Asks where to find, buy, download or watch something",
+    "count": 25
+  },
+  {
+    "intent": "Summarization & key points",
+    "definition": "Asks for a summary, TL;DR or the main points of something",
+    "count": 20
+  },
+  {
+    "intent": "Rewriting & editing",
+    "definition": "Asks to rewrite, rephrase, correct, shorten or change the tone or format of given text",
+    "count": 25
+  },
+  {
+    "intent": "Creative writing & generation",
+    "definition": "Asks to create new content: stories, poems, names, images, prompts, roleplay",
+    "count": 35
+  },
+  {
+    "intent": "Brainstorming & ideation",
+    "definition": "Asks for ideas, alternatives or possibilities to explore",
+    "count": 24
+  },
+  {
+    "intent": "Translation & language",
+    "definition": "Asks for translation, pronunciation, spelling, grammar, synonyms or usage",
+    "count": 21
+  },
+  {
+    "intent": "Coding & technical tasks",
+    "definition": "Asks to write, explain, debug or convert code, queries, formulas or technical configs",
+    "count": 30
+  },
+  {
+    "intent": "Analysis, evaluation & feedback",
+    "definition": "Asks for critique, analysis, interpretation, arguments or an assessment of quality",
+    "count": 25
+  },
+  {
+    "intent": "Planning & organization",
+    "definition": "Asks for a plan, schedule, itinerary, checklist or structure",
+    "count": 19
+  },
+  {
+    "intent": "Extraction & structuring",
+    "definition": "Asks to pull out, sort, tabulate or convert data from given content",
+    "count": 19
+  },
+  {
+    "intent": "Conversation, clarification & meta",
+    "definition": "Follow-ups, clarifications, chit-chat, role instructions and questions about the assistant itself",
+    "count": 44
+  }
+]

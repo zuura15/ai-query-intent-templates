@@ -1,0 +1,848 @@
+What is X?
+What are X?
+What's X?
+Explain X
+Can you explain X to me like I'm Y?
+Explain X like I'm 5
+What does X mean?
+What does X stand for?
+What is X in Y?
+What does X mean in Y?
+What is the difference between X and Y called?
+What is the term for X?
+What is X called in Y?
+What is another name for X?
+Is there a word for X?
+Define X
+ELI5 X
+What is X, exactly?
+What counts as X?
+Tell me about X
+Give me an overview of X
+What is the deal with X?
+How does X work?
+How does X work in Y?
+How does X actually work?
+How does X happen?
+How did X happen?
+How did X become Y?
+How did X start?
+How is X made?
+What is X made of?
+How does X affect Y?
+How does X relate to Y?
+How does X lead to Y?
+How does X help with Y?
+What role does X play in Y?
+How is X used?
+What is X used for?
+What does X look like?
+How does X feel?
+What is it like to X?
+What is it like to be X?
+How does X change over time?
+How has X changed since Y?
+How do people use X?
+What goes into X?
+What is the science behind X?
+How does X know Y?
+Why is X?
+Why is X Y?
+Why does X happen?
+Why did X happen?
+Why do X do Y?
+Why did X do Y?
+Why would X do Y?
+Why would someone X?
+Why do people X?
+Why can't X Y?
+Why can X Y?
+Why don't people X?
+Why isn't X Y?
+Why am I X?
+Why does X make Y?
+Why does X cause Y?
+What causes X?
+What caused X?
+What are the causes of X?
+What led to X?
+What triggers X?
+What makes X Y?
+Is X caused by Y?
+Does X cause Y?
+Why is X so Y?
+Why do people like X?
+Why do people hate X?
+Why is X important?
+Why does X need Y?
+Why was X invented?
+Why is X called Y?
+Why not X?
+Why do I X when I Y?
+What happens if X?
+What happens when X?
+What happens after X?
+What happens to X when Y?
+What will happen to X?
+What will happen next?
+What happened to X?
+What happened in X?
+What happened between X and Y?
+What are the effects of X?
+What are the side effects of X?
+What are the risks of X?
+What are the benefits of X?
+What are the pros and cons of X?
+What is the impact of X on Y?
+Will X happen?
+Will X happen again?
+Will X Y?
+Will X ever Y?
+Will X affect Y?
+Can X cause Y?
+How likely is X?
+What are the chances of X?
+What are the possible outcomes of X?
+What is the worst that could happen if X?
+What should I expect from X?
+What are the signs of X?
+What are the symptoms of X?
+What will X look like in Y years?
+What is the future of X?
+Will X replace Y?
+What is the forecast for X?
+Will X go up or down?
+What are the long-term effects of X?
+Does X go away?
+What's the weather in X?
+Will it rain in X?
+X weather tomorrow
+What are the symptoms of X in Y?
+What if X?
+What if X is Y?
+What if X never happened?
+What would happen if X?
+What would happen if X Y?
+What would happen if there was no X?
+What would X look like if Y?
+How would X work if Y changed?
+How would X change if Y?
+If X is Y, why not Z?
+If X is Y, then why is Z?
+If X, why Y?
+If I X, would Y?
+If I X, what happens to Y?
+Imagine a world where X
+Would X be Y if Z?
+What would have happened if X?
+What could have caused X?
+What if I'm wrong about X?
+What if the opposite of X is true?
+What would you do if you were X?
+What would X do?
+Is it possible that X?
+Is it possible for X to Y?
+What are some alternative explanations for X?
+What am I missing about X?
+What assumptions am I making about X?
+Challenge my thinking on X
+Play devil's advocate on X
+What would it take for X to Y?
+How would the world be different without X?
+Who is X?
+Who was X?
+Who is X to Y?
+Who is X married to?
+Who owns X?
+Who invented X?
+Who wrote X?
+Who plays X?
+Who won X?
+Who is the X of Y?
+Who is responsible for X?
+Which X is Y?
+Which X has Y?
+What kind of X is Y?
+What category does X fall under?
+What are the characteristics of X?
+What are the parts of X?
+What is the capital of X?
+What country is X in?
+What is X's real name?
+What is X's net worth?
+How is X doing?
+Is X still alive?
+Is X still together with Y?
+What is X's status?
+What is the latest on X?
+X news
+X facts
+Tell me something interesting about X
+What is X known for?
+What does X do?
+What is the history of X?
+What is the origin of X?
+What is X based on?
+What is X about?
+What is X rated?
+What genre is X?
+What is the plot of X?
+What is the ending of X?
+What is the population of X?
+How many X?
+How many X are in Y?
+How many X does it take to Y?
+How many X do I need for Y?
+How much is X?
+How much does X cost?
+How much should I pay for X?
+How much X do I need?
+How much X is in Y?
+How much is X in Y?
+How much does X weigh?
+How old is X?
+How tall is X?
+How big is X?
+How far is X?
+How far is X from Y?
+How long is X?
+How fast is X?
+How heavy is X?
+How often should I X?
+How often does X happen?
+What is the size of X?
+What is the average X?
+What is the average X of Y?
+What is the normal X for Y?
+What is the recommended X?
+What is the maximum X?
+What is the minimum X?
+What is X worth?
+What is the salary of X?
+What is X plus Y?
+What is X percent of Y?
+What is X divided by Y?
+Calculate X
+Convert X to Y
+X to Y
+X calculator
+What is the exchange rate for X?
+How much is X worth in Y?
+What is the ROI of X?
+What is the difference in X between Y and Z?
+Solve X
+Solve this equation: X
+Answer this X
+When is X?
+When was X?
+When did X happen?
+When will X happen?
+When will X be released?
+When is X coming out?
+When does X start?
+When does X end?
+When does X open?
+What time does X open?
+What time is X?
+What time is X in Y?
+What day is X?
+What year did X happen?
+What date is X?
+How long does it take to X?
+How long will X take?
+How long ago did X happen?
+How long has X been Y?
+How long until X?
+How long do I have to X?
+How long should I X?
+How many days between X and Y?
+Is X open on Y?
+Is X still happening?
+Is X out yet?
+Is X over?
+What are the hours for X?
+X release date
+X schedule
+When should I X?
+What is the best time to X?
+When is the deadline for X?
+How often is X updated?
+Where is X?
+Where can I find X?
+Where can I buy X?
+Where can I see X?
+Where is X from?
+Where should I X?
+Where in X is Y?
+X near me
+X near Y
+Where is the nearest X?
+How do I get to X?
+How do I get from X to Y?
+Directions from X to Y
+What is the best way to get from X to Y?
+Is X far from Y?
+What is around X?
+What is there to do in X?
+Things to do in X
+Best places to X in Y
+X address
+Where can I watch X?
+Where is X playing?
+What neighborhood is X in?
+How do I X?
+How to X
+How do I X in Y?
+How do I X with Y?
+How do I X without Y?
+How do I X the right way?
+What is the easiest way to X?
+What is the safest way to X?
+What's the correct way to X?
+Step by step guide to X
+Walk me through how to X
+Teach me how to X
+Help me X
+How do I get started with X?
+How do I set up X?
+How do I use X?
+How do I make X?
+How do I learn X?
+How do I improve X?
+How do I stop X?
+How do I remove X?
+How do I change X?
+How do I connect X to Y?
+How do I apply for X?
+How do I cancel X?
+How do I tell X about Y?
+How do I ask X for Y?
+How do I deal with X?
+How do I prepare for X?
+How do I know if X is Y?
+How do I know when X?
+How do I test X?
+How do I measure X?
+How do I choose X?
+X tutorial
+Beginner's guide to X
+What are some ways to X?
+What is the best way to X?
+What do I need to X?
+What do I need to know before X?
+What are the prerequisites for X?
+What documents do I need to X?
+What skills do I need to X?
+What tools do I need to X?
+What should I bring to X?
+What should I consider before X?
+What should I look for in X?
+What should I avoid when X?
+Do I need X to Y?
+Do I need permission to X?
+Am I eligible for X?
+Who can X?
+Can I X?
+Can I X with Y?
+Can I X without Y?
+Can you X if Y?
+Am I allowed to X?
+Is it legal to X?
+Is X legal in Y?
+Is X mandatory?
+Is X required for Y?
+Do I have to X?
+How old do you have to be to X?
+What are the rules for X?
+What are the restrictions on X?
+Why isn't X working?
+Why does X keep Y?
+Why is my X Y?
+Why is my X not Y?
+Why is my X so Y?
+Why can't I X?
+Why am I getting X?
+Why am I getting an error when I X?
+Why is X slow?
+Why is X showing Y?
+Why is X not loading?
+Why did X stop working?
+X not working
+X not working on Y
+X keeps crashing
+X is broken
+Fix X
+How do I fix X?
+How do I fix X on Y?
+How do I get X to work?
+How do I stop X from Y?
+How do I prevent X?
+How do I recover X?
+What does this error mean: X?
+What's wrong with X?
+What am I doing wrong with X?
+What could be causing X?
+Is there a way to fix X?
+My X is not working, what should I do?
+X vs Y
+Compare X and Y
+Compare X, Y and Z
+What's the difference between X and Y?
+Difference between X and Y
+How does X compare to Y?
+What's the difference between X, Y and Z?
+Are X and Y the same?
+Is X different from Y?
+How are X and Y similar?
+What do X and Y have in common?
+Is X better than Y?
+Is X cheaper than Y?
+Is X faster than Y?
+Is X more Y than Z?
+Is X as good as Y?
+Which is better, X or Y?
+Which is better for X, Y or Z?
+Which came first, X or Y?
+X vs Y for Z
+X vs Y pros and cons
+What does X have that Y doesn't?
+How much better is X than Y?
+Is there a difference between X and Y?
+What's better than X?
+Should I X or Y?
+Should I buy X or Y?
+Is it X or Y?
+Which should I choose, X or Y?
+Which one is right for me, X or Y?
+Which X should I choose?
+Which X is best for Y?
+Which X is right for me?
+Which X would you recommend?
+Would you rather X or Y?
+Help me choose between X and Y
+I'm torn between X and Y
+Pick one: X or Y
+Rank X, Y and Z
+X, Y or Z?
+Best X
+Best X for Y
+Best X in Y
+Best X under Y
+Best X for beginners
+What is the best X?
+What is the best X for Y?
+What are the best ways to X?
+Recommend X
+Recommend a X for Y
+Any recommendations for X?
+What X do you recommend?
+What X should I buy?
+What X should I use for Y?
+What X should I watch?
+What X should I read?
+What are some good X?
+What are some good X for Y?
+What are some good alternatives to X?
+What is a good X for Y?
+What is a good substitute for X?
+What can I use instead of X?
+Top 10 X
+Top X for Y
+Alternatives to X
+Cheapest X
+What's a good X to start with?
+Where should I go for X?
+What should I wear to X?
+What should I watch tonight?
+What should I read next?
+What gift should I get for X?
+Should I X?
+Is X a good idea?
+Is X worth it?
+Is X worth it for Y?
+Is it worth X?
+Is X good for Y?
+Is X bad for Y?
+Is X healthy?
+Is X safe?
+Is X safe for Y?
+Is it normal to X?
+Is it okay to X?
+Is it bad to X?
+Is it weird to X?
+Is it rude to X?
+What do you think about X?
+What do you think about X vs Y?
+Do you think X?
+Do you think I should X?
+What would you do in my situation?
+What would you do if X?
+What should I do about X?
+What should I do if X?
+What can I do about X?
+How should I handle X?
+How should I respond to X?
+Advice on X
+Is X right or wrong?
+Is it ethical to X?
+Is X overrated?
+What are the downsides of X?
+Am I overthinking X?
+Am I wrong for X?
+Am I the asshole for X?
+Is it too late to X?
+Do I need to worry about X?
+I'm feeling X
+I've been feeling X, what should I do?
+Is X true?
+Is it true that X?
+Is X real?
+Is X a scam?
+Is X still true?
+Is X still relevant?
+Is X still open?
+Is X accurate?
+Is X correct?
+Is this correct?
+Check this X
+Can you check if X?
+Can you check my X?
+Fact check X
+Is X fact or fiction?
+Has X been proven?
+Is there evidence that X?
+Does X really Y?
+Does X actually work?
+True or false: X
+Is X backed by science?
+What does the research say about X?
+What do experts say about X?
+Did X really happen?
+Did X really say Y?
+Is X coming back?
+List X
+List all X
+List X in Y
+List Y that X
+Give me a list of X
+What are some X?
+What are some X that Y?
+What are all the X?
+What are some common X?
+What are some types of X?
+What are the different types of X?
+What are the main X?
+What are the biggest X?
+What are the most popular X?
+What are the most important X?
+Things to X
+Things to know about X
+Things to avoid when X
+What X are there?
+How many types of X are there?
+What are the stages of X?
+What are the steps of X?
+What are the signs of a good X?
+What are the benefits of X for Y?
+What are the uses of X?
+What are the ingredients in X?
+Examples of X in Y
+Give me an example of X
+Give me an example of X in Y
+What is an example of X?
+What are some examples of X?
+What are some examples of X in Y?
+What is an example of X in real life?
+Something like X
+What is similar to X?
+What are some X like Y?
+Are there any X like Y?
+Use X in a sentence
+Explain X with an example
+Where can I X?
+Where can I learn X?
+Where can I download X?
+Where can I find a X near me?
+Where can I get help with X?
+X download
+X near me open now
+X for sale
+Is X free?
+Is X available on Y?
+What app is best for X?
+What website can I use to X?
+What tools can I use for X?
+What are the best resources to learn X?
+Find me X
+Find me a X that Y
+Look up X
+Show me X
+Show me pictures of X
+X pictures
+X login
+X website
+X official site
+What's on at X?
+X showtimes
+Summarize X
+Summarize X in Y words
+Summarize X for a Y audience
+X plot summary
+TL;DR of X
+Give me the gist of X
+What are the key points of X?
+What are the main takeaways from X?
+What is the main argument of X?
+What is the main message of X?
+What is the point of X?
+Sum up X in one sentence
+Explain X in Y words
+Shorten this X
+Make this X more concise
+Recap X
+What are the key findings of X?
+What are the conclusions of X?
+What are the most important things to know about X?
+What do I need to know about X?
+Proofread X
+Check this X for errors
+Rewrite X
+Rewrite X to sound Y
+Rewrite X for a Y audience
+Rewrite X in the style of Y
+Rewrite X to be more Y
+Rephrase X
+What's another way to say X?
+Make X sound more Y
+Make X sound less Y
+Make this X better
+Improve X
+Edit X
+Correct this X
+Fix the grammar in X
+Paraphrase X
+Simplify X
+Expand on X
+Add more detail to X
+Change the tone of X to Y
+Turn X into Y
+Format X as Y
+Humanize this X
+Replace X with Y in Z
+Write a X about Y
+Write a X about Y in the style of Z
+Write a X for Y
+Write a story about X
+Write a poem about X
+Write a letter to X
+Write an email to X about Y
+Write a speech for X
+Write a headline for X
+Write a product description for X
+Write a review of X
+Write an essay about X in Y words
+Write a script for X
+Write a scene where X
+Write a cover letter for X
+Write a resume for X
+Write an apology to X
+Create X
+Generate X
+Generate an image of X
+Design X
+Design a X for Y
+Come up with a name for X
+Slogan ideas for X
+Give me a prompt for X to generate Y
+Act as X
+Roleplay as X
+Continue this X
+Continue the story: X
+Tell me a joke about X
+Tell me a story about X
+Give me a riddle about X
+Quotes about X
+Pickup lines for X
+Roast X
+Brainstorm X
+Help me brainstorm X
+Give me ideas for X
+Ideas for X
+What are some ideas for X?
+Come up with ideas for X
+Can you think of a X that Y?
+What else can I X?
+What other approaches could work for X?
+What other ways are there to X?
+What are some other options for X?
+What are some alternatives to X for Y?
+What are some creative ways to X?
+What could I do with X?
+What can I make with X?
+What would be a good X for Y?
+How can I make X more Y?
+How else could X be done?
+How might we X?
+What if we X?
+What are some possibilities for X?
+Give me inspiration for X
+X inspiration for Y
+Date ideas for X
+Translate X to Y
+Translate X from Y to Z
+How do you say X in Y?
+How do you pronounce X?
+How do you spell X?
+Is it X or Y spelling?
+What is the plural of X?
+What is the past tense of X?
+What is the opposite of X?
+What is a synonym for X?
+Another word for X
+What do you call a person who X?
+Is X grammatically correct?
+Is it correct to say X?
+When do I use X vs Y?
+What is the difference between X and Y in grammar?
+What is the origin of the word X?
+What does X mean in slang?
+What language is X?
+Is X formal or informal?
+What is the literal translation of X?
+Write code for X
+Write a X in Y
+Write a program that X
+Write a SQL query to X
+Write a regex for X
+Write a formula for X
+Write an Excel formula to X
+Implement X in Y
+How do I code X in Y?
+How do I use X in Y?
+Explain this code: X
+What does this code do: X
+What does this X do?
+What does this error mean in X: Y?
+Debug X
+Debug this code: X
+Fix this code: X
+Why is my code throwing X?
+Refactor X
+Review this code: X
+Convert this X code to Y
+Write unit tests for X
+Create a X schema for Y
+Design a database for X
+X command
+X syntax
+Git command to X
+How do I deploy X?
+What is the time complexity of X?
+Which library should I use for X?
+Analyze X
+Critique X
+Give me feedback on X
+Review X
+Evaluate X
+Rate X
+How good is X?
+What do you think of my X?
+Is my X good?
+What are the strengths and weaknesses of X?
+What can I improve in X?
+How can I make my X better?
+What would you change about X?
+Interpret X
+What does X mean in this context?
+What is the theme of X?
+What is the meaning behind X?
+What is the deeper meaning of X?
+What are the implications of X?
+What are the pros and cons of X for Y?
+What are the arguments for X?
+What are the arguments against X?
+Debate X
+Who would win, X or Y?
+Be honest about X
+Plan X
+Plan a X for Y
+Make a plan for X
+Create a schedule for X
+Create a meal plan for X
+Create a budget for X
+Create an itinerary for X
+X itinerary for Y
+Plan a trip to X
+What should I do in X for Y days?
+Organize X
+Prioritize X
+What should I do first, X or Y?
+Give me a to-do list for X
+Outline X
+Create a roadmap for X
+What is a good schedule for X?
+Break down X into steps
+Help me set goals for X
+Extract X from Y
+Find all X in Y
+Identify X in Y
+List all the X in Y
+Sort X
+Sort X by Y
+Group X by Y
+Categorize X
+Classify X as Y or Z
+Filter X by Y
+Make a table of X
+Create a table comparing X and Y
+Convert X to CSV
+Convert X to Y format
+Structure this X
+Clean up this data: X
+Complete the table: X
+Count the X in Y
+How many times does X appear in Y?
+Hi
+How are you?
+Thanks
+Can you help me with X?
+I need help with X
+What can you do?
+Who are you?
+Are you X?
+Are you sentient?
+What do you know about X?
+Do you remember what I said about X?
+What did I say about X?
+Can you repeat that?
+Can you explain X again?
+Can you explain that in simpler terms?
+Can you elaborate?
+Tell me more
+Tell me more about X
+Continue
+What else?
+What about X?
+Can you do X?
+Can you make it more Y?
+Can you make it shorter?
+Make it Y
+Give me more detail on X
+What do you mean?
+I don't understand X
+Can you clarify X?
+Did you mean X?
+Are you sure?
+Are you sure about X?
+Where did you get that from?
+What's your source for X?
+Give me sources for X
+What is your knowledge cutoff?
+What is today's date?
+Forget what I said about X
+Let's talk about X
+Quiz me on X
+Ask me questions about X
+Interview me for X
+What questions should I ask X?
+Do you have any questions for me?

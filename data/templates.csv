@@ -1,0 +1,849 @@
+id,template,intent,slots,example
+1,What is X?,Definition,X=concept,What is blockchain?
+2,What are X?,Definition,X=concept,What are NFTs?
+3,What's X?,Definition,X=concept,What's inflation?
+4,Explain X,Definition,X=concept,Explain quantum computing
+5,Can you explain X to me like I'm Y?,Definition,X=concept; Y=audience,Can you explain photosynthesis to me like I'm 10?
+6,Explain X like I'm 5,Definition,X=concept,Explain inflation like I'm 5
+7,What does X mean?,Definition,X=concept,What does déjà vu mean?
+8,What does X stand for?,Definition,X=word,What does NASA stand for?
+9,What is X in Y?,Definition,X=word; Y=context,What is a server in computing?
+10,What does X mean in Y?,Definition,X=word; Y=context,"What does ""cap"" mean in slang?"
+11,What is the difference between X and Y called?,Definition,X=concept; Y=concept,What is the difference between weather and climate called?
+12,What is the term for X?,Definition,X=concept,What is the term for fear of heights?
+13,What is X called in Y?,Definition,X=concept; Y=language,"What is ""thank you"" called in Japanese?"
+14,What is another name for X?,Definition,X=concept,What is another name for eggplant?
+15,Is there a word for X?,Definition,X=concept,Is there a word for the smell after rain?
+16,Define X,Definition,X=concept,Define entropy
+17,ELI5 X,Definition,X=concept,ELI5 quantum entanglement
+18,"What is X, exactly?",Definition,X=concept,"What is GDPR, exactly?"
+19,What counts as X?,Definition,X=concept,What counts as a recession?
+20,Tell me about X,Definition,X=topic,Tell me about the Roman Empire
+21,Give me an overview of X,Definition,X=topic,Give me an overview of machine learning
+22,What is the deal with X?,Definition,X=topic,What is the deal with daylight saving time?
+23,How does X work?,Explanation & mechanism,X=entity,How does a microwave work?
+24,How does X work in Y?,Explanation & mechanism,X=entity; Y=context,How does gravity work in space?
+25,How does X actually work?,Explanation & mechanism,X=entity,How does Wi-Fi actually work?
+26,How does X happen?,Explanation & mechanism,X=event,How does rain happen?
+27,How did X happen?,Explanation & mechanism,X=event,How did the Cold War happen?
+28,How did X become Y?,Explanation & mechanism,X=entity; Y=attribute,How did Pluto become a dwarf planet?
+29,How did X start?,Explanation & mechanism,X=event,How did the internet start?
+30,How is X made?,Explanation & mechanism,X=product,How is cheese made?
+31,What is X made of?,Explanation & mechanism,X=entity,What is glass made of?
+32,How does X affect Y?,Explanation & mechanism,X=entity; Y=entity,How does caffeine affect sleep?
+33,How does X relate to Y?,Explanation & mechanism,X=concept; Y=concept,How does supply relate to demand?
+34,How does X lead to Y?,Explanation & mechanism,X=entity; Y=outcome,How does smoking lead to lung cancer?
+35,How does X help with Y?,Explanation & mechanism,X=entity; Y=goal,How does exercise help with stress?
+36,What role does X play in Y?,Explanation & mechanism,X=entity; Y=process,What role does the liver play in digestion?
+37,How is X used?,Explanation & mechanism,X=entity,How is baking soda used?
+38,What is X used for?,Explanation & mechanism,X=entity,What is a VPN used for?
+39,What does X look like?,Explanation & mechanism,X=entity,What does a black hole look like?
+40,How does X feel?,Explanation & mechanism,X=event,How does skydiving feel?
+41,What is it like to X?,Explanation & mechanism,X=action,What is it like to live in Japan?
+42,What is it like to be X?,Explanation & mechanism,X=person,What is it like to be a pilot?
+43,How does X change over time?,Explanation & mechanism,X=entity,How does the climate change over time?
+44,How has X changed since Y?,Explanation & mechanism,X=entity; Y=time,How has social media changed since 2010?
+45,How do people use X?,Explanation & mechanism,X=entity,How do people use Notion?
+46,What goes into X?,Explanation & mechanism,X=entity,What goes into making a vaccine?
+47,What is the science behind X?,Explanation & mechanism,X=concept,What is the science behind dreams?
+48,How does X know Y?,Explanation & mechanism,X=entity; Y=entity,How does my phone know my location?
+49,Why is X?,Causal reasoning,X=entity,Why is the sky blue?
+50,Why is X Y?,Causal reasoning,X=entity; Y=attribute,Why is the ocean salty?
+51,Why does X happen?,Causal reasoning,X=event,Why does thunder happen?
+52,Why did X happen?,Causal reasoning,X=event,Why did the dinosaurs go extinct?
+53,Why do X do Y?,Causal reasoning,X=entity; Y=action,Why do cats knead blankets?
+54,Why did X do Y?,Causal reasoning,X=person; Y=action,Why did Elon Musk buy Twitter?
+55,Why would X do Y?,Causal reasoning,X=person; Y=action,Why would a company buy back its own stock?
+56,Why would someone X?,Causal reasoning,X=action,Why would someone want to live off the grid?
+57,Why do people X?,Causal reasoning,X=action,Why do people yawn?
+58,Why can't X Y?,Causal reasoning,X=entity; Y=action,Why can't humans breathe underwater?
+59,Why can X Y?,Causal reasoning,X=entity; Y=action,Why can birds fly?
+60,Why don't people X?,Causal reasoning,X=action,Why don't people use Linux?
+61,Why isn't X Y?,Causal reasoning,X=entity; Y=attribute,Why isn't Pluto a planet?
+62,Why am I X?,Causal reasoning,X=attribute,Why am I always tired?
+63,Why does X make Y?,Causal reasoning,X=entity; Y=outcome,Why does sugar make kids hyper?
+64,Why does X cause Y?,Causal reasoning,X=entity; Y=outcome,Why does the moon cause tides?
+65,What causes X?,Causal reasoning,X=event,What causes earthquakes?
+66,What caused X?,Causal reasoning,X=event,What caused the 2008 financial crisis?
+67,What are the causes of X?,Causal reasoning,X=event,What are the causes of climate change?
+68,What led to X?,Causal reasoning,X=event,What led to World War I?
+69,What triggers X?,Causal reasoning,X=event,What triggers migraines?
+70,What makes X Y?,Causal reasoning,X=entity; Y=attribute,What makes a good leader?
+71,Is X caused by Y?,Causal reasoning,X=event; Y=entity,Is baldness caused by stress?
+72,Does X cause Y?,Causal reasoning,X=entity; Y=outcome,Does coffee cause anxiety?
+73,Why is X so Y?,Causal reasoning,X=entity; Y=attribute,Why is rent so high?
+74,Why do people like X?,Causal reasoning,X=entity,Why do people like pineapple on pizza?
+75,Why do people hate X?,Causal reasoning,X=entity,Why do people hate Mondays?
+76,Why is X important?,Causal reasoning,X=topic,Why is sleep important?
+77,Why does X need Y?,Causal reasoning,X=entity; Y=entity,Why does a plant need sunlight?
+78,Why was X invented?,Causal reasoning,X=entity,Why was the Eiffel Tower invented?
+79,Why is X called Y?,Causal reasoning,X=entity; Y=word,Why is Thanksgiving called Thanksgiving?
+80,Why not X?,Causal reasoning,X=option,Why not electric cars?
+81,Why do I X when I Y?,Causal reasoning,X=action; Y=action,Why do I sneeze when I look at the sun?
+82,What happens if X?,Consequence & prediction,X=condition,What happens if you stop paying your credit card?
+83,What happens when X?,Consequence & prediction,X=condition,What happens when you drink too much coffee?
+84,What happens after X?,Consequence & prediction,X=event,What happens after you submit a job application?
+85,What happens to X when Y?,Consequence & prediction,X=entity; Y=condition,What happens to your body when you stop eating sugar?
+86,What will happen to X?,Consequence & prediction,X=entity,What will happen to Twitter?
+87,What will happen next?,Consequence & prediction,,What will happen next?
+88,What happened to X?,Consequence & prediction,X=entity,What happened to Blockbuster?
+89,What happened in X?,Consequence & prediction,X=event,What happened in the French Revolution?
+90,What happened between X and Y?,Consequence & prediction,X=person; Y=person,What happened between Drake and Kendrick Lamar?
+91,What are the effects of X?,Consequence & prediction,X=entity,What are the effects of caffeine?
+92,What are the side effects of X?,Consequence & prediction,X=product,What are the side effects of ibuprofen?
+93,What are the risks of X?,Consequence & prediction,X=entity,What are the risks of vaping?
+94,What are the benefits of X?,Consequence & prediction,X=entity,What are the benefits of meditation?
+95,What are the pros and cons of X?,Consequence & prediction,X=option,What are the pros and cons of remote work?
+96,What is the impact of X on Y?,Consequence & prediction,X=entity; Y=entity,What is the impact of social media on teenagers?
+97,Will X happen?,Consequence & prediction,X=event,Will a recession happen?
+98,Will X happen again?,Consequence & prediction,X=event,Will COVID happen again?
+99,Will X Y?,Consequence & prediction,X=entity; Y=action,Will Tesla launch a cheaper car?
+100,Will X ever Y?,Consequence & prediction,X=entity; Y=action,Will humans ever live on Mars?
+101,Will X affect Y?,Consequence & prediction,X=entity; Y=entity,Will AI affect my job?
+102,Can X cause Y?,Consequence & prediction,X=entity; Y=outcome,Can stress cause hair loss?
+103,How likely is X?,Consequence & prediction,X=event,How likely is a power outage this winter?
+104,What are the chances of X?,Consequence & prediction,X=event,What are the chances of rain tomorrow?
+105,What are the possible outcomes of X?,Consequence & prediction,X=event,What are the possible outcomes of the election?
+106,What is the worst that could happen if X?,Consequence & prediction,X=condition,What is the worst that could happen if I skip my flight?
+107,What should I expect from X?,Consequence & prediction,X=event,What should I expect from a colonoscopy?
+108,What are the signs of X?,Consequence & prediction,X=problem,What are the signs of dehydration?
+109,What are the symptoms of X?,Consequence & prediction,X=problem,What are the symptoms of the flu?
+110,What will X look like in Y years?,Consequence & prediction,X=entity; Y=quantity,What will AI look like in 10 years?
+111,What is the future of X?,Consequence & prediction,X=topic,What is the future of electric vehicles?
+112,Will X replace Y?,Consequence & prediction,X=entity; Y=entity,Will AI replace programmers?
+113,What is the forecast for X?,Consequence & prediction,X=topic,What is the forecast for the housing market?
+114,Will X go up or down?,Consequence & prediction,X=entity,Will Bitcoin go up or down?
+115,What are the long-term effects of X?,Consequence & prediction,X=entity,What are the long-term effects of smoking?
+116,Does X go away?,Consequence & prediction,X=problem,Do hiccups go away?
+117,What's the weather in X?,Consequence & prediction,X=place,What's the weather in Seattle?
+118,Will it rain in X?,Consequence & prediction,X=place,Will it rain in London?
+119,X weather tomorrow,Consequence & prediction,X=place,Tokyo weather tomorrow
+120,What are the symptoms of X in Y?,Consequence & prediction,X=problem; Y=person,What are the symptoms of ADHD in adults?
+121,What if X?,Hypothetical & counterfactual,X=condition,What if the sun disappeared?
+122,What if X is Y?,Hypothetical & counterfactual,X=entity; Y=attribute,What if the Earth is flat?
+123,What if X never happened?,Hypothetical & counterfactual,X=event,What if World War II never happened?
+124,What would happen if X?,Hypothetical & counterfactual,X=condition,What would happen if you drank salt water?
+125,What would happen if X Y?,Hypothetical & counterfactual,X=entity; Y=action,What would happen if the moon exploded?
+126,What would happen if there was no X?,Hypothetical & counterfactual,X=entity,What would happen if there was no internet?
+127,What would X look like if Y?,Hypothetical & counterfactual,X=entity; Y=condition,What would phones look like if they were transparent?
+128,How would X work if Y changed?,Hypothetical & counterfactual,X=entity; Y=entity,How would the economy work if money changed?
+129,How would X change if Y?,Hypothetical & counterfactual,X=entity; Y=condition,How would cities change if cars were banned?
+130,"If X is Y, why not Z?",Hypothetical & counterfactual,X=entity; Y=attribute; Z=option,"If the Earth is round, why not dig a tunnel through it?"
+131,"If X is Y, then why is Z?",Hypothetical & counterfactual,X=entity; Y=attribute; Z=outcome,"If exercise burns calories, then why is it hard to lose weight?"
+132,"If X, why Y?",Hypothetical & counterfactual,X=condition; Y=outcome,"If it's cold in space, why are summers hot?"
+133,"If I X, would Y?",Hypothetical & counterfactual,X=action; Y=outcome,"If I quit my job, would I get unemployment?"
+134,"If I X, what happens to Y?",Hypothetical & counterfactual,X=action; Y=entity,"If I sell my house, what happens to my mortgage?"
+135,Imagine a world where X,Hypothetical & counterfactual,X=condition,Imagine a world where nobody has to work
+136,Would X be Y if Z?,Hypothetical & counterfactual,X=entity; Y=attribute; Z=condition,Would the moon be visible if the sky was always bright?
+137,What would have happened if X?,Hypothetical & counterfactual,X=condition,What would have happened if the dinosaurs survived?
+138,What could have caused X?,Hypothetical & counterfactual,X=event,What could have caused the outage?
+139,What if I'm wrong about X?,Hypothetical & counterfactual,X=topic,What if I'm wrong about my career choice?
+140,What if the opposite of X is true?,Hypothetical & counterfactual,X=claim,"What if the opposite of ""breakfast is important"" is true?"
+141,What would you do if you were X?,Hypothetical & counterfactual,X=person,What would you do if you were the president?
+142,What would X do?,Hypothetical & counterfactual,X=person,What would Sherlock Holmes do?
+143,Is it possible that X?,Hypothetical & counterfactual,X=claim,Is it possible that cats see ghosts?
+144,Is it possible for X to Y?,Hypothetical & counterfactual,X=entity; Y=action,Is it possible for humans to photosynthesize?
+145,What are some alternative explanations for X?,Hypothetical & counterfactual,X=event,What are some alternative explanations for crop circles?
+146,What am I missing about X?,Hypothetical & counterfactual,X=topic,What am I missing about investing?
+147,What assumptions am I making about X?,Hypothetical & counterfactual,X=topic,What assumptions am I making about my customers?
+148,Challenge my thinking on X,Hypothetical & counterfactual,X=topic,Challenge my thinking on remote work
+149,Play devil's advocate on X,Hypothetical & counterfactual,X=topic,Play devil's advocate on universal basic income
+150,What would it take for X to Y?,Hypothetical & counterfactual,X=entity; Y=action,What would it take for humans to colonize Mars?
+151,How would the world be different without X?,Hypothetical & counterfactual,X=entity,How would the world be different without plastic?
+152,Who is X?,Fact & attribute lookup,X=person,Who is the CEO of Apple?
+153,Who was X?,Fact & attribute lookup,X=person,Who was Nikola Tesla?
+154,Who is X to Y?,Fact & attribute lookup,X=person; Y=person,Who is Zendaya to Tom Holland?
+155,Who is X married to?,Fact & attribute lookup,X=person,Who is Taylor Swift married to?
+156,Who owns X?,Fact & attribute lookup,X=entity,Who owns TikTok?
+157,Who invented X?,Fact & attribute lookup,X=entity,Who invented the telephone?
+158,Who wrote X?,Fact & attribute lookup,X=creative_work,Who wrote 1984?
+159,Who plays X?,Fact & attribute lookup,X=person,Who plays Wednesday Addams?
+160,Who won X?,Fact & attribute lookup,X=event,Who won the last World Cup?
+161,Who is the X of Y?,Fact & attribute lookup,X=role; Y=entity,Who is the president of France?
+162,Who is responsible for X?,Fact & attribute lookup,X=event,Who is responsible for climate change?
+163,Which X is Y?,Fact & attribute lookup,X=category; Y=attribute,Which planet is the hottest?
+164,Which X has Y?,Fact & attribute lookup,X=category; Y=attribute,Which country has the most people?
+165,What kind of X is Y?,Fact & attribute lookup,X=category; Y=entity,What kind of dog is a husky?
+166,What category does X fall under?,Fact & attribute lookup,X=entity,What category does a tomato fall under?
+167,What are the characteristics of X?,Fact & attribute lookup,X=entity,What are the characteristics of a narcissist?
+168,What are the parts of X?,Fact & attribute lookup,X=entity,What are the parts of a flower?
+169,What is the capital of X?,Fact & attribute lookup,X=place,What is the capital of Australia?
+170,What country is X in?,Fact & attribute lookup,X=place,What country is Paris in?
+171,What is X's real name?,Fact & attribute lookup,X=person,What is Drake's real name?
+172,What is X's net worth?,Fact & attribute lookup,X=person,What is Jeff Bezos's net worth?
+173,How is X doing?,Fact & attribute lookup,X=entity,How is the stock market doing?
+174,Is X still alive?,Fact & attribute lookup,X=person,Is Betty White still alive?
+175,Is X still together with Y?,Fact & attribute lookup,X=person; Y=person,Is Brad Pitt still together with Ines de Ramon?
+176,What is X's status?,Fact & attribute lookup,X=entity,What is my Amazon order's status?
+177,What is the latest on X?,Fact & attribute lookup,X=topic,What is the latest on the Gaza ceasefire?
+178,X news,Fact & attribute lookup,X=topic,AI news
+179,X facts,Fact & attribute lookup,X=topic,Cat facts
+180,Tell me something interesting about X,Fact & attribute lookup,X=topic,Tell me something interesting about octopuses
+181,What is X known for?,Fact & attribute lookup,X=person,What is Mozart known for?
+182,What does X do?,Fact & attribute lookup,X=entity,What does a paralegal do?
+183,What is the history of X?,Fact & attribute lookup,X=topic,What is the history of Halloween?
+184,What is the origin of X?,Fact & attribute lookup,X=entity,What is the origin of chess?
+185,What is X based on?,Fact & attribute lookup,X=creative_work,What is The Matrix based on?
+186,What is X about?,Fact & attribute lookup,X=creative_work,What is Inception about?
+187,What is X rated?,Fact & attribute lookup,X=creative_work,What is Oppenheimer rated?
+188,What genre is X?,Fact & attribute lookup,X=creative_work,What genre is Breaking Bad?
+189,What is the plot of X?,Fact & attribute lookup,X=creative_work,What is the plot of Hamlet?
+190,What is the ending of X?,Fact & attribute lookup,X=creative_work,What is the ending of Lost?
+191,What is the population of X?,Fact & attribute lookup,X=place,What is the population of Canada?
+192,How many X?,"Quantity, measurement & calculation",X=entity,How many bones are in the human body?
+193,How many X are in Y?,"Quantity, measurement & calculation",X=entity; Y=entity,How many cups are in a gallon?
+194,How many X does it take to Y?,"Quantity, measurement & calculation",X=entity; Y=action,How many coats of paint does it take to cover a dark wall?
+195,How many X do I need for Y?,"Quantity, measurement & calculation",X=entity; Y=task,How many eggs do I need for a cake?
+196,How much is X?,"Quantity, measurement & calculation",X=product,How much is an iPhone 16?
+197,How much does X cost?,"Quantity, measurement & calculation",X=product,How much does a Tesla Model 3 cost?
+198,How much should I pay for X?,"Quantity, measurement & calculation",X=product,How much should I pay for a used car?
+199,How much X do I need?,"Quantity, measurement & calculation",X=substance,How much water do I need?
+200,How much X is in Y?,"Quantity, measurement & calculation",X=substance; Y=entity,How much sugar is in a can of Coke?
+201,How much is X in Y?,"Quantity, measurement & calculation",X=quantity; Y=unit,How much is 100 dollars in euros?
+202,How much does X weigh?,"Quantity, measurement & calculation",X=entity,How much does an elephant weigh?
+203,How old is X?,"Quantity, measurement & calculation",X=entity,How old is the Earth?
+204,How tall is X?,"Quantity, measurement & calculation",X=entity,How tall is Mount Everest?
+205,How big is X?,"Quantity, measurement & calculation",X=entity,How big is the moon?
+206,How far is X?,"Quantity, measurement & calculation",X=place,How far is the moon?
+207,How far is X from Y?,"Quantity, measurement & calculation",X=place; Y=place,How far is New York from Boston?
+208,How long is X?,"Quantity, measurement & calculation",X=entity,How long is the Great Wall of China?
+209,How fast is X?,"Quantity, measurement & calculation",X=entity,How fast is a cheetah?
+210,How heavy is X?,"Quantity, measurement & calculation",X=entity,How heavy is a bowling ball?
+211,How often should I X?,"Quantity, measurement & calculation",X=action,How often should I water my plants?
+212,How often does X happen?,"Quantity, measurement & calculation",X=event,How often does a leap year happen?
+213,What is the size of X?,"Quantity, measurement & calculation",X=entity,What is the size of a king mattress?
+214,What is the average X?,"Quantity, measurement & calculation",X=attribute,What is the average salary?
+215,What is the average X of Y?,"Quantity, measurement & calculation",X=attribute; Y=entity,What is the average height of a man in the US?
+216,What is the normal X for Y?,"Quantity, measurement & calculation",X=attribute; Y=person,What is the normal blood pressure for an adult?
+217,What is the recommended X?,"Quantity, measurement & calculation",X=attribute,What is the recommended daily water intake?
+218,What is the maximum X?,"Quantity, measurement & calculation",X=attribute,What is the maximum 401k contribution?
+219,What is the minimum X?,"Quantity, measurement & calculation",X=attribute,What is the minimum wage in California?
+220,What is X worth?,"Quantity, measurement & calculation",X=entity,What is a 1965 Mustang worth?
+221,What is the salary of X?,"Quantity, measurement & calculation",X=role,What is the salary of a software engineer?
+222,What is X plus Y?,"Quantity, measurement & calculation",X=quantity; Y=quantity,What is 15 plus 27?
+223,What is X percent of Y?,"Quantity, measurement & calculation",X=quantity; Y=quantity,What is 20 percent of 80?
+224,What is X divided by Y?,"Quantity, measurement & calculation",X=quantity; Y=quantity,What is 144 divided by 12?
+225,Calculate X,"Quantity, measurement & calculation",X=expression,Calculate 15% tip on $64
+226,Convert X to Y,"Quantity, measurement & calculation",X=unit; Y=unit,Convert 5 miles to kilometers
+227,X to Y,"Quantity, measurement & calculation",X=unit; Y=unit,Celsius to Fahrenheit
+228,X calculator,"Quantity, measurement & calculation",X=topic,BMI calculator
+229,What is the exchange rate for X?,"Quantity, measurement & calculation",X=currency,What is the exchange rate for euros?
+230,How much is X worth in Y?,"Quantity, measurement & calculation",X=quantity; Y=currency,How much is 500 USD worth in yen?
+231,What is the ROI of X?,"Quantity, measurement & calculation",X=entity,What is the ROI of solar panels?
+232,What is the difference in X between Y and Z?,"Quantity, measurement & calculation",X=attribute; Y=entity; Z=entity,What is the difference in price between an iPhone and a Galaxy?
+233,Solve X,"Quantity, measurement & calculation",X=problem,Solve 3x + 5 = 20
+234,Solve this equation: X,"Quantity, measurement & calculation",X=expression,Solve this equation: 2x^2 - 8 = 0
+235,Answer this X,"Quantity, measurement & calculation",X=problem,Answer this riddle
+236,When is X?,Time & schedule,X=event,When is the Super Bowl?
+237,When was X?,Time & schedule,X=event,When was the iPhone released?
+238,When did X happen?,Time & schedule,X=event,When did the French Revolution happen?
+239,When will X happen?,Time & schedule,X=event,When will the next solar eclipse happen?
+240,When will X be released?,Time & schedule,X=product,When will GTA 6 be released?
+241,When is X coming out?,Time & schedule,X=product,When is the new iPhone coming out?
+242,When does X start?,Time & schedule,X=event,When does school start?
+243,When does X end?,Time & schedule,X=event,When does daylight saving time end?
+244,When does X open?,Time & schedule,X=place,When does Costco open?
+245,What time does X open?,Time & schedule,X=place,What time does Walmart open?
+246,What time is X?,Time & schedule,X=event,What time is sunset?
+247,What time is X in Y?,Time & schedule,X=event; Y=place,What time is the game in Pacific time?
+248,What day is X?,Time & schedule,X=event,What day is Thanksgiving?
+249,What year did X happen?,Time & schedule,X=event,What year did the Titanic sink?
+250,What date is X?,Time & schedule,X=event,What date is Easter?
+251,How long does it take to X?,Time & schedule,X=action,How long does it take to fly from New York to London?
+252,How long will X take?,Time & schedule,X=task,How long will the drive take?
+253,How long ago did X happen?,Time & schedule,X=event,How long ago did the dinosaurs go extinct?
+254,How long has X been Y?,Time & schedule,X=entity; Y=attribute,How long has Spotify been around?
+255,How long until X?,Time & schedule,X=event,How long until Christmas?
+256,How long do I have to X?,Time & schedule,X=action,How long do I have to file my taxes?
+257,How long should I X?,Time & schedule,X=action,How long should I boil an egg?
+258,How many days between X and Y?,Time & schedule,X=time; Y=time,How many days between Christmas and New Year?
+259,Is X open on Y?,Time & schedule,X=place; Y=time,Is Target open on Thanksgiving?
+260,Is X still happening?,Time & schedule,X=event,Is the sale still happening?
+261,Is X out yet?,Time & schedule,X=product,Is GTA 6 out yet?
+262,Is X over?,Time & schedule,X=event,Is the strike over?
+263,What are the hours for X?,Time & schedule,X=place,What are the hours for the DMV?
+264,X release date,Time & schedule,X=product,Avatar 3 release date
+265,X schedule,Time & schedule,X=entity,NFL schedule
+266,When should I X?,Time & schedule,X=action,When should I plant tomatoes?
+267,What is the best time to X?,Time & schedule,X=action,What is the best time to visit Japan?
+268,When is the deadline for X?,Time & schedule,X=task,When is the deadline for FAFSA?
+269,How often is X updated?,Time & schedule,X=entity,How often is the iOS updated?
+270,Where is X?,Location & navigation,X=entity,Where is the Eiffel Tower?
+271,Where can I find X?,Location & navigation,X=entity,Where can I find a notary?
+272,Where can I buy X?,Location & navigation,X=product,Where can I buy printer ink?
+273,Where can I see X?,Location & navigation,X=entity,Where can I see the northern lights?
+274,Where is X from?,Location & navigation,X=entity,Where is coffee from?
+275,Where should I X?,Location & navigation,X=action,Where should I eat in Rome?
+276,Where in X is Y?,Location & navigation,X=place; Y=entity,Where in California is Yosemite?
+277,X near me,Location & navigation,X=entity,Pizza near me
+278,X near Y,Location & navigation,X=entity; Y=place,Coffee shops near Union Square
+279,Where is the nearest X?,Location & navigation,X=entity,Where is the nearest gas station?
+280,How do I get to X?,Location & navigation,X=place,How do I get to the airport from downtown?
+281,How do I get from X to Y?,Location & navigation,X=place; Y=place,How do I get from JFK to Manhattan?
+282,Directions from X to Y,Location & navigation,X=place; Y=place,Directions from LAX to Disneyland
+283,What is the best way to get from X to Y?,Location & navigation,X=place; Y=place,What is the best way to get from Boston to New York?
+284,Is X far from Y?,Location & navigation,X=place; Y=place,Is Oakland far from San Francisco?
+285,What is around X?,Location & navigation,X=place,What is around Times Square?
+286,What is there to do in X?,Location & navigation,X=place,What is there to do in Austin?
+287,Things to do in X,Location & navigation,X=place,Things to do in Chicago
+288,Best places to X in Y,Location & navigation,X=action; Y=place,Best places to eat in Lisbon
+289,X address,Location & navigation,X=entity,Costco address
+290,Where can I watch X?,Location & navigation,X=creative_work,Where can I watch Oppenheimer?
+291,Where is X playing?,Location & navigation,X=event,Where is the Super Bowl playing?
+292,What neighborhood is X in?,Location & navigation,X=entity,What neighborhood is the Google office in?
+293,How do I X?,Procedural how-to,X=action,How do I reset my router?
+294,How to X,Procedural how-to,X=action,How to tie a tie
+295,How do I X in Y?,Procedural how-to,X=action; Y=tool,How do I take a screenshot on a Mac?
+296,How do I X with Y?,Procedural how-to,X=action; Y=tool,How do I open a PDF with Word?
+297,How do I X without Y?,Procedural how-to,X=action; Y=tool,How do I make coffee without a coffee maker?
+298,How do I X the right way?,Procedural how-to,X=action,How do I cook rice the right way?
+299,What is the easiest way to X?,Procedural how-to,X=action,What is the easiest way to learn guitar?
+300,What is the safest way to X?,Procedural how-to,X=action,What is the safest way to store crypto?
+301,What's the correct way to X?,Procedural how-to,X=action,What's the correct way to wash a cast iron pan?
+302,Step by step guide to X,Procedural how-to,X=task,Step by step guide to changing a tire
+303,Walk me through how to X,Procedural how-to,X=action,Walk me through how to file my taxes
+304,Teach me how to X,Procedural how-to,X=action,Teach me how to knit
+305,Help me X,Procedural how-to,X=action,Help me write a cover letter
+306,How do I get started with X?,Procedural how-to,X=topic,How do I get started with investing?
+307,How do I set up X?,Procedural how-to,X=entity,How do I set up a new iPhone?
+308,How do I use X?,Procedural how-to,X=tool,How do I use Excel?
+309,How do I make X?,Procedural how-to,X=entity,How do I make a budget?
+310,How do I learn X?,Procedural how-to,X=skill,How do I learn Spanish?
+311,How do I improve X?,Procedural how-to,X=skill,How do I improve my memory?
+312,How do I stop X?,Procedural how-to,X=action,How do I stop procrastinating?
+313,How do I remove X?,Procedural how-to,X=entity,How do I remove a stain from carpet?
+314,How do I change X?,Procedural how-to,X=entity,How do I change my Gmail password?
+315,How do I connect X to Y?,Procedural how-to,X=entity; Y=entity,How do I connect AirPods to a Windows laptop?
+316,How do I apply for X?,Procedural how-to,X=entity,How do I apply for a passport?
+317,How do I cancel X?,Procedural how-to,X=entity,How do I cancel my Netflix subscription?
+318,How do I tell X about Y?,Procedural how-to,X=person; Y=topic,How do I tell my boss about a mistake?
+319,How do I ask X for Y?,Procedural how-to,X=person; Y=entity,How do I ask my landlord for repairs?
+320,How do I deal with X?,Procedural how-to,X=problem,How do I deal with anxiety?
+321,How do I prepare for X?,Procedural how-to,X=event,How do I prepare for a job interview?
+322,How do I know if X is Y?,Procedural how-to,X=entity; Y=attribute,How do I know if a banana is ripe?
+323,How do I know when X?,Procedural how-to,X=condition,How do I know when to replace my tires?
+324,How do I test X?,Procedural how-to,X=entity,How do I test a battery?
+325,How do I measure X?,Procedural how-to,X=attribute,How do I measure blood pressure?
+326,How do I choose X?,Procedural how-to,X=entity,How do I choose a laptop?
+327,X tutorial,Procedural how-to,X=topic,Photoshop tutorial
+328,Beginner's guide to X,Procedural how-to,X=topic,Beginner's guide to investing
+329,What are some ways to X?,Procedural how-to,X=action,What are some ways to save money?
+330,What is the best way to X?,Procedural how-to,X=action,What is the best way to learn to code?
+331,What do I need to X?,Requirements & prerequisites,X=action,What do I need to get a driver's license?
+332,What do I need to know before X?,Requirements & prerequisites,X=action,What do I need to know before buying a house?
+333,What are the prerequisites for X?,Requirements & prerequisites,X=task,What are the prerequisites for calculus?
+334,What documents do I need to X?,Requirements & prerequisites,X=action,What documents do I need to renew my passport?
+335,What skills do I need to X?,Requirements & prerequisites,X=action,What skills do I need to become a data analyst?
+336,What tools do I need to X?,Requirements & prerequisites,X=task,What tools do I need to change a tire?
+337,What should I bring to X?,Requirements & prerequisites,X=event,What should I bring to a job interview?
+338,What should I consider before X?,Requirements & prerequisites,X=action,What should I consider before adopting a dog?
+339,What should I look for in X?,Requirements & prerequisites,X=entity,What should I look for in a used car?
+340,What should I avoid when X?,Requirements & prerequisites,X=action,What should I avoid when buying a used phone?
+341,Do I need X to Y?,Requirements & prerequisites,X=entity; Y=action,Do I need a visa to visit Japan?
+342,Do I need permission to X?,Requirements & prerequisites,X=action,Do I need permission to use a copyrighted song?
+343,Am I eligible for X?,Requirements & prerequisites,X=entity,Am I eligible for unemployment?
+344,Who can X?,Requirements & prerequisites,X=action,Who can vote in the US?
+345,Can I X?,Requirements & prerequisites,X=action,Can I bring snacks into a movie theater?
+346,Can I X with Y?,Requirements & prerequisites,X=action; Y=entity,Can I travel with a vape?
+347,Can I X without Y?,Requirements & prerequisites,X=action; Y=entity,Can I use my phone without a SIM card?
+348,Can you X if Y?,Requirements & prerequisites,X=action; Y=condition,Can you get a refund if you lost the receipt?
+349,Am I allowed to X?,Requirements & prerequisites,X=action,Am I allowed to park here?
+350,Is it legal to X?,Requirements & prerequisites,X=action,Is it legal to record a phone call?
+351,Is X legal in Y?,Requirements & prerequisites,X=action; Y=place,Is weed legal in Texas?
+352,Is X mandatory?,Requirements & prerequisites,X=entity,Is health insurance mandatory?
+353,Is X required for Y?,Requirements & prerequisites,X=entity; Y=task,Is a cover letter required for this job?
+354,Do I have to X?,Requirements & prerequisites,X=action,Do I have to file taxes?
+355,How old do you have to be to X?,Requirements & prerequisites,X=action,How old do you have to be to rent a car?
+356,What are the rules for X?,Requirements & prerequisites,X=game,What are the rules for poker?
+357,What are the restrictions on X?,Requirements & prerequisites,X=topic,What are the restrictions on carry-on liquids?
+358,Why isn't X working?,Troubleshooting,X=entity,Why isn't my Wi-Fi working?
+359,Why does X keep Y?,Troubleshooting,X=entity; Y=symptom,Why does my laptop keep freezing?
+360,Why is my X Y?,Troubleshooting,X=entity; Y=symptom,Why is my phone battery draining so fast?
+361,Why is my X not Y?,Troubleshooting,X=entity; Y=symptom,Why is my printer not printing?
+362,Why is my X so Y?,Troubleshooting,X=entity; Y=symptom,Why is my computer so slow?
+363,Why can't I X?,Troubleshooting,X=action,Why can't I log into my account?
+364,Why am I getting X?,Troubleshooting,X=error,Why am I getting a 404 error?
+365,Why am I getting an error when I X?,Troubleshooting,X=action,Why am I getting an error when I try to upload a file?
+366,Why is X slow?,Troubleshooting,X=entity,Why is my internet slow?
+367,Why is X showing Y?,Troubleshooting,X=entity; Y=symptom,Why is my TV showing no signal?
+368,Why is X not loading?,Troubleshooting,X=entity,Why is Netflix not loading?
+369,Why did X stop working?,Troubleshooting,X=entity,Why did my phone stop working?
+370,X not working,Troubleshooting,X=entity,Bluetooth not working
+371,X not working on Y,Troubleshooting,X=entity; Y=platform,Bluetooth not working on Windows 11
+372,X keeps crashing,Troubleshooting,X=entity,Chrome keeps crashing
+373,X is broken,Troubleshooting,X=entity,My washing machine is broken
+374,Fix X,Troubleshooting,X=problem,Fix my resume
+375,How do I fix X?,Troubleshooting,X=problem,How do I fix a leaky faucet?
+376,How do I fix X on Y?,Troubleshooting,X=problem; Y=platform,How do I fix Bluetooth on Windows?
+377,How do I get X to work?,Troubleshooting,X=entity,How do I get my printer to work?
+378,How do I stop X from Y?,Troubleshooting,X=entity; Y=symptom,How do I stop my dog from barking?
+379,How do I prevent X?,Troubleshooting,X=problem,How do I prevent mold in the bathroom?
+380,How do I recover X?,Troubleshooting,X=entity,How do I recover a deleted file?
+381,What does this error mean: X?,Troubleshooting,X=error,What does this error mean: 500 Internal Server Error?
+382,What's wrong with X?,Troubleshooting,X=entity,What's wrong with my car?
+383,What am I doing wrong with X?,Troubleshooting,X=task,What am I doing wrong with my diet?
+384,What could be causing X?,Troubleshooting,X=symptom,What could be causing my headaches?
+385,Is there a way to fix X?,Troubleshooting,X=problem,Is there a way to fix a cracked phone screen?
+386,"My X is not working, what should I do?",Troubleshooting,X=entity,"My laptop is not working, what should I do?"
+387,X vs Y,Comparison,X=entity; Y=entity,iPhone vs Android
+388,Compare X and Y,Comparison,X=entity; Y=entity,Compare Python and Java
+389,"Compare X, Y and Z",Comparison,X=entity; Y=entity; Z=entity,"Compare iOS, Android and Windows"
+390,What's the difference between X and Y?,Comparison,X=concept; Y=concept,What's the difference between affect and effect?
+391,Difference between X and Y,Comparison,X=concept; Y=concept,Difference between HTTP and HTTPS
+392,How does X compare to Y?,Comparison,X=entity; Y=entity,How does a hybrid car compare to an electric car?
+393,"What's the difference between X, Y and Z?",Comparison,X=entity; Y=entity; Z=entity,"What's the difference between latte, cappuccino and macchiato?"
+394,Are X and Y the same?,Comparison,X=concept; Y=concept,Are baking soda and baking powder the same?
+395,Is X different from Y?,Comparison,X=concept; Y=concept,Is a virus different from bacteria?
+396,How are X and Y similar?,Comparison,X=entity; Y=entity,How are alligators and crocodiles similar?
+397,What do X and Y have in common?,Comparison,X=entity; Y=entity,What do cats and dogs have in common?
+398,Is X better than Y?,Comparison,X=entity; Y=entity,Is oat milk better than almond milk?
+399,Is X cheaper than Y?,Comparison,X=entity; Y=entity,Is Android cheaper than iPhone?
+400,Is X faster than Y?,Comparison,X=entity; Y=entity,Is fiber faster than cable internet?
+401,Is X more Y than Z?,Comparison,X=entity; Y=criterion; Z=entity,Is Tokyo more expensive than Paris?
+402,Is X as good as Y?,Comparison,X=entity; Y=entity,Is Kindle as good as a physical book?
+403,"Which is better, X or Y?",Comparison,X=entity; Y=entity,"Which is better, tea or coffee?"
+404,"Which is better for X, Y or Z?",Comparison,X=purpose; Y=option; Z=option,"Which is better for gaming, PC or console?"
+405,"Which came first, X or Y?",Comparison,X=entity; Y=entity,"Which came first, the chicken or the egg?"
+406,X vs Y for Z,Comparison,X=entity; Y=entity; Z=purpose,Mac vs PC for video editing
+407,X vs Y pros and cons,Comparison,X=entity; Y=entity,Renting vs buying pros and cons
+408,What does X have that Y doesn't?,Comparison,X=entity; Y=entity,What does an iPad have that an iPhone doesn't?
+409,How much better is X than Y?,Comparison,X=entity; Y=entity,How much better is the iPhone 16 than the iPhone 15?
+410,Is there a difference between X and Y?,Comparison,X=concept; Y=concept,Is there a difference between jam and jelly?
+411,What's better than X?,Comparison,X=entity,What's better than Netflix?
+412,Should I X or Y?,Choice between options,X=option; Y=option,Should I rent or buy a house?
+413,Should I buy X or Y?,Choice between options,X=product; Y=product,Should I buy an iPhone or a Samsung?
+414,Is it X or Y?,Choice between options,X=entity; Y=entity,Is it a tomato or a fruit?
+415,"Which should I choose, X or Y?",Choice between options,X=option; Y=option,"Which should I choose, a Roth IRA or a traditional IRA?"
+416,"Which one is right for me, X or Y?",Choice between options,X=option; Y=option,"Which one is right for me, a MacBook Air or a MacBook Pro?"
+417,Which X should I choose?,Choice between options,X=category,Which laptop should I choose?
+418,Which X is best for Y?,Choice between options,X=category; Y=purpose,Which credit card is best for travel?
+419,Which X is right for me?,Choice between options,X=category,Which phone plan is right for me?
+420,Which X would you recommend?,Choice between options,X=category,Which car would you recommend?
+421,Would you rather X or Y?,Choice between options,X=option; Y=option,Would you rather live without music or without movies?
+422,Help me choose between X and Y,Choice between options,X=option; Y=option,Help me choose between a MacBook and a Windows laptop
+423,I'm torn between X and Y,Choice between options,X=option; Y=option,I'm torn between moving to Austin and staying in Denver
+424,Pick one: X or Y,Choice between options,X=option; Y=option,Pick one: iOS or Android
+425,"Rank X, Y and Z",Choice between options,X=option; Y=option; Z=option,"Rank coffee, tea and soda"
+426,"X, Y or Z?",Choice between options,X=option; Y=option; Z=option,"Pizza, burgers or tacos?"
+427,Best X,Recommendation,X=product,Best laptops
+428,Best X for Y,Recommendation,X=product; Y=purpose,Best laptop for video editing
+429,Best X in Y,Recommendation,X=entity; Y=place,Best restaurants in Chicago
+430,Best X under Y,Recommendation,X=product; Y=quantity,Best laptop under $500
+431,Best X for beginners,Recommendation,X=topic,Best chess openings for beginners
+432,What is the best X?,Recommendation,X=entity,What is the best phone?
+433,What is the best X for Y?,Recommendation,X=entity; Y=purpose,What is the best credit card for travel?
+434,What are the best ways to X?,Recommendation,X=action,What are the best ways to learn Spanish?
+435,Recommend X,Recommendation,X=entity,Recommend a good book
+436,Recommend a X for Y,Recommendation,X=entity; Y=purpose,Recommend a laptop for students
+437,Any recommendations for X?,Recommendation,X=entity,Any recommendations for dinner tonight?
+438,What X do you recommend?,Recommendation,X=category,What VPN do you recommend?
+439,What X should I buy?,Recommendation,X=product,What laptop should I buy?
+440,What X should I use for Y?,Recommendation,X=product; Y=purpose,What app should I use for budgeting?
+441,What X should I watch?,Recommendation,X=category,What movie should I watch?
+442,What X should I read?,Recommendation,X=category,What book should I read?
+443,What are some good X?,Recommendation,X=entity,What are some good podcasts?
+444,What are some good X for Y?,Recommendation,X=entity; Y=purpose,What are some good apps for learning Spanish?
+445,What are some good alternatives to X?,Recommendation,X=entity,What are some good alternatives to Photoshop?
+446,What is a good X for Y?,Recommendation,X=entity; Y=person,What is a good gift for a coworker?
+447,What is a good substitute for X?,Recommendation,X=ingredient,What is a good substitute for eggs?
+448,What can I use instead of X?,Recommendation,X=entity,What can I use instead of butter?
+449,Top 10 X,Recommendation,X=entity,Top 10 movies of all time
+450,Top X for Y,Recommendation,X=entity; Y=purpose,Top laptops for programming
+451,Alternatives to X,Recommendation,X=entity,Alternatives to Slack
+452,Cheapest X,Recommendation,X=product,Cheapest flights to Hawaii
+453,What's a good X to start with?,Recommendation,X=topic,What's a good programming language to start with?
+454,Where should I go for X?,Recommendation,X=purpose,Where should I go for vacation?
+455,What should I wear to X?,Recommendation,X=event,What should I wear to a wedding?
+456,What should I watch tonight?,Recommendation,,What should I watch tonight?
+457,What should I read next?,Recommendation,,What should I read next?
+458,What gift should I get for X?,Recommendation,X=person,What gift should I get for my mom?
+459,Should I X?,"Opinion, advice & decision",X=action,Should I buy a house now?
+460,Is X a good idea?,"Opinion, advice & decision",X=action,Is quitting my job a good idea?
+461,Is X worth it?,"Opinion, advice & decision",X=entity,Is a gym membership worth it?
+462,Is X worth it for Y?,"Opinion, advice & decision",X=entity; Y=person,Is college worth it for artists?
+463,Is it worth X?,"Opinion, advice & decision",X=action,Is it worth learning Latin?
+464,Is X good for Y?,"Opinion, advice & decision",X=entity; Y=purpose,Is coffee good for weight loss?
+465,Is X bad for Y?,"Opinion, advice & decision",X=entity; Y=entity,Is sugar bad for your teeth?
+466,Is X healthy?,"Opinion, advice & decision",X=entity,Is dark chocolate healthy?
+467,Is X safe?,"Opinion, advice & decision",X=entity,Is aspartame safe?
+468,Is X safe for Y?,"Opinion, advice & decision",X=entity; Y=person,Is honey safe for babies?
+469,Is it normal to X?,"Opinion, advice & decision",X=action,Is it normal to talk to yourself?
+470,Is it okay to X?,"Opinion, advice & decision",X=action,Is it okay to reheat rice?
+471,Is it bad to X?,"Opinion, advice & decision",X=action,Is it bad to crack your knuckles?
+472,Is it weird to X?,"Opinion, advice & decision",X=action,Is it weird to eat dinner at 5 pm?
+473,Is it rude to X?,"Opinion, advice & decision",X=action,Is it rude to wear sunglasses indoors?
+474,What do you think about X?,"Opinion, advice & decision",X=topic,What do you think about remote work?
+475,What do you think about X vs Y?,"Opinion, advice & decision",X=option; Y=option,What do you think about iOS vs Android?
+476,Do you think X?,"Opinion, advice & decision",X=claim,Do you think pineapple belongs on pizza?
+477,Do you think I should X?,"Opinion, advice & decision",X=action,Do you think I should change careers?
+478,What would you do in my situation?,"Opinion, advice & decision",,What would you do in my situation?
+479,What would you do if X?,"Opinion, advice & decision",X=condition,What would you do if you lost your job?
+480,What should I do about X?,"Opinion, advice & decision",X=problem,What should I do about a noisy neighbor?
+481,What should I do if X?,"Opinion, advice & decision",X=condition,What should I do if my flight is cancelled?
+482,What can I do about X?,"Opinion, advice & decision",X=problem,What can I do about back pain?
+483,How should I handle X?,"Opinion, advice & decision",X=problem,How should I handle a difficult coworker?
+484,How should I respond to X?,"Opinion, advice & decision",X=situation,How should I respond to a rude email?
+485,Advice on X,"Opinion, advice & decision",X=topic,Advice on buying a first car
+486,Is X right or wrong?,"Opinion, advice & decision",X=action,Is lying to protect someone right or wrong?
+487,Is it ethical to X?,"Opinion, advice & decision",X=action,Is it ethical to eat meat?
+488,Is X overrated?,"Opinion, advice & decision",X=entity,Is The Office overrated?
+489,What are the downsides of X?,"Opinion, advice & decision",X=entity,What are the downsides of working from home?
+490,Am I overthinking X?,"Opinion, advice & decision",X=topic,Am I overthinking this text message?
+491,Am I wrong for X?,"Opinion, advice & decision",X=action,Am I wrong for not inviting my cousin to my wedding?
+492,Am I the asshole for X?,"Opinion, advice & decision",X=action,Am I the asshole for not sharing my food?
+493,Is it too late to X?,"Opinion, advice & decision",X=action,Is it too late to learn piano at 40?
+494,Do I need to worry about X?,"Opinion, advice & decision",X=problem,Do I need to worry about Wi-Fi radiation?
+495,I'm feeling X,"Opinion, advice & decision",X=emotion,I'm feeling anxious
+496,"I've been feeling X, what should I do?","Opinion, advice & decision",X=emotion,"I've been feeling burnt out, what should I do?"
+497,Is X true?,Verification & fact-checking,X=claim,"Is ""the Great Wall of China is visible from space"" true?"
+498,Is it true that X?,Verification & fact-checking,X=claim,Is it true that we only use 10% of our brain?
+499,Is X real?,Verification & fact-checking,X=entity,Is Bigfoot real?
+500,Is X a scam?,Verification & fact-checking,X=entity,Is this website a scam?
+501,Is X still true?,Verification & fact-checking,X=claim,Is it still true that Pluto is a dwarf planet?
+502,Is X still relevant?,Verification & fact-checking,X=entity,Is MySpace still relevant?
+503,Is X still open?,Verification & fact-checking,X=place,Is Blockbuster still open?
+504,Is X accurate?,Verification & fact-checking,X=entity,Is this news article accurate?
+505,Is X correct?,Verification & fact-checking,X=entity,Is this math answer correct?
+506,Is this correct?,Verification & fact-checking,,Is this correct?
+507,Check this X,Verification & fact-checking,X=text,Check this essay
+508,Can you check if X?,Verification & fact-checking,X=claim,Can you check if this email is legit?
+509,Can you check my X?,Verification & fact-checking,X=text,Can you check my homework?
+510,Fact check X,Verification & fact-checking,X=claim,Fact check this claim about vaccines
+511,Is X fact or fiction?,Verification & fact-checking,X=claim,Is the Bermuda Triangle mystery fact or fiction?
+512,Has X been proven?,Verification & fact-checking,X=claim,Has string theory been proven?
+513,Is there evidence that X?,Verification & fact-checking,X=claim,Is there evidence that coffee is good for you?
+514,Does X really Y?,Verification & fact-checking,X=entity; Y=action,Do goldfish really have a 3-second memory?
+515,Does X actually work?,Verification & fact-checking,X=product,Does this diet pill actually work?
+516,True or false: X,Verification & fact-checking,X=claim,True or false: bats are blind
+517,Is X backed by science?,Verification & fact-checking,X=claim,Is homeopathy backed by science?
+518,What does the research say about X?,Verification & fact-checking,X=topic,What does the research say about intermittent fasting?
+519,What do experts say about X?,Verification & fact-checking,X=topic,What do experts say about screen time for kids?
+520,Did X really happen?,Verification & fact-checking,X=event,Did the moon landing really happen?
+521,Did X really say Y?,Verification & fact-checking,X=person; Y=claim,Did Einstein really say that?
+522,Is X coming back?,Verification & fact-checking,X=entity,Is vinyl coming back?
+523,List X,Listing & enumeration,X=entity,List prime numbers
+524,List all X,Listing & enumeration,X=entity,List all US presidents
+525,List X in Y,Listing & enumeration,X=entity; Y=place,List national parks in California
+526,List Y that X,Listing & enumeration,Y=entity; X=condition,List vegetables that are high in protein
+527,Give me a list of X,Listing & enumeration,X=entity,Give me a list of healthy snacks
+528,What are some X?,Listing & enumeration,X=entity,What are some good hobbies?
+529,What are some X that Y?,Listing & enumeration,X=entity; Y=condition,What are some jobs that pay well?
+530,What are all the X?,Listing & enumeration,X=entity,What are all the planets?
+531,What are some common X?,Listing & enumeration,X=entity,What are some common interview questions?
+532,What are some types of X?,Listing & enumeration,X=category,What are some types of clouds?
+533,What are the different types of X?,Listing & enumeration,X=category,What are the different types of diabetes?
+534,What are the main X?,Listing & enumeration,X=entity,What are the main causes of inflation?
+535,What are the biggest X?,Listing & enumeration,X=entity,What are the biggest companies in the world?
+536,What are the most popular X?,Listing & enumeration,X=entity,What are the most popular programming languages?
+537,What are the most important X?,Listing & enumeration,X=entity,What are the most important vitamins?
+538,Things to X,Listing & enumeration,X=action,Things to do in Seattle this weekend
+539,Things to know about X,Listing & enumeration,X=topic,Things to know about buying a house
+540,Things to avoid when X,Listing & enumeration,X=action,Things to avoid when traveling to Japan
+541,What X are there?,Listing & enumeration,X=category,What dog breeds are there?
+542,How many types of X are there?,Listing & enumeration,X=category,How many types of pasta are there?
+543,What are the stages of X?,Listing & enumeration,X=process,What are the stages of grief?
+544,What are the steps of X?,Listing & enumeration,X=process,What are the steps of the scientific method?
+545,What are the signs of a good X?,Listing & enumeration,X=entity,What are the signs of a good manager?
+546,What are the benefits of X for Y?,Listing & enumeration,X=entity; Y=person,What are the benefits of yoga for seniors?
+547,What are the uses of X?,Listing & enumeration,X=entity,What are the uses of baking soda?
+548,What are the ingredients in X?,Listing & enumeration,X=product,What are the ingredients in Coca-Cola?
+549,Examples of X in Y,Examples & similar items,X=concept; Y=context,Examples of irony in literature
+550,Give me an example of X,Examples & similar items,X=concept,Give me an example of a metaphor
+551,Give me an example of X in Y,Examples & similar items,X=concept; Y=context,Give me an example of alliteration in poetry
+552,What is an example of X?,Examples & similar items,X=concept,What is an example of an oxymoron?
+553,What are some examples of X?,Examples & similar items,X=concept,What are some examples of renewable energy?
+554,What are some examples of X in Y?,Examples & similar items,X=concept; Y=context,What are some examples of symbolism in The Great Gatsby?
+555,What is an example of X in real life?,Examples & similar items,X=concept,What is an example of inflation in real life?
+556,Something like X,Examples & similar items,X=entity,Something like Spotify
+557,What is similar to X?,Examples & similar items,X=entity,What is similar to turmeric?
+558,What are some X like Y?,Examples & similar items,X=category; Y=entity,What are some movies like Inception?
+559,Are there any X like Y?,Examples & similar items,X=category; Y=entity,Are there any shows like Breaking Bad?
+560,Use X in a sentence,Examples & similar items,X=word,"Use ""ubiquitous"" in a sentence"
+561,Explain X with an example,Examples & similar items,X=concept,Explain photosynthesis with an example
+562,Where can I X?,Finding resources,X=action,Where can I recycle batteries?
+563,Where can I learn X?,Finding resources,X=skill,Where can I learn Python for free?
+564,Where can I download X?,Finding resources,X=entity,Where can I download VLC?
+565,Where can I find a X near me?,Finding resources,X=entity,Where can I find a pharmacy near me?
+566,Where can I get help with X?,Finding resources,X=problem,Where can I get help with my taxes?
+567,X download,Finding resources,X=entity,Photoshop download
+568,X near me open now,Finding resources,X=entity,Pharmacy near me open now
+569,X for sale,Finding resources,X=product,Used bikes for sale
+570,Is X free?,Finding resources,X=entity,Is Spotify free?
+571,Is X available on Y?,Finding resources,X=creative_work; Y=platform,Is Friends available on Netflix?
+572,What app is best for X?,Finding resources,X=task,What app is best for learning languages?
+573,What website can I use to X?,Finding resources,X=action,What website can I use to convert PDF to Word?
+574,What tools can I use for X?,Finding resources,X=task,What tools can I use for project management?
+575,What are the best resources to learn X?,Finding resources,X=skill,What are the best resources to learn Python?
+576,Find me X,Finding resources,X=entity,Find me a cheap flight to Miami
+577,Find me a X that Y,Finding resources,X=entity; Y=condition,Find me a laptop that is good for gaming
+578,Look up X,Finding resources,X=entity,Look up the weather in Paris
+579,Show me X,Finding resources,X=entity,Show me golden retrievers
+580,Show me pictures of X,Finding resources,X=entity,Show me pictures of the northern lights
+581,X pictures,Finding resources,X=entity,Sunset pictures
+582,X login,Finding resources,X=entity,Gmail login
+583,X website,Finding resources,X=entity,IRS website
+584,X official site,Finding resources,X=entity,Tesla official site
+585,What's on at X?,Finding resources,X=place,What's on at the local cinema?
+586,X showtimes,Finding resources,X=place,AMC showtimes
+587,Summarize X,Summarization & key points,X=text,Summarize this article
+588,Summarize X in Y words,Summarization & key points,X=text; Y=quantity,Summarize this article in 100 words
+589,Summarize X for a Y audience,Summarization & key points,X=text; Y=audience,Summarize this report for a non-technical audience
+590,X plot summary,Summarization & key points,X=creative_work,Inception plot summary
+591,TL;DR of X,Summarization & key points,X=text,TL;DR of this thread
+592,Give me the gist of X,Summarization & key points,X=text,Give me the gist of this email
+593,What are the key points of X?,Summarization & key points,X=text,What are the key points of this contract?
+594,What are the main takeaways from X?,Summarization & key points,X=text,What are the main takeaways from this meeting?
+595,What is the main argument of X?,Summarization & key points,X=text,What is the main argument of this essay?
+596,What is the main message of X?,Summarization & key points,X=text,What is the main message of this book?
+597,What is the point of X?,Summarization & key points,X=text,What is the point of this paragraph?
+598,Sum up X in one sentence,Summarization & key points,X=text,Sum up this article in one sentence
+599,Explain X in Y words,Summarization & key points,X=topic; Y=quantity,Explain blockchain in 50 words
+600,Shorten this X,Summarization & key points,X=text,Shorten this email
+601,Make this X more concise,Summarization & key points,X=text,Make this paragraph more concise
+602,Recap X,Summarization & key points,X=event,Recap the last episode of Succession
+603,What are the key findings of X?,Summarization & key points,X=text,What are the key findings of this study?
+604,What are the conclusions of X?,Summarization & key points,X=text,What are the conclusions of this paper?
+605,What are the most important things to know about X?,Summarization & key points,X=topic,What are the most important things to know about buying a house?
+606,What do I need to know about X?,Summarization & key points,X=topic,What do I need to know about filing taxes?
+607,Proofread X,Rewriting & editing,X=text,Proofread this cover letter
+608,Check this X for errors,Rewriting & editing,X=text,Check this email for errors
+609,Rewrite X,Rewriting & editing,X=text,Rewrite this paragraph
+610,Rewrite X to sound Y,Rewriting & editing,X=text; Y=tone,Rewrite this email to sound friendlier
+611,Rewrite X for a Y audience,Rewriting & editing,X=text; Y=audience,Rewrite this article for a teenage audience
+612,Rewrite X in the style of Y,Rewriting & editing,X=text; Y=style,Rewrite this paragraph in the style of Shakespeare
+613,Rewrite X to be more Y,Rewriting & editing,X=text; Y=attribute,Rewrite this bio to be more professional
+614,Rephrase X,Rewriting & editing,X=text,Rephrase this sentence
+615,What's another way to say X?,Rewriting & editing,X=text,"What's another way to say ""thank you for your time""?"
+616,Make X sound more Y,Rewriting & editing,X=text; Y=tone,Make this email sound more confident
+617,Make X sound less Y,Rewriting & editing,X=text; Y=tone,Make this message sound less harsh
+618,Make this X better,Rewriting & editing,X=text,Make this essay better
+619,Improve X,Rewriting & editing,X=text,Improve this paragraph
+620,Edit X,Rewriting & editing,X=text,Edit my resume
+621,Correct this X,Rewriting & editing,X=text,Correct this sentence
+622,Fix the grammar in X,Rewriting & editing,X=text,Fix the grammar in this paragraph
+623,Paraphrase X,Rewriting & editing,X=text,Paraphrase this quote
+624,Simplify X,Rewriting & editing,X=text,Simplify this legal text
+625,Expand on X,Rewriting & editing,X=topic,Expand on your last point
+626,Add more detail to X,Rewriting & editing,X=text,Add more detail to this description
+627,Change the tone of X to Y,Rewriting & editing,X=text; Y=tone,Change the tone of this email to formal
+628,Turn X into Y,Rewriting & editing,X=text; Y=format,Turn these notes into bullet points
+629,Format X as Y,Rewriting & editing,X=text; Y=format,Format this list as a table
+630,Humanize this X,Rewriting & editing,X=text,Humanize this AI-written blog post
+631,Replace X with Y in Z,Rewriting & editing,X=word; Y=word; Z=text,"Replace ""customer"" with ""client"" in this document"
+632,Write a X about Y,Creative writing & generation,X=content_type; Y=topic,Write a poem about the ocean
+633,Write a X about Y in the style of Z,Creative writing & generation,X=content_type; Y=topic; Z=style,Write a song about summer in the style of The Beatles
+634,Write a X for Y,Creative writing & generation,X=content_type; Y=audience,Write a story for my daughter
+635,Write a story about X,Creative writing & generation,X=topic,Write a story about a dragon
+636,Write a poem about X,Creative writing & generation,X=topic,Write a poem about autumn
+637,Write a letter to X,Creative writing & generation,X=person,Write a letter to my future self
+638,Write an email to X about Y,Creative writing & generation,X=person; Y=topic,Write an email to my landlord about a leak
+639,Write a speech for X,Creative writing & generation,X=event,Write a speech for my best friend's wedding
+640,Write a headline for X,Creative writing & generation,X=topic,Write a headline for a blog about coffee
+641,Write a product description for X,Creative writing & generation,X=product,Write a product description for a water bottle
+642,Write a review of X,Creative writing & generation,X=entity,Write a review of this restaurant
+643,Write an essay about X in Y words,Creative writing & generation,X=topic; Y=quantity,Write an essay about climate change in 500 words
+644,Write a script for X,Creative writing & generation,X=topic,Write a script for a YouTube video
+645,Write a scene where X,Creative writing & generation,X=event,Write a scene where two friends reunite
+646,Write a cover letter for X,Creative writing & generation,X=role,Write a cover letter for a marketing job
+647,Write a resume for X,Creative writing & generation,X=role,Write a resume for a software engineer
+648,Write an apology to X,Creative writing & generation,X=person,Write an apology to my sister
+649,Create X,Creative writing & generation,X=entity,Create a logo for my bakery
+650,Generate X,Creative writing & generation,X=entity,Generate a random password
+651,Generate an image of X,Creative writing & generation,X=entity,Generate an image of a cat astronaut
+652,Design X,Creative writing & generation,X=entity,Design a birthday card
+653,Design a X for Y,Creative writing & generation,X=entity; Y=purpose,Design a flyer for a charity event
+654,Come up with a name for X,Creative writing & generation,X=entity,Come up with a name for my dog
+655,Slogan ideas for X,Creative writing & generation,X=entity,Slogan ideas for a coffee shop
+656,Give me a prompt for X to generate Y,Creative writing & generation,X=tool; Y=entity,Give me a prompt for Midjourney to generate a fantasy castle
+657,Act as X,Creative writing & generation,X=role,Act as a career coach
+658,Roleplay as X,Creative writing & generation,X=person,Roleplay as Sherlock Holmes
+659,Continue this X,Creative writing & generation,X=text,Continue this story
+660,Continue the story: X,Creative writing & generation,X=text,"Continue the story: Once upon a time, a dragon..."
+661,Tell me a joke about X,Creative writing & generation,X=topic,Tell me a joke about programmers
+662,Tell me a story about X,Creative writing & generation,X=topic,Tell me a story about a brave mouse
+663,Give me a riddle about X,Creative writing & generation,X=topic,Give me a riddle about the ocean
+664,Quotes about X,Creative writing & generation,X=topic,Quotes about success
+665,Pickup lines for X,Creative writing & generation,X=situation,Pickup lines for a coffee shop
+666,Roast X,Creative writing & generation,X=person,Roast my friend Dave
+667,Brainstorm X,Brainstorming & ideation,X=topic,Brainstorm blog post topics
+668,Help me brainstorm X,Brainstorming & ideation,X=topic,Help me brainstorm names for my startup
+669,Give me ideas for X,Brainstorming & ideation,X=topic,Give me ideas for a birthday party
+670,Ideas for X,Brainstorming & ideation,X=topic,Gift ideas for a coffee lover
+671,What are some ideas for X?,Brainstorming & ideation,X=topic,What are some ideas for a science fair project?
+672,Come up with ideas for X,Brainstorming & ideation,X=topic,Come up with ideas for a YouTube channel
+673,Can you think of a X that Y?,Brainstorming & ideation,X=entity; Y=condition,Can you think of a fruit that starts with Q?
+674,What else can I X?,Brainstorming & ideation,X=action,What else can I cook with chicken?
+675,What other approaches could work for X?,Brainstorming & ideation,X=problem,What other approaches could work for reducing traffic?
+676,What other ways are there to X?,Brainstorming & ideation,X=action,What other ways are there to save money?
+677,What are some other options for X?,Brainstorming & ideation,X=topic,What are some other options for dinner?
+678,What are some alternatives to X for Y?,Brainstorming & ideation,X=entity; Y=purpose,What are some alternatives to coffee for energy?
+679,What are some creative ways to X?,Brainstorming & ideation,X=action,What are some creative ways to propose?
+680,What could I do with X?,Brainstorming & ideation,X=entity,What could I do with leftover rice?
+681,What can I make with X?,Brainstorming & ideation,X=material,What can I make with cardboard?
+682,What would be a good X for Y?,Brainstorming & ideation,X=entity; Y=purpose,What would be a good theme for a Halloween party?
+683,How can I make X more Y?,Brainstorming & ideation,X=entity; Y=attribute,How can I make my presentation more engaging?
+684,How else could X be done?,Brainstorming & ideation,X=task,How else could organizing a party be done?
+685,How might we X?,Brainstorming & ideation,X=goal,How might we reduce food waste?
+686,What if we X?,Brainstorming & ideation,X=action,What if we switched to a four-day work week?
+687,What are some possibilities for X?,Brainstorming & ideation,X=topic,What are some possibilities for a weekend trip?
+688,Give me inspiration for X,Brainstorming & ideation,X=topic,Give me inspiration for a living room makeover
+689,X inspiration for Y,Brainstorming & ideation,X=topic; Y=purpose,Outfit inspiration for a summer wedding
+690,Date ideas for X,Brainstorming & ideation,X=occasion,Date ideas for Valentine's Day
+691,Translate X to Y,Translation & language,X=text; Y=language,"Translate ""good morning"" to Spanish"
+692,Translate X from Y to Z,Translation & language,X=text; Y=language; Z=language,Translate this sentence from French to German
+693,How do you say X in Y?,Translation & language,X=text; Y=language,"How do you say ""thank you"" in Japanese?"
+694,How do you pronounce X?,Translation & language,X=word,How do you pronounce quinoa?
+695,How do you spell X?,Translation & language,X=word,How do you spell restaurant?
+696,Is it X or Y spelling?,Translation & language,X=word; Y=word,"Is it ""gray"" or ""grey"" spelling?"
+697,What is the plural of X?,Translation & language,X=word,What is the plural of cactus?
+698,What is the past tense of X?,Translation & language,X=word,What is the past tense of swim?
+699,What is the opposite of X?,Translation & language,X=word,What is the opposite of generous?
+700,What is a synonym for X?,Translation & language,X=word,What is a synonym for happy?
+701,Another word for X,Translation & language,X=word,Another word for big
+702,What do you call a person who X?,Translation & language,X=action,What do you call a person who studies stars?
+703,Is X grammatically correct?,Translation & language,X=text,"Is ""me and him went"" grammatically correct?"
+704,Is it correct to say X?,Translation & language,X=text,"Is it correct to say ""could of""?"
+705,When do I use X vs Y?,Translation & language,X=word; Y=word,"When do I use ""who"" vs ""whom""?"
+706,What is the difference between X and Y in grammar?,Translation & language,X=word; Y=word,"What is the difference between ""fewer"" and ""less"" in grammar?"
+707,What is the origin of the word X?,Translation & language,X=word,"What is the origin of the word ""OK""?"
+708,What does X mean in slang?,Translation & language,X=word,"What does ""rizz"" mean in slang?"
+709,What language is X?,Translation & language,X=text,"What language is ""bonjour""?"
+710,Is X formal or informal?,Translation & language,X=word,"Is ""gonna"" formal or informal?"
+711,What is the literal translation of X?,Translation & language,X=text,"What is the literal translation of ""déjà vu""?"
+712,Write code for X,Coding & technical tasks,X=task,Write code for a to-do list app
+713,Write a X in Y,Coding & technical tasks,X=program_type; Y=language,Write a function in Python
+714,Write a program that X,Coding & technical tasks,X=task,Write a program that sorts a list
+715,Write a SQL query to X,Coding & technical tasks,X=task,Write a SQL query to find duplicate rows
+716,Write a regex for X,Coding & technical tasks,X=pattern,Write a regex for email validation
+717,Write a formula for X,Coding & technical tasks,X=task,Write a formula for compound interest
+718,Write an Excel formula to X,Coding & technical tasks,X=task,"Write an Excel formula to sum if a cell contains ""yes"""
+719,Implement X in Y,Coding & technical tasks,X=feature; Y=language,Implement a binary search in Java
+720,How do I code X in Y?,Coding & technical tasks,X=feature; Y=language,How do I code a login page in React?
+721,How do I use X in Y?,Coding & technical tasks,X=tool; Y=language,How do I use pandas in Python?
+722,Explain this code: X,Coding & technical tasks,X=code,Explain this code: [a for a in range(10)]
+723,What does this code do: X,Coding & technical tasks,X=code,"What does this code do: print(""hi"")"
+724,What does this X do?,Coding & technical tasks,X=code,What does this regex do?
+725,What does this error mean in X: Y?,Coding & technical tasks,X=language; Y=error,What does this error mean in Python: IndexError?
+726,Debug X,Coding & technical tasks,X=code,Debug this function
+727,Debug this code: X,Coding & technical tasks,X=code,Debug this code: for i in range(10) print(i)
+728,Fix this code: X,Coding & technical tasks,X=code,Fix this code: if x = 5:
+729,Why is my code throwing X?,Coding & technical tasks,X=error,Why is my code throwing a NullPointerException?
+730,Refactor X,Coding & technical tasks,X=code,Refactor this function
+731,Review this code: X,Coding & technical tasks,X=code,"Review this code: def add(a, b): return a + b"
+732,Convert this X code to Y,Coding & technical tasks,X=language; Y=language,Convert this Python code to JavaScript
+733,Write unit tests for X,Coding & technical tasks,X=code,Write unit tests for this function
+734,Create a X schema for Y,Coding & technical tasks,X=format; Y=entity,Create a JSON schema for a user profile
+735,Design a database for X,Coding & technical tasks,X=entity,Design a database for an online store
+736,X command,Coding & technical tasks,X=tool,Git command
+737,X syntax,Coding & technical tasks,X=language,Python syntax
+738,Git command to X,Coding & technical tasks,X=action,Git command to undo last commit
+739,How do I deploy X?,Coding & technical tasks,X=entity,How do I deploy a Node.js app?
+740,What is the time complexity of X?,Coding & technical tasks,X=algorithm,What is the time complexity of quicksort?
+741,Which library should I use for X?,Coding & technical tasks,X=task,Which library should I use for web scraping?
+742,Analyze X,"Analysis, evaluation & feedback",X=text,Analyze this poem
+743,Critique X,"Analysis, evaluation & feedback",X=text,Critique this essay
+744,Give me feedback on X,"Analysis, evaluation & feedback",X=entity,Give me feedback on my resume
+745,Review X,"Analysis, evaluation & feedback",X=entity,Review this business plan
+746,Evaluate X,"Analysis, evaluation & feedback",X=entity,Evaluate this marketing strategy
+747,Rate X,"Analysis, evaluation & feedback",X=entity,Rate my drawing
+748,How good is X?,"Analysis, evaluation & feedback",X=entity,How good is this laptop?
+749,What do you think of my X?,"Analysis, evaluation & feedback",X=entity,What do you think of my logo?
+750,Is my X good?,"Analysis, evaluation & feedback",X=entity,Is my business idea good?
+751,What are the strengths and weaknesses of X?,"Analysis, evaluation & feedback",X=entity,What are the strengths and weaknesses of this plan?
+752,What can I improve in X?,"Analysis, evaluation & feedback",X=entity,What can I improve in my resume?
+753,How can I make my X better?,"Analysis, evaluation & feedback",X=entity,How can I make my essay better?
+754,What would you change about X?,"Analysis, evaluation & feedback",X=entity,What would you change about this design?
+755,Interpret X,"Analysis, evaluation & feedback",X=text,Interpret this dream
+756,What does X mean in this context?,"Analysis, evaluation & feedback",X=word,"What does ""run"" mean in this context?"
+757,What is the theme of X?,"Analysis, evaluation & feedback",X=creative_work,What is the theme of The Great Gatsby?
+758,What is the meaning behind X?,"Analysis, evaluation & feedback",X=text,What is the meaning behind this song?
+759,What is the deeper meaning of X?,"Analysis, evaluation & feedback",X=text,What is the deeper meaning of this poem?
+760,What are the implications of X?,"Analysis, evaluation & feedback",X=event,What are the implications of the new tax law?
+761,What are the pros and cons of X for Y?,"Analysis, evaluation & feedback",X=option; Y=purpose,What are the pros and cons of solar panels for a small home?
+762,What are the arguments for X?,"Analysis, evaluation & feedback",X=topic,What are the arguments for nuclear power?
+763,What are the arguments against X?,"Analysis, evaluation & feedback",X=topic,What are the arguments against remote work?
+764,Debate X,"Analysis, evaluation & feedback",X=topic,Debate gun control
+765,"Who would win, X or Y?","Analysis, evaluation & feedback",X=entity; Y=entity,"Who would win, a lion or a tiger?"
+766,Be honest about X,"Analysis, evaluation & feedback",X=entity,Be honest about my business plan
+767,Plan X,Planning & organization,X=event,Plan a birthday party
+768,Plan a X for Y,Planning & organization,X=event; Y=person,Plan a trip for two to Italy
+769,Make a plan for X,Planning & organization,X=goal,Make a plan for losing weight
+770,Create a schedule for X,Planning & organization,X=task,Create a schedule for studying for finals
+771,Create a meal plan for X,Planning & organization,X=person,Create a meal plan for a vegetarian
+772,Create a budget for X,Planning & organization,X=purpose,Create a budget for a family of four
+773,Create an itinerary for X,Planning & organization,X=place,Create an itinerary for Japan
+774,X itinerary for Y,Planning & organization,X=quantity; Y=place,5-day itinerary for Paris
+775,Plan a trip to X,Planning & organization,X=place,Plan a trip to Iceland
+776,What should I do in X for Y days?,Planning & organization,X=place; Y=quantity,What should I do in Rome for 3 days?
+777,Organize X,Planning & organization,X=entity,Organize my closet
+778,Prioritize X,Planning & organization,X=entity,Prioritize my tasks
+779,"What should I do first, X or Y?",Planning & organization,X=task; Y=task,"What should I do first, laundry or dishes?"
+780,Give me a to-do list for X,Planning & organization,X=task,Give me a to-do list for moving house
+781,Outline X,Planning & organization,X=text,Outline an essay about climate change
+782,Create a roadmap for X,Planning & organization,X=goal,Create a roadmap for learning data science
+783,What is a good schedule for X?,Planning & organization,X=task,What is a good schedule for a newborn?
+784,Break down X into steps,Planning & organization,X=task,Break down building a website into steps
+785,Help me set goals for X,Planning & organization,X=goal,Help me set goals for the new year
+786,Extract X from Y,Extraction & structuring,X=entity; Y=text,Extract email addresses from this document
+787,Find all X in Y,Extraction & structuring,X=entity; Y=text,Find all dates in this contract
+788,Identify X in Y,Extraction & structuring,X=entity; Y=text,Identify the verbs in this sentence
+789,List all the X in Y,Extraction & structuring,X=entity; Y=text,List all the names in this article
+790,Sort X,Extraction & structuring,X=entity,Sort this list of names
+791,Sort X by Y,Extraction & structuring,X=entity; Y=criterion,Sort these products by price
+792,Group X by Y,Extraction & structuring,X=entity; Y=criterion,Group these expenses by category
+793,Categorize X,Extraction & structuring,X=entity,Categorize these expenses
+794,Classify X as Y or Z,Extraction & structuring,X=entity; Y=category; Z=category,Classify these emails as spam or not spam
+795,Filter X by Y,Extraction & structuring,X=entity; Y=criterion,Filter this list by date
+796,Make a table of X,Extraction & structuring,X=entity,Make a table of the planets and their sizes
+797,Create a table comparing X and Y,Extraction & structuring,X=entity; Y=entity,Create a table comparing iPhone and Android specs
+798,Convert X to CSV,Extraction & structuring,X=text,Convert this table to CSV
+799,Convert X to Y format,Extraction & structuring,X=text; Y=format,Convert this document to PDF format
+800,Structure this X,Extraction & structuring,X=text,Structure this list of notes
+801,Clean up this data: X,Extraction & structuring,X=data,Clean up this data: names with extra spaces
+802,Complete the table: X,Extraction & structuring,X=data,Complete the table: months and sales
+803,Count the X in Y,Extraction & structuring,X=entity; Y=text,Count the words in this paragraph
+804,How many times does X appear in Y?,Extraction & structuring,X=word; Y=text,"How many times does ""the"" appear in this text?"
+805,Hi,"Conversation, clarification & meta",,Hi
+806,How are you?,"Conversation, clarification & meta",,How are you?
+807,Thanks,"Conversation, clarification & meta",,Thanks
+808,Can you help me with X?,"Conversation, clarification & meta",X=task,Can you help me with my homework?
+809,I need help with X,"Conversation, clarification & meta",X=task,I need help with my resume
+810,What can you do?,"Conversation, clarification & meta",,What can you do?
+811,Who are you?,"Conversation, clarification & meta",,Who are you?
+812,Are you X?,"Conversation, clarification & meta",X=entity,Are you ChatGPT?
+813,Are you sentient?,"Conversation, clarification & meta",,Are you sentient?
+814,What do you know about X?,"Conversation, clarification & meta",X=topic,What do you know about black holes?
+815,Do you remember what I said about X?,"Conversation, clarification & meta",X=topic,Do you remember what I said about my trip?
+816,What did I say about X?,"Conversation, clarification & meta",X=topic,What did I say about my budget?
+817,Can you repeat that?,"Conversation, clarification & meta",,Can you repeat that?
+818,Can you explain X again?,"Conversation, clarification & meta",X=topic,Can you explain photosynthesis again?
+819,Can you explain that in simpler terms?,"Conversation, clarification & meta",,Can you explain that in simpler terms?
+820,Can you elaborate?,"Conversation, clarification & meta",,Can you elaborate?
+821,Tell me more,"Conversation, clarification & meta",,Tell me more
+822,Tell me more about X,"Conversation, clarification & meta",X=topic,Tell me more about black holes
+823,Continue,"Conversation, clarification & meta",,Continue
+824,What else?,"Conversation, clarification & meta",,What else?
+825,What about X?,"Conversation, clarification & meta",X=topic,What about cats?
+826,Can you do X?,"Conversation, clarification & meta",X=action,Can you write a poem?
+827,Can you make it more Y?,"Conversation, clarification & meta",Y=attribute,Can you make it more formal?
+828,Can you make it shorter?,"Conversation, clarification & meta",,Can you make it shorter?
+829,Make it Y,"Conversation, clarification & meta",Y=attribute,Make it funnier
+830,Give me more detail on X,"Conversation, clarification & meta",X=topic,Give me more detail on the tax changes
+831,What do you mean?,"Conversation, clarification & meta",,What do you mean?
+832,I don't understand X,"Conversation, clarification & meta",X=topic,I don't understand quantum physics
+833,Can you clarify X?,"Conversation, clarification & meta",X=topic,Can you clarify your last answer?
+834,Did you mean X?,"Conversation, clarification & meta",X=option,"Did you mean ""there""?"
+835,Are you sure?,"Conversation, clarification & meta",,Are you sure?
+836,Are you sure about X?,"Conversation, clarification & meta",X=claim,Are you sure about that date?
+837,Where did you get that from?,"Conversation, clarification & meta",,Where did you get that from?
+838,What's your source for X?,"Conversation, clarification & meta",X=claim,What's your source for that statistic?
+839,Give me sources for X,"Conversation, clarification & meta",X=topic,Give me sources for climate change
+840,What is your knowledge cutoff?,"Conversation, clarification & meta",,What is your knowledge cutoff?
+841,What is today's date?,"Conversation, clarification & meta",,What is today's date?
+842,Forget what I said about X,"Conversation, clarification & meta",X=topic,Forget what I said about the budget
+843,Let's talk about X,"Conversation, clarification & meta",X=topic,Let's talk about movies
+844,Quiz me on X,"Conversation, clarification & meta",X=topic,Quiz me on world capitals
+845,Ask me questions about X,"Conversation, clarification & meta",X=topic,Ask me questions about the French Revolution
+846,Interview me for X,"Conversation, clarification & meta",X=role,Interview me for a software engineer job
+847,What questions should I ask X?,"Conversation, clarification & meta",X=person,What questions should I ask the interviewer?
+848,Do you have any questions for me?,"Conversation, clarification & meta",,Do you have any questions for me?
